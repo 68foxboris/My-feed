@@ -7,3 +7,6 @@ https://drive.google.com/file/d/1YCFq67rs9Zwq__IH0Euduais9pVAH0GB/view?usp=shari
 
 pulse4kmini
 https://drive.google.com/file/d/11KVQSp8qeWbACqR2K-Xb35efORmZlOJi/view?usp=sharing
+
+sf8008-test
+https://drive.google.com/file/d/1XkyitNS3SmTs2oZuRzv1Dq1ElZi5RNmW/view?usp=sharing
