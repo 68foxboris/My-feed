@@ -1,0 +1,400 @@
+Package: 3rd-party-feed-configs-dbg
+Version: 1.2-r0
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: ce1ac4fa611bd019daf3cb335df6afe2
+SHA256sum: 7a1ccbf7940fa00a46db185d7d9681baf5c74794034e2cdc39d62eca48d39ee2
+Size: 568
+Filename: 3rd-party-feed-configs-dbg_1.2-r0_zgemmah9combo.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Debugging files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs-dev
+Version: 1.2-r0
+Recommends: 3rd-party-feed-configs (= 1.2-r0)
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 6f58e0975bf9b1d8eb5af7addcee114a
+SHA256sum: 8250d3af20edec7ebbfb14ebfabd66013f884a6c6c96068150fe522f2ca786ae
+Size: 606
+Filename: 3rd-party-feed-configs-dev_1.2-r0_zgemmah9combo.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Development files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs
+Version: 1.2-r0
+Section: base
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 3bc545006acc706f6a7dce2b2c059616
+SHA256sum: 3afd7a0d9007486a51ec4d94ed9964f562ca616d84a6df8a7598d479ef23c95a
+Size: 868
+Filename: 3rd-party-feed-configs_1.2-r0_zgemmah9combo.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dbg
+Version: 3.0.14-rGCC~162
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 2e8c57a8c8ffb11d8a4a6af97e25ca7a
+SHA256sum: 8de43b9f1ef0d21aa50291dacb38faef96c7069a23914bd83dc45d7743c5f9c9
+Size: 636
+Filename: base-files-dbg_3.0.14-rGCC~162_zgemmah9combo.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Debugging files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dev
+Version: 3.0.14-rGCC~162
+Recommends: base-files (= 3.0.14-rGCC~162)
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: c682c3b1391d122db5e0ad0b923ede67
+SHA256sum: 729676f69358e587f0848b4af8086ab3b7de41f056c29eb50f7c99765233b334
+Size: 672
+Filename: base-files-dev_3.0.14-rGCC~162_zgemmah9combo.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Development files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-doc
+Version: 3.0.14-rGCC~162
+Section: doc
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: bca5420c2b7025e702077b9c21c41942
+SHA256sum: 6033c84ff83fe7b8048eaa2be94bbe9e0d23f2cdcf7f75633555b53997fe44a1
+Size: 748
+Filename: base-files-doc_3.0.14-rGCC~162_zgemmah9combo.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Documentation files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files
+Version: 3.0.14-rGCC~162
+Section: base
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 131ffec1927f15ad2ac208e22f8506fd
+SHA256sum: a26f7b8ac89b2624d227b045c72efa759dcb329bcdee4f1670f1c894c16ef850
+Size: 3656
+Filename: base-files_3.0.14-rGCC~162_zgemmah9combo.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: dmxcsa-dbg
+Version: 2.1.0-git295+f3e9c7d0+f3e9c7d502-r0
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: db393adea161144132bd8e3eb1c23d05
+SHA256sum: 4d84a7fd50b0c323f2e6217198f529ffb9ad26a02ddad08a93ea11afcc9e0c90
+Size: 35678
+Filename: dmxcsa-dbg_2.1.0-git295+f3e9c7d0+f3e9c7d502-r0_zgemmah9combo.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Debugging files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa-dev
+Version: 2.1.0-git295+f3e9c7d0+f3e9c7d502-r0
+Recommends: dmxcsa (= 2.1.0-git295+f3e9c7d0+f3e9c7d502-r0), initscripts-dev, kernel-4.4.176-dev, kernel-module-dmxcsa-4.4.176-dev, update-rc.d-dev
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 7e880cfc1b953634eb161855390f4d61
+SHA256sum: dcf1e865fe2d28f2fef472bbeb94d3630dccd73b4fd04e5bed96fe048cddde02
+Size: 834
+Filename: dmxcsa-dev_2.1.0-git295+f3e9c7d0+f3e9c7d502-r0_zgemmah9combo.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Development files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa
+Version: 2.1.0-git295+f3e9c7d0+f3e9c7d502-r0
+Depends: kernel-module-dmxcsa-4.4.176
+Recommends: enigma2-plugin-extensions-dmxcsamonitor, update-rc.d
+Section: kernel/modules
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 051745144dddd9f0d7fb9d34472b47fa
+SHA256sum: ac6b04ddc5b2b158fcf9bcd767a4d3ba05ace8d7802775d486426fb342f981cd
+Size: 1218
+Filename: dmxcsa_2.1.0-git295+f3e9c7d0+f3e9c7d502-r0_zgemmah9combo.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma-info
+Version: GCC-16.2-r0
+Replaces: enigma-kernel-module
+Conflicts: enigma-kernel-module
+Section: base
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 746d9fd8eed35457ddc8bbd7fcc3f7c2
+SHA256sum: 15a6fdaa8d97c5290139d5296855bf62312867ea5e8c165ba6a40e84d2458f81
+Size: 1418
+Filename: enigma-info_GCC-16.2-r0_zgemmah9combo.ipk
+Source: enigma-info.bb
+Description: enigma.info used by BoxInfo
+OE: enigma-info
+License: GPL-2.0-only
+Priority: required
+
+Package: kernel-module-dmxcsa-4.4.176
+Version: 2.1.0-git295+f3e9c7d0+f3e9c7d502-r0
+Depends: kernel-4.4.176
+Provides: kernel-module-dmxcsa
+Replaces: kernel-module-dmxcsa
+Conflicts: kernel-module-dmxcsa
+Section: kernel/modules
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: da3f81310d07063409ea565c2ff34c67
+SHA256sum: 0adc14110e9f3bcc77aa8d51bf6190bbb9af216fcc854eeb7b11cb9fdd207a98
+Size: 136460
+Filename: kernel-module-dmxcsa-4.4.176_2.1.0-git295+f3e9c7d0+f3e9c7d502-r0_zgemmah9combo.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa kernel module
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: oe-alliance-branding-dbg
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo
+Recommends: glibc-dbg
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: oe-alliance team
+MD5Sum: c0eefaf6e50e25e98711e07d4e385d13
+SHA256sum: ecaa7a88da8618be710993e7822edcffbaf896a4775676481d1321b0aa4c6c6f
+Size: 101286
+Filename: oe-alliance-branding-dbg_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo_zgemmah9combo.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-zgemmah9combo - Debugging files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-dev
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo
+Recommends: glibc-dev, oe-alliance-branding (= GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo), python3-dev
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: oe-alliance team
+MD5Sum: 3d454660889e81afe376303290f5ec49
+SHA256sum: cafb9f3747dcf28ff94df6be1a0b15d72547bf66a7901b1921deb25c1c66825b
+Size: 646
+Filename: oe-alliance-branding-dev_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo_zgemmah9combo.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-zgemmah9combo - Development files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-src
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: oe-alliance team
+MD5Sum: cbc0de85f2a36855bd57abfe7bb00632
+SHA256sum: e59a7a1a0e7ddf5423ed8f489daf5f72901b35584d42b9b8782884794896a8a3
+Size: 4396
+Filename: oe-alliance-branding-src_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo_zgemmah9combo.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-zgemmah9combo - Source files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Section: base
+Architecture: zgemmah9combo
+Maintainer: oe-alliance team
+MD5Sum: cd89cc4905777ee8999c4dcd6dbb98ac
+SHA256sum: 985b98f79c044d512b64b1e15ad75698bd0b191beac57a8c9ef598449909e1ba
+Size: 696490
+Filename: oe-alliance-branding_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-zgemmah9combo_zgemmah9combo.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-zgemmah9combo
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dbg
+Version: GCC-16.2+git149+fc895360+fc895368ef-r3-zgemmah9combo
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: OE-Alliance
+MD5Sum: 2029cc0c02ae0a4cf7f2ad8aef914ff2
+SHA256sum: f73ae3cf8b6de10e9621d0268aa63284501be773dc3465118ef569746d89f496
+Size: 616
+Filename: oe-alliance-remote-dbg_GCC-16.2+git149+fc895360+fc895368ef-r3-zgemmah9combo_zgemmah9combo.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r3-zgemmah9combo - Debugging files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dev
+Version: GCC-16.2+git149+fc895360+fc895368ef-r3-zgemmah9combo
+Recommends: oe-alliance-remote (= GCC-16.2+git149+fc895360+fc895368ef-r3-zgemmah9combo)
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: OE-Alliance
+MD5Sum: 0a286ecb9bea8099a986cff7a48c2996
+SHA256sum: 873e6991746575db41c33e64e258d571e5b2d9200e0b2d248497e7800756782d
+Size: 650
+Filename: oe-alliance-remote-dev_GCC-16.2+git149+fc895360+fc895368ef-r3-zgemmah9combo_zgemmah9combo.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r3-zgemmah9combo - Development files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote
+Version: GCC-16.2+git149+fc895360+fc895368ef-r3-zgemmah9combo
+Section: base
+Architecture: zgemmah9combo
+Maintainer: OE-Alliance
+MD5Sum: c6589baa1a0e0ebe65ef6f64a6b6f0b7
+SHA256sum: 31865d6f0cb567069dee3dfc23f0fe6da4715726d6352dd0dd2cfc0894062d80
+Size: 1038784
+Filename: oe-alliance-remote_GCC-16.2+git149+fc895360+fc895368ef-r3-zgemmah9combo_zgemmah9combo.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r3-zgemmah9combo
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: opkg-arch-config-dbg
+Version: 1.0-r0
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: b45b64bfba7b423e4c44800658ab4eb6
+SHA256sum: 19d6cbed26f8b756c9d7ea0bc683a2b7b9391d78a7c2ca83663983d5eef0fcf7
+Size: 592
+Filename: opkg-arch-config-dbg_1.0-r0_zgemmah9combo.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Debugging files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config-dev
+Version: 1.0-r0
+Recommends: opkg-arch-config (= 1.0-r0)
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 0e6648f9140f4c81a01e878f04fdd4fa
+SHA256sum: 948c0d3b247a8622914c2446dd703bf320446bc4775968b18ed600f1da67397e
+Size: 626
+Filename: opkg-arch-config-dev_1.0-r0_zgemmah9combo.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Development files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config
+Version: 1.0-r0
+Provides: opkg-config-base
+Replaces: opkg-config-base
+Conflicts: opkg-config-base
+Section: base
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: ace649db10f9acc3ee899b4b57677430
+SHA256sum: 240fc9f801dc4fdfd6a9ae407fa18aeac9f362b86df51643f30d65f2c6d2a2ea
+Size: 814
+Filename: opkg-arch-config_1.0-r0_zgemmah9combo.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: webkit-hbbtv-plugin-dbg
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 206f247cff4f92e6f712abc261436146
+SHA256sum: 5924f234fd282a94c132a50881e805cb569667c4d7fac96c845142ed942fc4e8
+Size: 618
+Filename: webkit-hbbtv-plugin-dbg_2.0-r0-79+078d3e90+078d3e9c54-r0_zgemmah9combo.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0 - Debugging files
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-plugin-dev
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Recommends: glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugin-dvbmediasink-dev, gstreamer1.0-plugins-bad-autoconvert-dev, gstreamer1.0-plugins-bad-dash-dev, gstreamer1.0-plugins-bad-faad-dev, gstreamer1.0-plugins-bad-hls-dev, gstreamer1.0-plugins-bad-mpegpsdemux-dev, gstreamer1.0-plugins-bad-mpegtsdemux-dev, gstreamer1.0-plugins-bad-mpegtsmux-dev, gstreamer1.0-plugins-bad-rtmp-dev, gstreamer1.0-plugins-bad-smoothstreaming-dev, gstreamer1.0-plugins-bad-videoparsersbad-dev, gstreamer1.0-plugins-base-alsa-dev, gstreamer1.0-plugins-base-app-dev, gstreamer1.0-plugins-base-audioconvert-dev, gstreamer1.0-plugins-base-audiorate-dev, gstreamer1.0-plugins-base-audioresample-dev, gstreamer1.0-plugins-base-dev, gstreamer1.0-plugins-base-ivorbisdec-dev, gstreamer1.0-plugins-base-ogg-dev, gstreamer1.0-plugins-base-opus-dev, gstreamer1.0-plugins-base-playback-dev, gstreamer1.0-plugins-base-rawparse-dev, gstreamer1.0-plugins-base-subparse-dev, gstreamer1.0-plugins-base-typefindfunctions-dev, gstreamer1.0-plugins-base-videoconvertscale-dev, gstreamer1.0-plugins-base-vorbis-dev, gstreamer1.0-plugins-good-apetag-dev, gstreamer1.0-plugins-good-audioparsers-dev, gstreamer1.0-plugins-good-autodetect-dev, gstreamer1.0-plugins-good-avi-dev, gstreamer1.0-plugins-good-flac-dev, gstreamer1.0-plugins-good-flv-dev, gstreamer1.0-plugins-good-icydemux-dev, gstreamer1.0-plugins-good-id3demux-dev, gstreamer1.0-plugins-good-isomp4-dev, gstreamer1.0-plugins-good-matroska-dev, gstreamer1.0-plugins-good-rtp-dev, gstreamer1.0-plugins-good-rtpmanager-dev, gstreamer1.0-plugins-good-rtsp-dev, gstreamer1.0-plugins-good-soup-dev, gstreamer1.0-plugins-good-udp-dev, gstreamer1.0-plugins-good-wavpack-dev, gstreamer1.0-plugins-good-wavparse-dev, libgcc-dev, libstdc++-dev, libupnp1.6-dev, webkit-classic-browser-dev, webkit-classic-dev, webkit-hbbtv-plugin (= 2.0-r0-79+078d3e90+078d3e9c54-r0)
+Section: devel
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 4c6f658dd8d11286b7b4f3b00f8e1790
+SHA256sum: ea72b04b44c2c3189c98127989c4ef625b5fb6df5b8c2bde55ef7a1db2378426
+Size: 938
+Filename: webkit-hbbtv-plugin-dev_2.0-r0-79+078d3e90+078d3e9c54-r0_zgemmah9combo.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0 - Development files
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-plugin
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Depends: gstreamer1.0, gstreamer1.0-plugin-dvbmediasink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-mpegtsmux, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-opus, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libupnp1.6, webkit-classic, webkit-classic-browser
+Section: base
+Architecture: zgemmah9combo
+Maintainer: foxbob
+MD5Sum: 5aabd7a494d6e93ba1611dc981e19033
+SHA256sum: 9b815c634a4f6db85245667b70644555c76383477a4d07028fea671e06364321
+Size: 350146
+Filename: webkit-hbbtv-plugin_2.0-r0-79+078d3e90+078d3e9c54-r0_zgemmah9combo.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
