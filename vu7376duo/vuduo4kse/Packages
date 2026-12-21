@@ -1,0 +1,737 @@
+Package: 3rd-party-feed-configs-dbg
+Version: 1.2-r0
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 37ca0462127f5de1957b3a9921aba9af
+SHA256sum: b80852de4d7a0d52141b61247da6843bd992c66365d284695b18de452b1b6716
+Size: 564
+Filename: 3rd-party-feed-configs-dbg_1.2-r0_vuduo4kse.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Debugging files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs-dev
+Version: 1.2-r0
+Recommends: 3rd-party-feed-configs (= 1.2-r0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 96fe8c8bbff139f1826677da6794083d
+SHA256sum: e92fe02c4e9933ba86ae23cc87363bfd8da954da28ae4c69b5d2d2498f2b7458
+Size: 602
+Filename: 3rd-party-feed-configs-dev_1.2-r0_vuduo4kse.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Development files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs
+Version: 1.2-r0
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 9cc92c569d13e3d218ec5bf326f18334
+SHA256sum: 3e3f4f297fdc4e108a406ce0ff64760738102efbbb5c51d933fbfc4f9f864d6c
+Size: 858
+Filename: 3rd-party-feed-configs_1.2-r0_vuduo4kse.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dbg
+Version: 3.0.14-rGCC~162
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 7007b978eaaffbef31635f63196714c2
+SHA256sum: c044604135e5677e039aa1196f4f42d3f9e5ee8c70ef5c801b44a8faad9acefa
+Size: 632
+Filename: base-files-dbg_3.0.14-rGCC~162_vuduo4kse.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Debugging files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dev
+Version: 3.0.14-rGCC~162
+Recommends: base-files (= 3.0.14-rGCC~162)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 0de6937d621f50aac917203618d591c7
+SHA256sum: 55b0431aa710fc6cd40e8f75609a3acb178c3764daffd33c6e4fd9326e9a0743
+Size: 668
+Filename: base-files-dev_3.0.14-rGCC~162_vuduo4kse.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Development files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-doc
+Version: 3.0.14-rGCC~162
+Section: doc
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 8924b184db0a79ed6bc6da58d923b3b2
+SHA256sum: 552496d1a0ae846a688c1d44a687889feffee0d95aff6ae15ad5da0334de3155
+Size: 742
+Filename: base-files-doc_3.0.14-rGCC~162_vuduo4kse.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Documentation files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files
+Version: 3.0.14-rGCC~162
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 676fd32adb44119bfb0d3d49ccdbadd6
+SHA256sum: 8b4577dfa8474337009db6b1bfa02a40d3a8dbdd7af04a5c449258284701e5fe
+Size: 3654
+Filename: base-files_3.0.14-rGCC~162_vuduo4kse.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: chromium-browser-vuduo4kse-dbg
+Version: 1.3-20201020_r1-r1
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 08a9c62e270977b97b330a6a308e3b24
+SHA256sum: 0f1f4a96535051b87fc81de8bd7af10bb92429a0a7cb6df3c0f069de9de98fb1
+Size: 598
+Filename: chromium-browser-vuduo4kse-dbg_1.3-20201020_r1-r1_vuduo4kse.ipk
+Source: chromium-browser-vuduo4kse.bb
+Description: Chromium and YoutubeTV - Debugging files
+OE: chromium-browser-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: chromium-browser-vuduo4kse-dev
+Version: 1.3-20201020_r1-r1
+Recommends: chromium-browser-vuduo4kse (= 1.3-20201020_r1-r1), glibc-dev, libcrypto-compat-1.0.0-dev, libcurl-dev, libgcc-dev, libstdc++-dev, libudev-dev, libxml2-qt-dev, libxslt-dev, nspr-dev, nss-dev
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 3e116de23f2349d84f435171ac3d7ce6
+SHA256sum: 10b0e7a672249d5b8b232c528d07486710f7797d079de2d6ee5e48a24cdcd271
+Size: 664
+Filename: chromium-browser-vuduo4kse-dev_1.3-20201020_r1-r1_vuduo4kse.ipk
+Source: chromium-browser-vuduo4kse.bb
+Description: Chromium and YoutubeTV - Development files
+OE: chromium-browser-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: chromium-browser-vuduo4kse
+Version: 1.3-20201020_r1-r1
+Depends: libc6 (>= 2.44+git0+34106fee69), libcrypto-compat-1.0.0, libcurl, libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libudev, libxml2-qt, libxslt, nspr, nss
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: db17905727ccebc804d2064a8f17d8a0
+SHA256sum: 5973e4dd56d56971f7f7a2de98b345a70016b46912f9cd12e5a8f1aa9505ce65
+Size: 106152730
+Filename: chromium-browser-vuduo4kse_1.3-20201020_r1-r1_vuduo4kse.ipk
+Source: chromium-browser-vuduo4kse.bb
+Description: Chromium and YoutubeTV
+OE: chromium-browser-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: dmxcsa-dbg
+Version: 2.1.0-git317+5e05c3d0+5e05c3dc4d-r0
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 0fb16f6eaac10a5f47e27ce2d5de1e50
+SHA256sum: d66578c231d9c74455657f6f396115fe91e0b8cbafa1bfa3ae42014e53d892b8
+Size: 246044
+Filename: dmxcsa-dbg_2.1.0-git317+5e05c3d0+5e05c3dc4d-r0_vuduo4kse.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Debugging files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa-dev
+Version: 2.1.0-git317+5e05c3d0+5e05c3dc4d-r0
+Recommends: dmxcsa (= 2.1.0-git317+5e05c3d0+5e05c3dc4d-r0), initscripts-dev, kernel-4.1.45-1.17-dev, kernel-module-dmxcsa-4.1.45-1.17-dev, update-rc.d-dev
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 9fe81db7bff2b6186cd5fcf8bb2baf76
+SHA256sum: 3ba936783da5ca9ee7d1830ab9e6c962f41ae973133fdf2c215d3e034fed45fb
+Size: 832
+Filename: dmxcsa-dev_2.1.0-git317+5e05c3d0+5e05c3dc4d-r0_vuduo4kse.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Development files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa
+Version: 2.1.0-git317+5e05c3d0+5e05c3dc4d-r0
+Depends: kernel-module-dmxcsa-4.1.45-1.17
+Recommends: enigma2-plugin-extensions-dmxcsamonitor, update-rc.d
+Section: kernel/modules
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 0abb47a9ebe7d6d0db00f159fec6f2ee
+SHA256sum: 3fd04b3bf24979c9c80a9da1865160f5110461065a8f0a73c694462c69853aaf
+Size: 1218
+Filename: dmxcsa_2.1.0-git317+5e05c3d0+5e05c3dc4d-r0_vuduo4kse.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma-info
+Version: GCC-16.2-r0
+Replaces: enigma-kernel-module
+Conflicts: enigma-kernel-module
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 04dab9c2526ec20d9c2308ba068de540
+SHA256sum: edca2473fa088f68f35fb7e3ba3b8882e5770a88a40bd11d29151a1b6071128b
+Size: 1432
+Filename: enigma-info_GCC-16.2-r0_vuduo4kse.ipk
+Source: enigma-info.bb
+Description: enigma.info used by BoxInfo
+OE: enigma-info
+License: GPL-2.0-only
+Priority: required
+
+Package: kernel-module-dmxcsa-4.1.45-1.17
+Version: 2.1.0-git317+5e05c3d0+5e05c3dc4d-r0
+Depends: kernel-4.1.45-1.17
+Provides: kernel-module-dmxcsa
+Replaces: kernel-module-dmxcsa
+Conflicts: kernel-module-dmxcsa
+Section: kernel/modules
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: e07555102719a06150d27684b201d230
+SHA256sum: b7eda167b783b7f27b6da67d0c543d62cbd03441f8c38f355dd36dbf0c2c0466
+Size: 129768
+Filename: kernel-module-dmxcsa-4.1.45-1.17_2.1.0-git317+5e05c3d0+5e05c3dc4d-r0_vuduo4kse.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa kernel module
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: kexec-multiboot-dbg
+Version: 0.0-git12+c41b9330+c41b93307e-r0
+Section: devel
+Architecture: vuduo4kse
+Maintainer: Eddi openBH
+MD5Sum: 63556e84390ea32366889a9f50e7ef59
+SHA256sum: 30f30475dccfa47f30a8c9df7a4e4806577ed27f19d6430cd0570f04e7528f84
+Size: 560
+Filename: kexec-multiboot-dbg_0.0-git12+c41b9330+c41b93307e-r0_vuduo4kse.ipk
+Source: kexec-multiboot.bb
+Description: kexec-multiboot - Debugging files
+OE: kexec-multiboot
+License: GPL-2.0-only
+Priority: required
+
+Package: kexec-multiboot-dev
+Version: 0.0-git12+c41b9330+c41b93307e-r0
+Recommends: kexec-multiboot (= 0.0-git12+c41b9330+c41b93307e-r0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: Eddi openBH
+MD5Sum: a9dcdf63eca9e6d25ee45a4baf15253a
+SHA256sum: 0844c32cb55a9865a85159be95f55bf821e6743b7a7ba8af1405066cbc1e3c1b
+Size: 598
+Filename: kexec-multiboot-dev_0.0-git12+c41b9330+c41b93307e-r0_vuduo4kse.ipk
+Source: kexec-multiboot.bb
+Description: kexec-multiboot - Development files
+OE: kexec-multiboot
+License: GPL-2.0-only
+Priority: required
+
+Package: kexec-multiboot
+Version: 0.0-git12+c41b9330+c41b93307e-r0
+Section: base
+Architecture: vuduo4kse
+Maintainer: Eddi openBH
+MD5Sum: 7b5211c9d1d9b309b2084538435ddb48
+SHA256sum: 8f00ca532207d2771057a9e25ddaa44a25e65fe7db7e8db495b7b76b3acda618
+Size: 7426556
+Filename: kexec-multiboot_0.0-git12+c41b9330+c41b93307e-r0_vuduo4kse.ipk
+Source: kexec-multiboot.bb
+Description: kexec-multiboot
+OE: kexec-multiboot
+License: GPL-2.0-only
+Priority: required
+
+Package: oe-alliance-branding-dbg
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse
+Recommends: glibc-dbg
+Section: devel
+Architecture: vuduo4kse
+Maintainer: oe-alliance team
+MD5Sum: 20e12febee02f3fd1e37e4dd02a17f76
+SHA256sum: 5de8416a284c2b2bc664d29bb11810ed601c81f7cf84c9370a07b9ab1cd536b2
+Size: 101280
+Filename: oe-alliance-branding-dbg_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse_vuduo4kse.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-vuduo4kse - Debugging files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-dev
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse
+Recommends: glibc-dev, oe-alliance-branding (= GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse), python3-dev
+Section: devel
+Architecture: vuduo4kse
+Maintainer: oe-alliance team
+MD5Sum: 04be6f731108fc7b5103855deed04c52
+SHA256sum: b6848704b09c7ebbfa1df2ecd0eabd1e7d4d9e935b7b67fa86613d5e335d97a0
+Size: 642
+Filename: oe-alliance-branding-dev_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse_vuduo4kse.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-vuduo4kse - Development files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-src
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse
+Section: devel
+Architecture: vuduo4kse
+Maintainer: oe-alliance team
+MD5Sum: 4d52c052996ea0a30e5a6b8faa0a81b3
+SHA256sum: 315e2397e42e4623b7caa4c7839849bb073f6990fc8f10fbe86f5d7745030725
+Size: 4390
+Filename: oe-alliance-branding-src_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse_vuduo4kse.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-vuduo4kse - Source files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Section: base
+Architecture: vuduo4kse
+Maintainer: oe-alliance team
+MD5Sum: 74b41dd246a7d5e50fafe5837da6bc6e
+SHA256sum: 527660463ed4fed1e76441dc060da10f2686822b6793a37b98b3e64cea61949b
+Size: 161326
+Filename: oe-alliance-branding_GCC-16.2+git1172+eec06ad0+eec06ad05a-r4-vuduo4kse_vuduo4kse.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r4-vuduo4kse
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dbg
+Version: GCC-16.2+git149+fc895360+fc895368ef-r3-vuduo4kse
+Section: devel
+Architecture: vuduo4kse
+Maintainer: OE-Alliance
+MD5Sum: 0a21d93706af5e939ad9c673294a51d1
+SHA256sum: 6893ddf3f90cdad0b11380dbc8e422e7f72b5375bb21406d1d796b6ac7e8fc22
+Size: 612
+Filename: oe-alliance-remote-dbg_GCC-16.2+git149+fc895360+fc895368ef-r3-vuduo4kse_vuduo4kse.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r3-vuduo4kse - Debugging files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dev
+Version: GCC-16.2+git149+fc895360+fc895368ef-r3-vuduo4kse
+Recommends: oe-alliance-remote (= GCC-16.2+git149+fc895360+fc895368ef-r3-vuduo4kse)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: OE-Alliance
+MD5Sum: 1a621fbd1817899e1f92883c6008fb24
+SHA256sum: bc54c17a0ed3f4b8d28b59a751e1ef75005635faef41eb0098861bd3c088fee3
+Size: 648
+Filename: oe-alliance-remote-dev_GCC-16.2+git149+fc895360+fc895368ef-r3-vuduo4kse_vuduo4kse.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r3-vuduo4kse - Development files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote
+Version: GCC-16.2+git149+fc895360+fc895368ef-r3-vuduo4kse
+Section: base
+Architecture: vuduo4kse
+Maintainer: OE-Alliance
+MD5Sum: 7e275ba08d055d295e1c5a64a40b4368
+SHA256sum: 45585c38eca3dedf7d65301fac956252a504689ad048897b53641d86566d17a0
+Size: 384334
+Filename: oe-alliance-remote_GCC-16.2+git149+fc895360+fc895368ef-r3-vuduo4kse_vuduo4kse.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r3-vuduo4kse
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: opkg-arch-config-dbg
+Version: 1.0-r0
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 00c3fb88495af989b51fe36a734185ce
+SHA256sum: 96256810286801e4f4628cf938b564db43ceed2c782a067c91d87da69d50a7d8
+Size: 586
+Filename: opkg-arch-config-dbg_1.0-r0_vuduo4kse.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Debugging files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config-dev
+Version: 1.0-r0
+Recommends: opkg-arch-config (= 1.0-r0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: e45458971dd51d0e4e6e9438df894a3b
+SHA256sum: d7f33bf35146f1b8d4074e11539654f137bafed8c3d34a6659c3fb82d0fd18c0
+Size: 622
+Filename: opkg-arch-config-dev_1.0-r0_vuduo4kse.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Development files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config
+Version: 1.0-r0
+Provides: opkg-config-base
+Replaces: opkg-config-base
+Conflicts: opkg-config-base
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 03cb1a6d48db7a95a9b525588348e6cc
+SHA256sum: e52c34e4325cb0040d5008a55d1f833920aad74c901407122cf0d4cd6b19a912
+Size: 806
+Filename: opkg-arch-config_1.0-r0_vuduo4kse.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: vuplus-bluetooth-util-vuduo4kse-dbg
+Version: 1.0-20250529.r0
+Recommends: glibc-dbg
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 98cfe663525a86cb3a4ce52012bb4c61
+SHA256sum: b0ab39b50d71e409de10e4bb8274dfc629a2615a5ba38c9ac102c6ae8266c5b8
+Size: 580
+Filename: vuplus-bluetooth-util-vuduo4kse-dbg_1.0-20250529.r0_vuduo4kse.ipk
+Source: vuplus-bluetooth-util-vuduo4kse.bb
+Description: vuplus-bluetooth-util-vuduo4kse version 1.0-20250529.r0 - Debugging files
+OE: vuplus-bluetooth-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: vuplus-bluetooth-util-vuduo4kse-dev
+Version: 1.0-20250529.r0
+Recommends: glibc-dev, vuplus-bluetooth-util-vuduo4kse (>= 1.0-20250529.r0), vuplus-bluetooth-util-vuduo4kse (<< 1.0-20250529.r0.0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 472498f77d2a5c7fefeb1904e73b5d26
+SHA256sum: 7fffa910f6efdf9c921ae8f2c0fff78d1cb295d79e8ee1a62b2787d0f066a1a9
+Size: 620
+Filename: vuplus-bluetooth-util-vuduo4kse-dev_1.0-20250529.r0_vuduo4kse.ipk
+Source: vuplus-bluetooth-util-vuduo4kse.bb
+Description: vuplus-bluetooth-util-vuduo4kse version 1.0-20250529.r0 - Development files
+OE: vuplus-bluetooth-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: vuplus-bluetooth-util-vuduo4kse
+Version: 1.0-20250529.r0
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Provides: vuplus-bluetooth-util
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 70272f74be942b5aab5a0d0e64ffc321
+SHA256sum: 38aeff2c03b444cab15be2d16c922cffe594b0f5e0de6dbd2c73e66a1ee6ee06
+Size: 1240894
+Filename: vuplus-bluetooth-util-vuduo4kse_1.0-20250529.r0_vuduo4kse.ipk
+Source: vuplus-bluetooth-util-vuduo4kse.bb
+Description: vuplus-bluetooth-util-vuduo4kse version 1.0-20250529.r0
+OE: vuplus-bluetooth-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: vuplus-initrd-cfe-vuduo4kse-dbg
+Version: 1.0-r3
+Section: devel
+Architecture: vuduo4kse
+Maintainer: vuplus
+MD5Sum: 0bf958937fb5af0713bd63c28b868a39
+SHA256sum: 2e008e062190d8fc24dbd36d9617700fffffc1178c65d6bf7bd627fdbece5f2b
+Size: 556
+Filename: vuplus-initrd-cfe-vuduo4kse-dbg_1.0-r3_vuduo4kse.ipk
+Source: vuplus-initrd-cfe-vuduo4kse.bb
+Description: 2nd bootloader support - Debugging files
+OE: vuplus-initrd-cfe-vuduo4kse
+License: GPL-2.0-only
+Priority: required
+
+Package: vuplus-initrd-cfe-vuduo4kse-dev
+Version: 1.0-r3
+Recommends: vuplus-initrd-cfe-vuduo4kse (= 1.0-r3)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: vuplus
+MD5Sum: 1b104bde4f3e720d4b8f39c624263f2d
+SHA256sum: 0298782ef7c3c8a5d38b3ca49ca801cb57e0e7ee0e46e7082d27cbc618f3a964
+Size: 590
+Filename: vuplus-initrd-cfe-vuduo4kse-dev_1.0-r3_vuduo4kse.ipk
+Source: vuplus-initrd-cfe-vuduo4kse.bb
+Description: 2nd bootloader support - Development files
+OE: vuplus-initrd-cfe-vuduo4kse
+License: GPL-2.0-only
+Priority: required
+
+Package: vuplus-initrd-cfe-vuduo4kse
+Version: 1.0-r3
+Section: base
+Architecture: vuduo4kse
+Maintainer: vuplus
+MD5Sum: 9dd5b3c6bfea17215697770abedae8bf
+SHA256sum: 17bf72bca5987a2b3d6b9a071225ffe22a6bfa620dce9b49d396290737c7d484
+Size: 486
+Filename: vuplus-initrd-cfe-vuduo4kse_1.0-r3_vuduo4kse.ipk
+Source: vuplus-initrd-cfe-vuduo4kse.bb
+Description: 2nd bootloader support
+OE: vuplus-initrd-cfe-vuduo4kse
+License: GPL-2.0-only
+Priority: required
+
+Package: vuplus-libgles-vuduo4kse-dbg
+Version: 17.1-20210527.r0
+Recommends: glibc-dbg
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: b34d15b0581884b9d78d6935b0800e64
+SHA256sum: 61ebec5399b308a850a1ecf5c00991d14aaf370b508e2f555b5cd9481acab129
+Size: 574
+Filename: vuplus-libgles-vuduo4kse-dbg_17.1-20210527.r0_vuduo4kse.ipk
+Source: vuplus-libgles-vuduo4kse.bb
+Description: libgles for vu7376duo - Debugging files
+OE: vuplus-libgles-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: vuplus-libgles-vuduo4kse-dev
+Version: 17.1-20210527.r0
+Recommends: glibc-dev, vuplus-libgles-vuduo4kse (>= 17.1-20210527.r0), vuplus-libgles-vuduo4kse (<< 17.1-20210527.r0.0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: bf3a649e8399126840fa4f5ad5560d19
+SHA256sum: 2d57ba8659f4f6f938fa746bfa36582f9f8fdc73d89bb31bbdcf50775a714287
+Size: 80502
+Filename: vuplus-libgles-vuduo4kse-dev_17.1-20210527.r0_vuduo4kse.ipk
+Source: vuplus-libgles-vuduo4kse.bb
+Description: libgles for vu7376duo - Development files
+OE: vuplus-libgles-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: vuplus-libgles-vuduo4kse
+Version: 17.1-20210527.r0
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Provides: libEGL.so, libGLESv2.so, libgles, virtual-egl, virtual-libgles1, virtual-libgles2
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: fa6b476d27476c2ca459ec419557257b
+SHA256sum: 4d9ffc4f8d7c8e55247b3f11365fc032fdacb9d8fd0df9638033f4890d1430bb
+Size: 3623242
+Filename: vuplus-libgles-vuduo4kse_17.1-20210527.r0_vuduo4kse.ipk
+Source: vuplus-libgles-vuduo4kse.bb
+Description: libgles for vu7376duo
+OE: vuplus-libgles-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: vuplus-platform-util-vuduo4kse-dbg
+Version: 17.1-20250528.r0.1
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 7830c42515f43b9a39dd237792827f65
+SHA256sum: dff79acd943880c975da6aad9c15f64bbdfd0206cc4f99bfa182116ea2c063a2
+Size: 608
+Filename: vuplus-platform-util-vuduo4kse-dbg_17.1-20250528.r0.1_vuduo4kse.ipk
+Source: vuplus-platform-util-vuduo4kse.bb
+Description: Platform Util drivers for vu7376duo - Debugging files
+OE: vuplus-platform-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: vuplus-platform-util-vuduo4kse-dev
+Version: 17.1-20250528.r0.1
+Recommends: glibc-dev, gptfdisk-dev, initscripts-dev, libgcc-dev, libstdc++-dev, mmc-utils-dev, update-rc.d-dev, vuplus-platform-util-vuduo4kse (>= 17.1-20250528.r0.1), vuplus-platform-util-vuduo4kse (<< 17.1-20250528.r0.1.0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 9caf3a00ff2056baaa68197179cabe4e
+SHA256sum: 9e17502239d6651abf36cc478defbe3162f8822fd070d55f2b3f760cb48ede66
+Size: 680
+Filename: vuplus-platform-util-vuduo4kse-dev_17.1-20250528.r0.1_vuduo4kse.ipk
+Source: vuplus-platform-util-vuduo4kse.bb
+Description: Platform Util drivers for vu7376duo - Development files
+OE: vuplus-platform-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: vuplus-platform-util-vuduo4kse
+Version: 17.1-20250528.r0.1
+Depends: gptfdisk, libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), mmc-utils
+Recommends: update-rc.d
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: dcb9ee69cf37c6a7df3fcd51db0d4025
+SHA256sum: 9f6afa678adb7a090c8ae02c6aaa3b2d4e7a79b302c150e005cd2e264664ed45
+Size: 112814
+Filename: vuplus-platform-util-vuduo4kse_17.1-20250528.r0.1_vuduo4kse.ipk
+Source: vuplus-platform-util-vuduo4kse.bb
+Description: Platform Util drivers for vu7376duo
+OE: vuplus-platform-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: vuplus-wifi-util-vuduo4kse-dbg
+Version: 17.1-20250704.r1.2
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: f9394796ff1c61bb57f139e70503bfff
+SHA256sum: 7b78fa3432008c77f55e599baa7c17d6e0ce497920de5b1ccc3ae60b4fd28e11
+Size: 564
+Filename: vuplus-wifi-util-vuduo4kse-dbg_17.1-20250704.r1.2_vuduo4kse.ipk
+Source: vuplus-wifi-util-vuduo4kse.bb
+Description: vuplus-wifi-util-vuduo4kse version 17.1-20250704.r1.2 - Debugging files
+OE: vuplus-wifi-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: vuplus-wifi-util-vuduo4kse-dev
+Version: 17.1-20250704.r1.2
+Recommends: bcmdhd-dev, initscripts-dev, update-rc.d-dev, vuplus-wifi-util-vuduo4kse (>= 17.1-20250704.r1.2), vuplus-wifi-util-vuduo4kse (<< 17.1-20250704.r1.2.0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: b62e8513136639ff58111ed35895d3b0
+SHA256sum: 685217eb9219276c9bf951bd7478f1b4bb5f33092b7ad3fce99f39158fe8e655
+Size: 638
+Filename: vuplus-wifi-util-vuduo4kse-dev_17.1-20250704.r1.2_vuduo4kse.ipk
+Source: vuplus-wifi-util-vuduo4kse.bb
+Description: vuplus-wifi-util-vuduo4kse version 17.1-20250704.r1.2 - Development files
+OE: vuplus-wifi-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: vuplus-wifi-util-vuduo4kse
+Version: 17.1-20250704.r1.2
+Depends: bcmdhd
+Provides: vuplus-wifi-util
+Recommends: update-rc.d
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: f3846e0133df2b7f2ec155ee60232834
+SHA256sum: 93da00ecbf057a375bae957f9320164733744b5f0aab43334867edfd0532977d
+Size: 2904118
+Filename: vuplus-wifi-util-vuduo4kse_17.1-20250704.r1.2_vuduo4kse.ipk
+Source: vuplus-wifi-util-vuduo4kse.bb
+Description: vuplus-wifi-util-vuduo4kse version 17.1-20250704.r1.2
+OE: vuplus-wifi-util-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: webkit-hbbtv-browser-vuduo4kse-dbg
+Version: 1.1-20200319.r1
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: a59f41a4842033c1668f0c59a3912298
+SHA256sum: 26af16e4746765e1fe9bde1aa7ffd98a8025084f82f8daf019d06f248dac5c84
+Size: 604
+Filename: webkit-hbbtv-browser-vuduo4kse-dbg_1.1-20200319.r1_vuduo4kse.ipk
+Source: webkit-hbbtv-browser-vuduo4kse.bb
+Description: webkit-hbbtv-browser-vuduo4kse version 1.1-20200319.r1 - Debugging files
+OE: webkit-hbbtv-browser-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-browser-vuduo4kse-dev
+Version: 1.1-20200319.r1
+Recommends: glibc-dev, libgcc-dev, libstdc++-dev, libudev-dev, webkit-classic-dev, webkit-hbbtv-browser-vuduo4kse (>= 1.1-20200319.r1), webkit-hbbtv-browser-vuduo4kse (<< 1.1-20200319.r1.0)
+Section: devel
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: 5dc42dccbc45ecb59590e8b44acefc52
+SHA256sum: cb0de717b4b3344609fc3fe7a115a2dc95297db2b1e8bb40d541ac8e85d17301
+Size: 658
+Filename: webkit-hbbtv-browser-vuduo4kse-dev_1.1-20200319.r1_vuduo4kse.ipk
+Source: webkit-hbbtv-browser-vuduo4kse.bb
+Description: webkit-hbbtv-browser-vuduo4kse version 1.1-20200319.r1 - Development files
+OE: webkit-hbbtv-browser-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-browser-vuduo4kse
+Version: 1.1-20200319.r1
+Depends: libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libudev, webkit-classic
+Provides: webkit-hbbtv-browser
+Section: base
+Architecture: vuduo4kse
+Maintainer: foxbob
+MD5Sum: e02d3b34fe53d99dadf95b1c5dd2728c
+SHA256sum: 4a238b5b0db6c67b7af27b428b5dd722f44d9bebd1b1b909705edbbde976beaa
+Size: 248918
+Filename: webkit-hbbtv-browser-vuduo4kse_1.1-20200319.r1_vuduo4kse.ipk
+Source: webkit-hbbtv-browser-vuduo4kse.bb
+Description: webkit-hbbtv-browser-vuduo4kse version 1.1-20200319.r1
+OE: webkit-hbbtv-browser-vuduo4kse
+License: LicenseRef-Proprietary
+Priority: required
+
