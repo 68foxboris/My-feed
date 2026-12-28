@@ -4,3 +4,6 @@ Submodules bitbake, openembedded-core and meta-openembedded from master branch. 
 
 sf8008
 https://drive.google.com/file/d/1JoOi2lc7FZxN3RG-aCgLECFw2qwYNBqD/view?usp=sharing
+
+vuduo4kse
+https://drive.google.com/file/d/1lAHqbQXei4Y9HCc1tBryKyjrQgn3kYaj/view?usp=sharing
