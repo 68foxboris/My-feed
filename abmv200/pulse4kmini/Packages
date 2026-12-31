@@ -1,0 +1,3528 @@
+Package: 3rd-party-feed-configs-dbg
+Version: 1.2-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f1283e89bbf85f57a445b98aacbb4aa8
+SHA256sum: be003035025944609804c298cbcacececfdf208677d9f7277e2ced4f07fb90cd
+Size: 566
+Filename: 3rd-party-feed-configs-dbg_1.2-r0_pulse4kmini.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Debugging files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs-dev
+Version: 1.2-r0
+Recommends: 3rd-party-feed-configs (= 1.2-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 30ae1dea132b21c1ea5326293ed54e1a
+SHA256sum: 7d2f247bd5cdc327ac49df2f52dff8ac413476658d8cb5e5df959be77b9953e5
+Size: 604
+Filename: 3rd-party-feed-configs-dev_1.2-r0_pulse4kmini.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Development files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs
+Version: 1.2-r0
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 89f0a81e1b1abdf9d16795eadfadc614
+SHA256sum: a5eb7675de5635b7dc12e94a2466aff756c834754d27954ca590c3fb0635f67b
+Size: 862
+Filename: 3rd-party-feed-configs_1.2-r0_pulse4kmini.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: abcom-bootargs-pulse4kmini-dbg
+Version: 1.0-20210624
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 37efbe9e4fe97bc914a24f2dc71c09b1
+SHA256sum: 4390fb92c5ea306b1db63c113aad32b3c5449e66eb42f2b610014ad147ed8937
+Size: 564
+Filename: abcom-bootargs-pulse4kmini-dbg_1.0-20210624_pulse4kmini.ipk
+Source: abcom-bootargs-pulse4kmini.bb
+Description: pulse4kmini partitions bootargs files - Debugging files
+OE: abcom-bootargs-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-bootargs-pulse4kmini-dev
+Version: 1.0-20210624
+Recommends: abcom-bootargs-pulse4kmini (>= 1.0-20210624), abcom-bootargs-pulse4kmini (<< 1.0-20210624.0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: c94c3c08b37f44de05c83625b0de6b83
+SHA256sum: 962eb17c6009655364d6ecd677f35f2963d8d677528cd9d4c389b9bf581a6aaf
+Size: 614
+Filename: abcom-bootargs-pulse4kmini-dev_1.0-20210624_pulse4kmini.ipk
+Source: abcom-bootargs-pulse4kmini.bb
+Description: pulse4kmini partitions bootargs files - Development files
+OE: abcom-bootargs-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-bootargs-pulse4kmini
+Version: 1.0-20210624
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 00c44c2e1273023596e654b4633522c3
+SHA256sum: 5457b57b371f4f747bc0c8b6d886f2e2541e439ff718ea981d71fc317f68823f
+Size: 1764
+Filename: abcom-bootargs-pulse4kmini_1.0-20210624_pulse4kmini.ipk
+Source: abcom-bootargs-pulse4kmini.bb
+Description: pulse4kmini partitions bootargs files
+OE: abcom-bootargs-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-bootlogo-pulse4kmini-dbg
+Version: 1.0-20210624
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 923b33d6b808d06ec6fb5ff2d50ddad8
+SHA256sum: f50f7d5c4e925283056213b24f252defe2f428553b1687a53ea8ee8c66671789
+Size: 556
+Filename: abcom-bootlogo-pulse4kmini-dbg_1.0-20210624_pulse4kmini.ipk
+Source: abcom-bootlogo-pulse4kmini.bb
+Description: pulse4kmini bootlogo files - Debugging files
+OE: abcom-bootlogo-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-bootlogo-pulse4kmini-dev
+Version: 1.0-20210624
+Recommends: abcom-bootlogo-pulse4kmini (>= 1.0-20210624), abcom-bootlogo-pulse4kmini (<< 1.0-20210624.0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 392d8195308e48f286ce2af1f7b4e20b
+SHA256sum: cf84d45eae05bff26916aec6188ac5a88d06539ab1fc3c65ced6a90acf23a05f
+Size: 604
+Filename: abcom-bootlogo-pulse4kmini-dev_1.0-20210624_pulse4kmini.ipk
+Source: abcom-bootlogo-pulse4kmini.bb
+Description: pulse4kmini bootlogo files - Development files
+OE: abcom-bootlogo-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-bootlogo-pulse4kmini
+Version: 1.0-20210624
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 617399496e273daee506f137c5fb6b10
+SHA256sum: c780f0aae5c8205aa2a3de7ac210488a241e73d79620cb6c8da7c78a9187fc1a
+Size: 492
+Filename: abcom-bootlogo-pulse4kmini_1.0-20210624_pulse4kmini.ipk
+Source: abcom-bootlogo-pulse4kmini.bb
+Description: pulse4kmini bootlogo files
+OE: abcom-bootlogo-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-dvb-modules-pulse4kmini-dbg
+Version: 4.4.176+20261126-r0
+Recommends: glibc-dbg, libgcc-dbg
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 50b927e27c8de99ac9ad047a1b102978
+SHA256sum: 441537cae6ab12fc4ea05551db452f704a2c5f12c36af82a8c4c4374aa5699af
+Size: 598
+Filename: abcom-dvb-modules-pulse4kmini-dbg_4.4.176+20261126-r0_pulse4kmini.ipk
+Source: abcom-dvb-modules-pulse4kmini.bb
+Description: Hardware drivers for pulse4kmini - Debugging files
+OE: abcom-dvb-modules-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-dvb-modules-pulse4kmini-dev
+Version: 4.4.176+20261126-r0
+Recommends: abcom-dvb-modules-pulse4kmini (= 4.4.176+20261126-r0), glibc-dev, initscripts-dev, libgcc-dev, libjpeg-turbo-dev, pulseaudio-lib-rtp-dev, update-rc.d-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: c1e41bf4c86179c6c40a67db5da6b3df
+SHA256sum: 013663ea58e8a7ddecd61bcce0c5332b48b1a8265d840f0fe7e02eddebfd1e20
+Size: 660
+Filename: abcom-dvb-modules-pulse4kmini-dev_4.4.176+20261126-r0_pulse4kmini.ipk
+Source: abcom-dvb-modules-pulse4kmini.bb
+Description: Hardware drivers for pulse4kmini - Development files
+OE: abcom-dvb-modules-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-dvb-modules-pulse4kmini
+Version: 4.4.176+20261126-r0
+Depends: libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libjpeg-turbo, pulseaudio-lib-rtp
+Recommends: update-rc.d
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 82661c2796413d8e50c654f21eb109d3
+SHA256sum: ec61badc474a60bd7cb38ee03ebb8c5c1be537ef18208ec81dc7ecb2b3beb3ae
+Size: 4590434
+Filename: abcom-dvb-modules-pulse4kmini_4.4.176+20261126-r0_pulse4kmini.ipk
+Source: abcom-dvb-modules-pulse4kmini.bb
+Description: Hardware drivers for pulse4kmini
+OE: abcom-dvb-modules-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-fastboot-pulse4kmini-dbg
+Version: 1.0-20210624
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: de0d50ace94841c4e9b79bb5f411148b
+SHA256sum: bc0ed43f2d5f0ef1e99e4f2f55f685d45e4384eca81a685a5b896843d6cf104f
+Size: 556
+Filename: abcom-fastboot-pulse4kmini-dbg_1.0-20210624_pulse4kmini.ipk
+Source: abcom-fastboot-pulse4kmini.bb
+Description: pulse4kmini fastboot files - Debugging files
+OE: abcom-fastboot-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-fastboot-pulse4kmini-dev
+Version: 1.0-20210624
+Recommends: abcom-fastboot-pulse4kmini (>= 1.0-20210624), abcom-fastboot-pulse4kmini (<< 1.0-20210624.0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: dcc5afb25a59ac591de5e095e0f2f22b
+SHA256sum: 0850a364d4eacfd2d3eb5afeadb50db1a6cced6f977bebc5f65d6f2ef2362cca
+Size: 604
+Filename: abcom-fastboot-pulse4kmini-dev_1.0-20210624_pulse4kmini.ipk
+Source: abcom-fastboot-pulse4kmini.bb
+Description: pulse4kmini fastboot files - Development files
+OE: abcom-fastboot-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-fastboot-pulse4kmini
+Version: 1.0-20210624
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: d2ab00fe30e3880d2f9fd85f9398d4bb
+SHA256sum: b48533ff41c36ef59fa792581e789dd43015ee11fdab29e3fc5c1419db943b0f
+Size: 419982
+Filename: abcom-fastboot-pulse4kmini_1.0-20210624_pulse4kmini.ipk
+Source: abcom-fastboot-pulse4kmini.bb
+Description: pulse4kmini fastboot files
+OE: abcom-fastboot-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-param-pulse4kmini-dbg
+Version: 1.0-20210624
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 4b100344cc5cb7779ff8e991235ea76b
+SHA256sum: 3d05569fd5803ce68de1c9ea86ec29b026b4d35b8107a31f51bf88793f08d604
+Size: 558
+Filename: abcom-param-pulse4kmini-dbg_1.0-20210624_pulse4kmini.ipk
+Source: abcom-param-pulse4kmini.bb
+Description: pulse4kmini parameters files - Debugging files
+OE: abcom-param-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-param-pulse4kmini-dev
+Version: 1.0-20210624
+Recommends: abcom-param-pulse4kmini (>= 1.0-20210624), abcom-param-pulse4kmini (<< 1.0-20210624.0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: c58b0470a406ab8367101ff12e153873
+SHA256sum: 0513c18496651f8c7afd1753fca198ba4e6131d74c79993b0b667be94bea92d8
+Size: 606
+Filename: abcom-param-pulse4kmini-dev_1.0-20210624_pulse4kmini.ipk
+Source: abcom-param-pulse4kmini.bb
+Description: pulse4kmini parameters files - Development files
+OE: abcom-param-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-param-pulse4kmini
+Version: 1.0-20210624
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2e1a7a3994d84cc554a06f85a7d9f08b
+SHA256sum: 3f6d82a46e0456a7c9e20f622ff12f1d12464639604e962b8f712469c2332078
+Size: 492
+Filename: abcom-param-pulse4kmini_1.0-20210624_pulse4kmini.ipk
+Source: abcom-param-pulse4kmini.bb
+Description: pulse4kmini parameters files
+OE: abcom-param-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-recovery-pulse4kmini-dbg
+Version: 1.0-20210624
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 599ff8fdbf51b063257637a6b9387f30
+SHA256sum: 59ba2007c5c3a2ad97b8c391fe6cea4d41f32c791049ad4418af743993373e00
+Size: 562
+Filename: abcom-recovery-pulse4kmini-dbg_1.0-20210624_pulse4kmini.ipk
+Source: abcom-recovery-pulse4kmini.bb
+Description: pulse4kmini parameters files - Debugging files
+OE: abcom-recovery-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-recovery-pulse4kmini-dev
+Version: 1.0-20210624
+Recommends: abcom-recovery-pulse4kmini (>= 1.0-20210624), abcom-recovery-pulse4kmini (<< 1.0-20210624.0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: bd6e39aa47ebf652d08e31bdad158944
+SHA256sum: 3837285ddf663f9035c8a380479770575c5acf0f7dc3055eae1a8bf06a4761a9
+Size: 608
+Filename: abcom-recovery-pulse4kmini-dev_1.0-20210624_pulse4kmini.ipk
+Source: abcom-recovery-pulse4kmini.bb
+Description: pulse4kmini parameters files - Development files
+OE: abcom-recovery-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: abcom-recovery-pulse4kmini
+Version: 1.0-20210624
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 911d64996121da067ea6af9876bc9b35
+SHA256sum: 72f3051503edb862f74674d85a6fc7717b623beb6d8ec60b25ed0642468a82cc
+Size: 496
+Filename: abcom-recovery-pulse4kmini_1.0-20210624_pulse4kmini.ipk
+Source: abcom-recovery-pulse4kmini.bb
+Description: pulse4kmini parameters files
+OE: abcom-recovery-pulse4kmini
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: ax88179-178a-dbg
+Version: 1.4.0-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ed1dcb15997b4e5fe2a6ea6c1c91e79d
+SHA256sum: fd46561b2e9951686f7f00891128781d36b9385c052adbddab6de1b3e15fb6bb
+Size: 5486
+Filename: ax88179-178a-dbg_1.4.0-r0_pulse4kmini.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ASIX AX88179_178A USB 3.0/2.0 Gigabit Ethernet Network Adapter - Debugging files
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: ax88179-178a-dev
+Version: 1.4.0-r0
+Recommends: ax88179-178a (= 1.4.0-r0), kernel-4.4.176-dev, kernel-module-ax88179-178a-4.4.176-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 7e2e5ff810e7db248918c183f578fd8f
+SHA256sum: 8e3a9a9badb207e41c68d17a99a858e162c6ee070f081ec06f6ca3276d96b9f8
+Size: 678
+Filename: ax88179-178a-dev_1.4.0-r0_pulse4kmini.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ASIX AX88179_178A USB 3.0/2.0 Gigabit Ethernet Network Adapter - Development files
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: ax88179-178a
+Version: 1.4.0-r0
+Depends: kernel-module-ax88179-178a-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 733d3907b1ad359c680c0a3a37b99354
+SHA256sum: ac4d358079953b569b4f9137312e332d7862720a8af83f9b19397d47c77ddbd4
+Size: 576
+Filename: ax88179-178a_1.4.0-r0_pulse4kmini.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ASIX AX88179_178A USB 3.0/2.0 Gigabit Ethernet Network Adapter
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dbg
+Version: 3.0.14-rGCC~162
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 715606b7a5a8851297a4ac8582ebd9ca
+SHA256sum: bcf0e0b3a55836f9267fefcab251dd3d69ddc6a45db2d2e02e9d665b9f12cf16
+Size: 632
+Filename: base-files-dbg_3.0.14-rGCC~162_pulse4kmini.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Debugging files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dev
+Version: 3.0.14-rGCC~162
+Recommends: base-files (= 3.0.14-rGCC~162)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5e73a30dadbdf7f998a3670657b2fb53
+SHA256sum: 0566e4fb109d3d0f7923548c756bc54e1ef15b033efa804c0ddb3d815cf47f92
+Size: 668
+Filename: base-files-dev_3.0.14-rGCC~162_pulse4kmini.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Development files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-doc
+Version: 3.0.14-rGCC~162
+Section: doc
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 04d37938c0d4bf8ac020a4e29da3585f
+SHA256sum: f0b8e99cd8c5090154c5636976cda4514dcf02a2d3347ab2c4071dea6609fc7b
+Size: 744
+Filename: base-files-doc_3.0.14-rGCC~162_pulse4kmini.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Documentation files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files
+Version: 3.0.14-rGCC~162
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 8e1a24de6240cb6bff21f933f06f4377
+SHA256sum: e71e1dcafade04281b5ad04935bfd7a295d1a54dacbb6ae0e8c902d4780e069e
+Size: 3794
+Filename: base-files_3.0.14-rGCC~162_pulse4kmini.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: dmxcsa-dbg
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: eb4f582d4a0ee79755c6a8f597566d1f
+SHA256sum: 39befbc1143a21b3f94436e5231282be05a4bf107be52e399cc96baffc92153a
+Size: 35678
+Filename: dmxcsa-dbg_2.1.0-git326+417f9a70+417f9a7ba5-r0_pulse4kmini.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Debugging files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa-dev
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Recommends: dmxcsa (= 2.1.0-git326+417f9a70+417f9a7ba5-r0), initscripts-dev, kernel-4.4.176-dev, kernel-module-dmxcsa-4.4.176-dev, update-rc.d-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2438309602d7ba48c47edbdc04629695
+SHA256sum: 9a2e04a62ed3f548d88b61bb74245a68483d8e51197885a0ae4baac2904ffb03
+Size: 832
+Filename: dmxcsa-dev_2.1.0-git326+417f9a70+417f9a7ba5-r0_pulse4kmini.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Development files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Depends: kernel-module-dmxcsa-4.4.176
+Recommends: enigma2-plugin-extensions-dmxcsamonitor, update-rc.d
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ca5691bb3d5315661bc352b7bf3ed9f2
+SHA256sum: 2344d7589a15aa393ac883928175e9f2c09b556be5e8da6df896e5c1d0d3f083
+Size: 1210
+Filename: dmxcsa_2.1.0-git326+417f9a70+417f9a7ba5-r0_pulse4kmini.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma-info
+Version: GCC-16.2-r0
+Replaces: enigma-kernel-module
+Conflicts: enigma-kernel-module
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: e2d04893186ad45c8c550948db921adb
+SHA256sum: 27bd4c1c4a7a3fdaba8d9c9e0f88c32b0f2cf616f01fa1be5a72e0efb6763a10
+Size: 1410
+Filename: enigma-info_GCC-16.2-r0_pulse4kmini.ipk
+Source: enigma-info.bb
+Description: enigma.info used by BoxInfo
+OE: enigma-info
+License: GPL-2.0-only
+Priority: required
+
+Package: kernel-module-8192cu-4.4.176
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Depends: kernel-4.4.176
+Provides: kernel-module-8192cu
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 70e734b89577265fa3904076ce5bd41d
+SHA256sum: f947000fef2e5945e64bd990c50db078f190aa0b3b819a89144dd7c318f8ebef
+Size: 259228
+Filename: kernel-module-8192cu-4.4.176_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_pulse4kmini.ipk
+Source: rtl8192cu.bb
+Description: 8192cu kernel module
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8192eu-4.4.176
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8192eu
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 90900869f63348e137d3939ceaca4634
+SHA256sum: 08248adefc0424ce06767cd8cf0478b9b0e37d3e175606c14760ffd12ddf67fd
+Size: 746640
+Filename: kernel-module-8192eu-4.4.176_5.11.2.3+git48+f398c860+f398c8657b-r2.1_pulse4kmini.ipk
+Source: rtl8192eu.bb
+Description: 8192eu kernel module
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: kernel-module-8192fu-4.4.176
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8192fu
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 7cbbd8d36b87dc0412ef65868ac394ff
+SHA256sum: bb84ddefbc42f3e1992917923449d7ca3feaf58d638418ee66af7e9b65abd73f
+Size: 975358
+Filename: kernel-module-8192fu-4.4.176_1.0+git8+5be74d90+5be74d9182-r2.1_pulse4kmini.ipk
+Source: rtl8192fu.bb
+Description: 8192fu kernel module
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8723au-4.4.176
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Depends: kernel-4.4.176
+Provides: kernel-module-8723au
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 4e210687f39e560baafeb1515a03142b
+SHA256sum: c8340d131cde483b8cc00c3c1a2cd45e7e031921a7a4cc78967bd3ef2a04e727
+Size: 468624
+Filename: kernel-module-8723au-4.4.176_4.1.6+git9+123435d0+123435d68f-r1.1_pulse4kmini.ipk
+Source: rt8723a.bb
+Description: 8723au kernel module
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8812au-4.4.176
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8812au
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: cb86fd95097e80534fde8ed43b8a280e
+SHA256sum: 385574fe62cac6800bdd3e533cc8cc2b7333bfe9ed17f38ce92a4b5e389c99c1
+Size: 949966
+Filename: kernel-module-8812au-4.4.176_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_pulse4kmini.ipk
+Source: rtl88xxau.bb
+Description: 8812au kernel module
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8814au-4.4.176
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8814au
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: addedfed95e445d6f16a1b7dfed01575
+SHA256sum: 0f05fb40838ec0a3e0e44c42606446c705c5b719394d9e435840a94f24558d51
+Size: 931428
+Filename: kernel-module-8814au-4.4.176_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_pulse4kmini.ipk
+Source: rt8814au.bb
+Description: 8814au kernel module
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8821au-4.4.176
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8821au
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 68be446725af1f73dc70bb11954a83ab
+SHA256sum: 9a898522477d038db8a847f486bb8fa17992cd6742eead06ff2de0f795bcca51
+Size: 976100
+Filename: kernel-module-8821au-4.4.176_1.0+git265+c64d0520+c64d052e93-r1.1_pulse4kmini.ipk
+Source: rtl8821au.bb
+Description: 8821au kernel module
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8821cu-4.4.176
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8821cu
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f09442197614066ebb997c46c755e45a
+SHA256sum: 2ffaa8327b8e5eb132a9c5eeeddf8cc11abf35517000b81aed2bb8e346f9449e
+Size: 1134642
+Filename: kernel-module-8821cu-4.4.176_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_pulse4kmini.ipk
+Source: rt8821cu.bb
+Description: 8821cu kernel module
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8822bu-4.4.176
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8822bu
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 386523ea63bf908556fd74c5087e00ae
+SHA256sum: 284bdf75ba69ff57b038cca8477f8be374d95ce8c934cc58fb78146f69cac4a6
+Size: 1282378
+Filename: kernel-module-8822bu-4.4.176_5.8.7+git238+fc903bb0+fc903bb238-r3.1_pulse4kmini.ipk
+Source: rtl88x2bu.bb
+Description: 8822bu kernel module
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8852bu-4.4.176
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8852bu
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5787fd6ca9bbf9b459d9fefd61f8518a
+SHA256sum: 94e5ddaa06970f15c99a4d9c7abfb22c518f5bb4953890d8112497b0eef01c25
+Size: 2190226
+Filename: kernel-module-8852bu-4.4.176_1.0+git47+11299950+1129995f66-r2.1_pulse4kmini.ipk
+Source: rtl8852bu.bb
+Description: 8852bu kernel module
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8852cu-4.4.176
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-8852cu
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 99ef934979fbfaf69f3d9177443d662f
+SHA256sum: 5c67e631f14fce3ba537279f3b5a4ad3f872b28ac3c7a986456d44b0710d279b
+Size: 2858386
+Filename: kernel-module-8852cu-4.4.176_1.0+git52+3fa67b10+3fa67b1f73-r3.1_pulse4kmini.ipk
+Source: rtl8852cu.bb
+Description: 8852cu kernel module
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-ax88179-178a-4.4.176
+Version: 1.4.0-r0
+Depends: kernel-4.4.176
+Provides: kernel-module-ax88179-178a
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 629aa075a2097fe8ce4a96646425704c
+SHA256sum: a78fcfb46d8b4ef861cd427a4108010cfcd7a63f7fe4e9a2b6cfb0bf0482a065
+Size: 12908
+Filename: kernel-module-ax88179-178a-4.4.176_1.4.0-r0_pulse4kmini.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ax88179-178a kernel module
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-dmxcsa-4.4.176
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Depends: kernel-4.4.176
+Provides: kernel-module-dmxcsa
+Replaces: kernel-module-dmxcsa
+Conflicts: kernel-module-dmxcsa
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2a072ed6fd2db1c0b326c47fb6cebbe5
+SHA256sum: 5aa3058826969ca93b5ff8db04682f0be49452f2e0dc36779483750ae0002f41
+Size: 136460
+Filename: kernel-module-dmxcsa-4.4.176_2.1.0-git326+417f9a70+417f9a7ba5-r0_pulse4kmini.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa kernel module
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: kernel-module-mali-3798mv200-dbg
+Version: r7p0-00rel0-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 947962a2bdb9d026d498b75a00932641
+SHA256sum: 9c121ec63a26d1f123b9b93ba1b5bfe3adecc3bceace4fc3f427d2ced3b62b13
+Size: 69452
+Filename: kernel-module-mali-3798mv200-dbg_r7p0-00rel0-r0_pulse4kmini.ipk
+Source: kernel-module-mali-3798mv200_r7p0-00rel0.bb
+Description: Open Source Mali Utgard GPU Kernel Drivers - Debugging files
+OE: kernel-module-mali-3798mv200
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-mali-3798mv200-dev
+Version: r7p0-00rel0-r0
+Recommends: kernel-4.4.176-dev, kernel-module-mali-3798mv200 (= r7p0-00rel0-r0), kernel-module-mali-4.4.176-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 93342b87d32c6629a9a4fd3224cfc0d0
+SHA256sum: 43408d99fb5c635c6749333a80abb2e11bca764863eec7a9734866f4791b8b1a
+Size: 640
+Filename: kernel-module-mali-3798mv200-dev_r7p0-00rel0-r0_pulse4kmini.ipk
+Source: kernel-module-mali-3798mv200_r7p0-00rel0.bb
+Description: Open Source Mali Utgard GPU Kernel Drivers - Development files
+OE: kernel-module-mali-3798mv200
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-mali-3798mv200
+Version: r7p0-00rel0-r0
+Depends: kernel-module-mali-4.4.176
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 1219400b362827eb7b150874fa3e848e
+SHA256sum: e1a3eb14f175213cbdb563f8384187c92495245c44b11038cc56ee740c154b07
+Size: 654
+Filename: kernel-module-mali-3798mv200_r7p0-00rel0-r0_pulse4kmini.ipk
+Source: kernel-module-mali-3798mv200_r7p0-00rel0.bb
+Description: Open Source Mali Utgard GPU Kernel Drivers
+OE: kernel-module-mali-3798mv200
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-mali-4.4.176
+Version: r7p0-00rel0-r0
+Depends: kernel-4.4.176
+Provides: kernel-module-mali
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ee008b51e3771f892b315949c01fca31
+SHA256sum: 505758fcdcec7c824a43d0cd1dffe93c2272319c55d346375fcd16be77d6fae4
+Size: 151812
+Filename: kernel-module-mali-4.4.176_r7p0-00rel0-r0_pulse4kmini.ipk
+Source: kernel-module-mali-3798mv200_r7p0-00rel0.bb
+Description: mali kernel module
+OE: kernel-module-mali-3798mv200
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-mt7601usta-4.4.176
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Depends: kernel-4.4.176
+Provides: kernel-module-mt7601usta
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f31bb548a80bfdf89de5179f9786250d
+SHA256sum: aaffdcc082983042ab6bdafb5259fbad3a9ab9c8feb789e1caf609ce3b7de0ff
+Size: 469558
+Filename: kernel-module-mt7601usta-4.4.176_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_pulse4kmini.ipk
+Source: mt7601u.bb
+Description: mt7601usta kernel module
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-mt7650u-sta-4.4.176
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Depends: kernel-4.4.176
+Provides: kernel-module-mt7650u-sta
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f244e5de64640b7d116ac2af5ff7eb65
+SHA256sum: b625d436d03f18fb02b81bf835e60b26b2255528ab65f66368dafa8d1640ff09
+Size: 509162
+Filename: kernel-module-mt7650u-sta-4.4.176_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_pulse4kmini.ipk
+Source: mt7610u.bb
+Description: mt7650u-sta kernel module
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-r8723bs-4.4.176
+Version: 4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-r8723bs
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b5160c5cfcaef59d185c126dfa5e1a43
+SHA256sum: 0cd829b59433bdbafade2edde73b9f3b81eb8252dc57d4390ea15a831fd78977
+Size: 631334
+Filename: kernel-module-r8723bs-4.4.176_4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1_pulse4kmini.ipk
+Source: rt8723bs.bb
+Description: r8723bs kernel module
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-rtk-btusb-4.4.176
+Version: git-r0.1
+Depends: kernel-4.4.176, kernel-module-bluetooth-4.4.176
+Provides: kernel-module-rtk-btusb
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 9906a8ec7f376cc5c2e2daf7066f6885
+SHA256sum: f2dea0e92130898af28475801e16c1d37bdbf20b4b9e957771e563c415975872
+Size: 35400
+Filename: kernel-module-rtk-btusb-4.4.176_git-r0.1_pulse4kmini.ipk
+Source: rtk-btusb_git.bb
+Description: rtk-btusb kernel module
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: kernel-module-rtl8188fu-4.4.176
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Depends: kernel-4.4.176, kernel-module-cfg80211-4.4.176
+Provides: kernel-module-rtl8188fu
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 8949eede8b1d0a420e8e2c4d72227081
+SHA256sum: 206afd5c6838d7b24d4ab86d3fb134779427d36507ca05f7e8d7a0760bb340a7
+Size: 645394
+Filename: kernel-module-rtl8188fu-4.4.176_git47+d1b39b60+d1b39b6f03-r1.1_pulse4kmini.ipk
+Source: rt8188fu.bb
+Description: rtl8188fu kernel module
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-wireguard-4.4.176
+Version: 1.0.20220627-r2
+Depends: kernel-4.4.176
+Provides: kernel-module-wireguard
+Recommends: kernel-module-ip6-udp-tunnel-4.4.176, kernel-module-udp-tunnel-4.4.176
+Section: networking
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 53bc44c0ccb07593a4237955c7b0c36d
+SHA256sum: ce2a9a21b1fb911348e382d59b6de2f7d6a0da98f533889a34d9f42ffc86b669
+Size: 86472
+Filename: kernel-module-wireguard-4.4.176_1.0.20220627-r2_pulse4kmini.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: wireguard kernel module
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-wireguard
+Version: 1.0.20220627-r2
+Depends: kernel-module-wireguard-4.4.176
+Provides: wireguard-module
+Recommends: kernel-module-xt-hashlimit
+Section: networking
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 0b3222afc312884448c97a26b866223c
+SHA256sum: c8e2b7ea3ab4cc04107e35ed14034ffd01cb9d0b511f6eba61a458b815e02f24
+Size: 772
+Filename: kernel-module-wireguard_1.0.20220627-r2_pulse4kmini.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: WireGuard is an extremely simple yet fast and modern VPN
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7601u-dbg
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 4fbaa9142317748e5911f25bba349ae2
+SHA256sum: 4f192e3c7675559a995078c65c1808b099d7f63dcb4b6d2272c004bc704b4c1f
+Size: 139764
+Filename: mt7601u-dbg_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_pulse4kmini.ipk
+Source: mt7601u.bb
+Description: mediatek 7601 v3.0.0.4 - Debugging files
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7601u-dev
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Recommends: kernel-4.4.176-dev, kernel-module-mt7601usta-4.4.176-dev, mt7601u (= 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: bc1c84dbac04a85c584c16a5a113f13f
+SHA256sum: 3f94e88bce811f7d4a638b744ab8869a6f554df9ff01a67fa7c1c4b96788a072
+Size: 646
+Filename: mt7601u-dev_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_pulse4kmini.ipk
+Source: mt7601u.bb
+Description: mediatek 7601 v3.0.0.4 - Development files
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7601u
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Depends: kernel-module-mt7601usta-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 41ea501324805a2cf279c43548477c23
+SHA256sum: 6f0a6f0084fa273feb243cc26731f4f88ef9d7bd3081d3f56e405559e97965e8
+Size: 1590
+Filename: mt7601u_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_pulse4kmini.ipk
+Source: mt7601u.bb
+Description: mediatek 7601 v3.0.0.4
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7610u-dbg
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a511d775c9886a580e8321e6310b7a14
+SHA256sum: 6c553071073775635590b106d39b6148bb9b4d79d8a00422b6dc890328ce2430
+Size: 4348986
+Filename: mt7610u-dbg_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_pulse4kmini.ipk
+Source: mt7610u.bb
+Description: mt7610u version 3.0.0.2+git-r1.1 - Debugging files
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7610u-dev
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Recommends: kernel-4.4.176-dev, kernel-module-mt7650u-sta-4.4.176-dev, mt7610u (= 3.0.0.2+git8+ba365e40+ba365e47da-r1.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b3b83e4f5cd0cd3c267eb6fb657a7bc1
+SHA256sum: e5096cba2a26e73137ca25a245b1a76352586ebbfa67c4684440d48bfa5b60f3
+Size: 686
+Filename: mt7610u-dev_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_pulse4kmini.ipk
+Source: mt7610u.bb
+Description: mt7610u version 3.0.0.2+git-r1.1 - Development files
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7610u
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Depends: kernel-module-mt7650u-sta-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 3c49d5f7454f9fddd921fcf35f54d398
+SHA256sum: 82558cd6119974bd67567b2329d195f4ede1c32fecb86fee193813675e0f0455
+Size: 2124
+Filename: mt7610u_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_pulse4kmini.ipk
+Source: mt7610u.bb
+Description: mt7610u version 3.0.0.2+git-r1.1
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-dbg
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini
+Recommends: glibc-dbg
+Section: devel
+Architecture: pulse4kmini
+Maintainer: oe-alliance team
+MD5Sum: 3c656f228a45a85ffcafe75423e7a6e3
+SHA256sum: 32321af3297dff857089d29bd8194c52776207b77f7dbdabfceaa7ee4ff52982
+Size: 101310
+Filename: oe-alliance-branding-dbg_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini_pulse4kmini.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-pulse4kmini - Debugging files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-dev
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini
+Recommends: glibc-dev, oe-alliance-branding (= GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini), python3-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: oe-alliance team
+MD5Sum: 36ee4838973fabb96b8ca590b341ba2a
+SHA256sum: 21a542b9c6e741358b1c3db9610df6abaa66393b989c7c130d2afe9da0338347
+Size: 644
+Filename: oe-alliance-branding-dev_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini_pulse4kmini.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-pulse4kmini - Development files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-src
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini
+Section: devel
+Architecture: pulse4kmini
+Maintainer: oe-alliance team
+MD5Sum: 2f1aebe7b66a0d532ab9dba49be0743a
+SHA256sum: ee4d16ad7ee082894f12b4e7fb548236a88634e4141f6e75f8774833bc251209
+Size: 4392
+Filename: oe-alliance-branding-src_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini_pulse4kmini.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-pulse4kmini - Source files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Section: base
+Architecture: pulse4kmini
+Maintainer: oe-alliance team
+MD5Sum: e8f4af46ea1f5057d7d7a0341437fc4f
+SHA256sum: 3c536d2670bd1c39850745bf0c09c5b9e7b160ca11f5f2eec725fb473304cfe9
+Size: 145350
+Filename: oe-alliance-branding_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-pulse4kmini_pulse4kmini.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-pulse4kmini
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dbg
+Version: GCC-16.2+git156+a4685140+a468514620-r4-pulse4kmini
+Section: devel
+Architecture: pulse4kmini
+Maintainer: OE-Alliance
+MD5Sum: d8c516a4cea8af792f75cc720d9ff4fe
+SHA256sum: 7680ca7e0a904b3ee3380d2905ef12c9cdc5a4faa41c107f3b15daddea49e528
+Size: 612
+Filename: oe-alliance-remote-dbg_GCC-16.2+git156+a4685140+a468514620-r4-pulse4kmini_pulse4kmini.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r4-pulse4kmini - Debugging files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dev
+Version: GCC-16.2+git156+a4685140+a468514620-r4-pulse4kmini
+Recommends: oe-alliance-remote (= GCC-16.2+git156+a4685140+a468514620-r4-pulse4kmini)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: OE-Alliance
+MD5Sum: 948f534ad1a2eaa53bfba0fe056d1834
+SHA256sum: c984c6777e500a6087926272e77d0a3fc74f99bc7d3f392f6997a3d36fb03b60
+Size: 648
+Filename: oe-alliance-remote-dev_GCC-16.2+git156+a4685140+a468514620-r4-pulse4kmini_pulse4kmini.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r4-pulse4kmini - Development files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote
+Version: GCC-16.2+git156+a4685140+a468514620-r4-pulse4kmini
+Section: base
+Architecture: pulse4kmini
+Maintainer: OE-Alliance
+MD5Sum: 9e0a46d282dcb6117c6e446639f387c2
+SHA256sum: 729a63552d7dd4d992b3996a6d1811350257cf0a756366f8d26cd95452f85a36
+Size: 1127446
+Filename: oe-alliance-remote_GCC-16.2+git156+a4685140+a468514620-r4-pulse4kmini_pulse4kmini.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r4-pulse4kmini
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: opkg-arch-config-dbg
+Version: 1.0-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: bb6daf271b800a0f28a90c1a16796ed2
+SHA256sum: 85b912cec9509cc313ea5720b4ce6e362d4db9b37b2712411fbbf5905ecaa325
+Size: 588
+Filename: opkg-arch-config-dbg_1.0-r0_pulse4kmini.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Debugging files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config-dev
+Version: 1.0-r0
+Recommends: opkg-arch-config (= 1.0-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 96fc27a2a4171c6b5946799f31c9e648
+SHA256sum: 4bb59a6553c9f2c5bf93c7370c59fb9f4693587116d7c514d71d3a9f0ce4111d
+Size: 622
+Filename: opkg-arch-config-dev_1.0-r0_pulse4kmini.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Development files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config
+Version: 1.0-r0
+Provides: opkg-config-base
+Replaces: opkg-config-base
+Conflicts: opkg-config-base
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f37439a115f18469904625cda4fae9ac
+SHA256sum: e8c76d31bae6b3dfcf212377de60c0feb03ad4b5a3436e41e7b28db7889ff2b9
+Size: 800
+Filename: opkg-arch-config_1.0-r0_pulse4kmini.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: rt8188fu-dbg
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 519dfb71e57f0b3549c1ba57befd6fac
+SHA256sum: 929acaf5fb4daf507c99eefe20b0f0c310dea0ee3fdbd5a405c883779863fbca
+Size: 254926
+Filename: rt8188fu-dbg_git47+d1b39b60+d1b39b6f03-r1.1_pulse4kmini.ipk
+Source: rt8188fu.bb
+Description: Realtek rtl8188fu - Debugging files
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8188fu-dev
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Recommends: kernel-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, kernel-module-rtl8188fu-4.4.176-dev, rt8188fu (= git47+d1b39b60+d1b39b6f03-r1.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6c5346e6e91fd29a905429449ed54c65
+SHA256sum: 57c39aeaf262f72905a251c94c8914e958d6b8f022a49ca2fddd7b4670b33e40
+Size: 654
+Filename: rt8188fu-dev_git47+d1b39b60+d1b39b6f03-r1.1_pulse4kmini.ipk
+Source: rt8188fu.bb
+Description: Realtek rtl8188fu - Development files
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8188fu
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Depends: kernel-module-rtl8188fu-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: bf9f29432a4398a8dcf4588e35ac8e80
+SHA256sum: 92c848e0035cb8a197a086da870f24a208336285b11e3c95f3e268be52bb02d1
+Size: 542
+Filename: rt8188fu_git47+d1b39b60+d1b39b6f03-r1.1_pulse4kmini.ipk
+Source: rt8188fu.bb
+Description: Realtek rtl8188fu
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723a-dbg
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5cbf35e7ae8348178fc9b50255fd57f9
+SHA256sum: 0c04c8f6ea6d3ec0a5aff3c1aa0446933a4c255e43c53e38f281197fc28c432c
+Size: 169448
+Filename: rt8723a-dbg_4.1.6+git9+123435d0+123435d68f-r1.1_pulse4kmini.ipk
+Source: rt8723a.bb
+Description: Realtek 8723A v1.0 - Debugging files
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723a-dev
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Recommends: kernel-4.4.176-dev, kernel-module-8723au-4.4.176-dev, rt8723a (= 4.1.6+git9+123435d0+123435d68f-r1.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 92c2efd664755f8c44b99d8881a9f57d
+SHA256sum: 67fb7019160e1204e73b4be356409942b935a988cb47bc474b95168de17de1aa
+Size: 654
+Filename: rt8723a-dev_4.1.6+git9+123435d0+123435d68f-r1.1_pulse4kmini.ipk
+Source: rt8723a.bb
+Description: Realtek 8723A v1.0 - Development files
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723a
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Depends: kernel-module-8723au-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f13e9f7be5914c47713634550a581c90
+SHA256sum: 3cebb76f9c37e07f58a958437147a3d8914d4be576491317053e1489a8fe03f5
+Size: 550
+Filename: rt8723a_4.1.6+git9+123435d0+123435d68f-r1.1_pulse4kmini.ipk
+Source: rt8723a.bb
+Description: Realtek 8723A v1.0
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723bs-dbg
+Version: 4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 87293ecdb708bacf3af50441683ccc76
+SHA256sum: 5a699e51d085a84c9d0fa993535b276cec566adf89807e873b12bc2384e0c46b
+Size: 206926
+Filename: rt8723bs-dbg_4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1_pulse4kmini.ipk
+Source: rt8723bs.bb
+Description: Driver for Realtek 8723BS wireless/bluetooth devices - Debugging files
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723bs-dev
+Version: 4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1
+Recommends: kernel-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, kernel-module-r8723bs-4.4.176-dev, rt8723bs (= 4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 66513d544e6ffab22c8a657996ad6be5
+SHA256sum: fc8ffb5e2b30e06a364db417c412fe032f37ac1acc58c1c0e8b5b1ec151e9ffb
+Size: 686
+Filename: rt8723bs-dev_4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1_pulse4kmini.ipk
+Source: rt8723bs.bb
+Description: Driver for Realtek 8723BS wireless/bluetooth devices - Development files
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723bs
+Version: 4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1
+Depends: kernel-module-r8723bs-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ca5f35965df15f8f1c8f93c84586d413
+SHA256sum: 3461683d49dcb2037bf262c3c259a4f458548629c436f65ba2f78403d89a81f9
+Size: 574
+Filename: rt8723bs_4.4.1+git23+8a2ed6a-4.4.1760+8a2ed6ade1-r4.1_pulse4kmini.ipk
+Source: rt8723bs.bb
+Description: Driver for Realtek 8723BS wireless/bluetooth devices
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8814au-dbg
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 7e486612376bddea8b9eb63268f33a99
+SHA256sum: 9f19fdf71eff7ed8a87df2f1e5a74dcb1364a14e8b4fecd373ac88e9faeb629d
+Size: 371698
+Filename: rt8814au-dbg_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_pulse4kmini.ipk
+Source: rt8814au.bb
+Description: Realtek RTL8814AU - Debugging files
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8814au-dev
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Recommends: kernel-4.4.176-dev, kernel-module-8814au-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rt8814au (= 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 656e5923fa3fdcc12d208472d58c3afd
+SHA256sum: 9d4e6fa6e4f6bbffea0b83a3329e86741f7c04de5bf2b8c8c353c1ac757c6fa9
+Size: 666
+Filename: rt8814au-dev_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_pulse4kmini.ipk
+Source: rt8814au.bb
+Description: Realtek RTL8814AU - Development files
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8814au
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Depends: kernel-module-8814au-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 1ac7037f110991256884249687fea78c
+SHA256sum: 7634e084b8e46c90ab63c0db7ac801105ef6dab77df87e5a8ef2332d1b18e972
+Size: 552
+Filename: rt8814au_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_pulse4kmini.ipk
+Source: rt8814au.bb
+Description: Realtek RTL8814AU
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8821cu-dbg
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5469d9815e5045c0b897b123c11272db
+SHA256sum: 48ace20bf15b3dec6ae2c33406c8bfd11763665e0da64ed911171ee9307c5fde
+Size: 406312
+Filename: rt8821cu-dbg_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_pulse4kmini.ipk
+Source: rt8821cu.bb
+Description: Realtek RTL8811CU and RTL8821CU - Debugging files
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8821cu-dev
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Recommends: kernel-4.4.176-dev, kernel-module-8821cu-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rt8821cu (= 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 3ebf5b8c98d3ac3fc76b5b7d9b814367
+SHA256sum: e420255b9c976752f6b68c2c8c57a4aa124ef0a1089127875b02ded1f997a277
+Size: 670
+Filename: rt8821cu-dev_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_pulse4kmini.ipk
+Source: rt8821cu.bb
+Description: Realtek RTL8811CU and RTL8821CU - Development files
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8821cu
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Depends: kernel-module-8821cu-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5ad0e9f2d85c69a6e9bb53725321bada
+SHA256sum: 14377c643a0575757bc95eb5537c4ac6db1f290b23503b2a792a42d71d823576
+Size: 562
+Filename: rt8821cu_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_pulse4kmini.ipk
+Source: rt8821cu.bb
+Description: Realtek RTL8811CU and RTL8821CU
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtk-btusb-dbg
+Version: git-r0.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: be69ba1aa0dedd91fd676d671b27eff9
+SHA256sum: e2177ec032417bb8f7b8f60b32e57539532f1f805ab2476f4f27c741859e72f9
+Size: 14122
+Filename: rtk-btusb-dbg_git-r0.1_pulse4kmini.ipk
+Source: rtk-btusb_git.bb
+Description: Realtek Bluetooth USB driver - Debugging files
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: rtk-btusb-dev
+Version: git-r0.1
+Recommends: kernel-4.4.176-dev, kernel-module-bluetooth-4.4.176-dev, kernel-module-rtk-btusb-4.4.176-dev, rtk-btusb (= git-r0.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: af0672d7c07439fee9f7b556c3330133
+SHA256sum: 2ea2ccf5ab4d9bebc834d45a645850cebebd256480a74d248010acae7f427e89
+Size: 654
+Filename: rtk-btusb-dev_git-r0.1_pulse4kmini.ipk
+Source: rtk-btusb_git.bb
+Description: Realtek Bluetooth USB driver - Development files
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: rtk-btusb
+Version: git-r0.1
+Depends: kernel-module-rtk-btusb-4.4.176
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 181605141b7414d7956a9783f2202ce7
+SHA256sum: 92bfe1d47eb4fc11667390478064fc4f8af85b8be12aa9aa2c23a88048e003ef
+Size: 544
+Filename: rtk-btusb_git-r0.1_pulse4kmini.ipk
+Source: rtk-btusb_git.bb
+Description: Realtek Bluetooth USB driver
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: rtl8192cu-dbg
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 934362caaa814de13684417b39e240e0
+SHA256sum: 3bbc13f9ab01ec96f3360ee7383ea7e447c0862f8d02cc1ab0fdfdf1e2fc4c90
+Size: 77450
+Filename: rtl8192cu-dbg_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_pulse4kmini.ipk
+Source: rtl8192cu.bb
+Description: Driver for Realtek USB wireless devices - Debugging files
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192cu-dev
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Recommends: kernel-4.4.176-dev, kernel-module-8192cu-4.4.176-dev, rtl8192cu (= 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 92e7e3f66408dd129b286e4a90d63fa6
+SHA256sum: 0dc373b3a6934d27bb8d7e0dac6d0930c93ea3307111da8f6d0d84f17d69e8bc
+Size: 666
+Filename: rtl8192cu-dev_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_pulse4kmini.ipk
+Source: rtl8192cu.bb
+Description: Driver for Realtek USB wireless devices - Development files
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192cu
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Depends: kernel-module-8192cu-4.4.176
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: accf7a59c2f52b92418fd1890b154ad1
+SHA256sum: 48472c8ebe0137e255a2956a280d3b828b1c83858dd15fec8ec6da2294ad74b9
+Size: 564
+Filename: rtl8192cu_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_pulse4kmini.ipk
+Source: rtl8192cu.bb
+Description: Driver for Realtek USB wireless devices
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192eu-dbg
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f3ffdfdc2dd74c213aa679378ff7cb74
+SHA256sum: bf05b658366b2449d5d8b1530a109630b66bb87e16e7e44d418c49827fc499bf
+Size: 247270
+Filename: rtl8192eu-dbg_5.11.2.3+git48+f398c860+f398c8657b-r2.1_pulse4kmini.ipk
+Source: rtl8192eu.bb
+Description: Realtek RTL8192EU USB wireless driver - Debugging files
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: rtl8192eu-dev
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Recommends: kernel-4.4.176-dev, kernel-module-8192eu-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rtl8192eu (= 5.11.2.3+git48+f398c860+f398c8657b-r2.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 9e5462ae5709463ade0bd54d0939c882
+SHA256sum: 5df960f241e0d1b8b873bce7da2e73a56233fe9a44eb7e02c93ec92a2960b92a
+Size: 682
+Filename: rtl8192eu-dev_5.11.2.3+git48+f398c860+f398c8657b-r2.1_pulse4kmini.ipk
+Source: rtl8192eu.bb
+Description: Realtek RTL8192EU USB wireless driver - Development files
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: rtl8192eu
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Depends: kernel-module-8192eu-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 3aaa73a285cf3df550b2246b60ec3bf0
+SHA256sum: 84e49f929bbff6c01342f76e963631f87175b12527be0845b21bed3cf4f8ccab
+Size: 570
+Filename: rtl8192eu_5.11.2.3+git48+f398c860+f398c8657b-r2.1_pulse4kmini.ipk
+Source: rtl8192eu.bb
+Description: Realtek RTL8192EU USB wireless driver
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: rtl8192fu-dbg
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 4247e281627e8c94645015bc8d2e1433
+SHA256sum: ff2890fd1f294549f34390700e0042559dd1bb12131e1d5bb97e564928c11a6d
+Size: 384032
+Filename: rtl8192fu-dbg_1.0+git8+5be74d90+5be74d9182-r2.1_pulse4kmini.ipk
+Source: rtl8192fu.bb
+Description: Driver for Realtek USB wireless device 8192fu - Debugging files
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192fu-dev
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Recommends: kernel-4.4.176-dev, kernel-module-8192fu-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rtl8192fu (= 1.0+git8+5be74d90+5be74d9182-r2.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 63d1e1ad6f11db8639242b43ca5233a5
+SHA256sum: c692a19db682848208ae40cc0049389df7698f50e325ce89e94404b7631f037a
+Size: 678
+Filename: rtl8192fu-dev_1.0+git8+5be74d90+5be74d9182-r2.1_pulse4kmini.ipk
+Source: rtl8192fu.bb
+Description: Driver for Realtek USB wireless device 8192fu - Development files
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192fu
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Depends: kernel-module-8192fu-4.4.176
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2d43d6c18acb9c2a5ce2ec2942f97871
+SHA256sum: 9c9397b6b4840b624972f4c8ebeb903f3532ea4dca0d85c1730e39e267cda4d1
+Size: 564
+Filename: rtl8192fu_1.0+git8+5be74d90+5be74d9182-r2.1_pulse4kmini.ipk
+Source: rtl8192fu.bb
+Description: Driver for Realtek USB wireless device 8192fu
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8821au-dbg
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6490bff4075e653d6a26458e4043344b
+SHA256sum: 45137840558145dd44d465d15daad580d78aa13c68ba618f22a90233a01af2fc
+Size: 377742
+Filename: rtl8821au-dbg_1.0+git265+c64d0520+c64d052e93-r1.1_pulse4kmini.ipk
+Source: rtl8821au.bb
+Description: Realtek RTL8811AU and RTL8821AU - Debugging files
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8821au-dev
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Recommends: kernel-4.4.176-dev, kernel-module-8821au-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rtl8821au (= 1.0+git265+c64d0520+c64d052e93-r1.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 94d05e033eb53c0c991b94e2f850856d
+SHA256sum: 58a8623e8fd88f11e394cf98e1be224b9ffcd4eef9fc9d1f79a1895e67567a9e
+Size: 670
+Filename: rtl8821au-dev_1.0+git265+c64d0520+c64d052e93-r1.1_pulse4kmini.ipk
+Source: rtl8821au.bb
+Description: Realtek RTL8811AU and RTL8821AU - Development files
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8821au
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Depends: kernel-module-8821au-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: bc79c56c1473826cc0560c4ef1d648f2
+SHA256sum: d74e5dd5ecec2b4e3058d0d9a56a041d99db92aad5e50a6e28811c26ae080b5a
+Size: 560
+Filename: rtl8821au_1.0+git265+c64d0520+c64d052e93-r1.1_pulse4kmini.ipk
+Source: rtl8821au.bb
+Description: Realtek RTL8811AU and RTL8821AU
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852bu-dbg
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: bbe317c688f80cf09ca2e25655d7e6ab
+SHA256sum: 9e74c547b10dadb96ca62f912dcdb1600b037406d661f1aabaae69e9df60e4b1
+Size: 689146
+Filename: rtl8852bu-dbg_1.0+git47+11299950+1129995f66-r2.1_pulse4kmini.ipk
+Source: rtl8852bu.bb
+Description: Realtek RTL8832BU and RTL8852BU - Debugging files
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852bu-dev
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Recommends: kernel-4.4.176-dev, kernel-module-8852bu-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rtl8852bu (= 1.0+git47+11299950+1129995f66-r2.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 47a331cad47e10d3cf2d66c209cb6afc
+SHA256sum: 57f6953b55f5b4d66b3319f3744ebd4b1344e99ef7f1e63a3f112f1bdbc63bf4
+Size: 672
+Filename: rtl8852bu-dev_1.0+git47+11299950+1129995f66-r2.1_pulse4kmini.ipk
+Source: rtl8852bu.bb
+Description: Realtek RTL8832BU and RTL8852BU - Development files
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852bu
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Depends: kernel-module-8852bu-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b888ba0347c3b4329f316143c5b08e3a
+SHA256sum: 075308aa062206e0c529f484de2d2b9399f686a990a088ab44a65ae61b794118
+Size: 560
+Filename: rtl8852bu_1.0+git47+11299950+1129995f66-r2.1_pulse4kmini.ipk
+Source: rtl8852bu.bb
+Description: Realtek RTL8832BU and RTL8852BU
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852cu-dbg
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 15ecddeaf8c07e600267a7f2d91d41f1
+SHA256sum: 00b06219b17e281726c6a6c62c7531a42bbc9cb52d10d3279b7fd5bcdc07293e
+Size: 981756
+Filename: rtl8852cu-dbg_1.0+git52+3fa67b10+3fa67b1f73-r3.1_pulse4kmini.ipk
+Source: rtl8852cu.bb
+Description: Realtek rtw8852cu - Debugging files
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852cu-dev
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Recommends: kernel-4.4.176-dev, kernel-module-8852cu-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rtl8852cu (= 1.0+git52+3fa67b10+3fa67b1f73-r3.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6f65838441b0dcfe1979f2904494b8c1
+SHA256sum: 4d042483acde146375c74f01c286a0fd1ebcaac5e6e686950d00167dbf2ecfb5
+Size: 658
+Filename: rtl8852cu-dev_1.0+git52+3fa67b10+3fa67b1f73-r3.1_pulse4kmini.ipk
+Source: rtl8852cu.bb
+Description: Realtek rtw8852cu - Development files
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852cu
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Depends: kernel-module-8852cu-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 7598d0b14d437ec23b4ad8f184ff4e87
+SHA256sum: f1e5f47eac3bc7dccabe7d66f848632e859da6a6c5df893385fe058ab71d0744
+Size: 546
+Filename: rtl8852cu_1.0+git52+3fa67b10+3fa67b1f73-r3.1_pulse4kmini.ipk
+Source: rtl8852cu.bb
+Description: Realtek rtw8852cu
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88x2bu-dbg
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5fd08c879b81dd8a2f6604ccfaac3f6d
+SHA256sum: ab631c4c72bb145cb18d4a033245d3e3b94aba55fad0986aa7c06b0528c56012
+Size: 478752
+Filename: rtl88x2bu-dbg_5.8.7+git238+fc903bb0+fc903bb238-r3.1_pulse4kmini.ipk
+Source: rtl88x2bu.bb
+Description: Realtek RTL8812BU and RTL8822BU - Debugging files
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88x2bu-dev
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Recommends: kernel-4.4.176-dev, kernel-module-8822bu-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rtl88x2bu (= 5.8.7+git238+fc903bb0+fc903bb238-r3.1), usb-modeswitch-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: face9389810291b538e74cf2a6387bdf
+SHA256sum: 83d14a67710756f5f3d9e354430c34bd55526753fe84af648b870a25d5ff8ef6
+Size: 684
+Filename: rtl88x2bu-dev_5.8.7+git238+fc903bb0+fc903bb238-r3.1_pulse4kmini.ipk
+Source: rtl88x2bu.bb
+Description: Realtek RTL8812BU and RTL8822BU - Development files
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88x2bu
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Depends: kernel-module-8822bu-4.4.176, usb-modeswitch
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f3b15e095da3a0b9161a600ad1d466b1
+SHA256sum: 02f194bf6fc44be0b273701e7c07e40163923fbb13f8bf51773769bae5f8ab24
+Size: 574
+Filename: rtl88x2bu_5.8.7+git238+fc903bb0+fc903bb238-r3.1_pulse4kmini.ipk
+Source: rtl88x2bu.bb
+Description: Realtek RTL8812BU and RTL8822BU
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88xxau-dbg
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b069f463ebf22ea70fe3a17d7f11f5a2
+SHA256sum: 9007e86d0d92e7285fbafa94f02f1bf110562755e3e585f38f225275fea691b2
+Size: 343810
+Filename: rtl88xxau-dbg_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_pulse4kmini.ipk
+Source: rtl88xxau.bb
+Description: Realtek RTL8811AU, RTL8812AU and RTL8821AU - Debugging files
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88xxau-dev
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Recommends: kernel-4.4.176-dev, kernel-module-8812au-4.4.176-dev, kernel-module-cfg80211-4.4.176-dev, rtl88xxau (= 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 8242b9d887c1b68dec1166bdcab124eb
+SHA256sum: 1f9333388b72b00d62a58189484e248dbc6952ffec54e7d3c7bf612af4829b5b
+Size: 680
+Filename: rtl88xxau-dev_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_pulse4kmini.ipk
+Source: rtl88xxau.bb
+Description: Realtek RTL8811AU, RTL8812AU and RTL8821AU - Development files
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88xxau
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Depends: kernel-module-8812au-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f43220777f522ea311e0572a3632cf67
+SHA256sum: 93af665e04cd08f309512c289b4e59ea8c0d676ac32028ab9502a296d51e89b0
+Size: 570
+Filename: rtl88xxau_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_pulse4kmini.ipk
+Source: rtl88xxau.bb
+Description: Realtek RTL8811AU, RTL8812AU and RTL8821AU
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-cx231xx-stack-dbg
+Version: 1.0+git-r1
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2a0a0c599a99262998d40ed8e7187f58
+SHA256sum: c0778fa3fd8212d442b1812646749dcbb4b1b923c99135b50f7fba789729b63b
+Size: 22120
+Filename: tbs-cx231xx-stack-dbg_1.0+git-r1_pulse4kmini.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: TBS-modified CX231xx stack for the TBS5990 dual DVB-S/S2 CI tuner - Debugging files
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-cx231xx-stack-dev
+Version: 1.0+git-r1
+Recommends: firmware-cx231xx-dev, kernel-4.4.176-dev, tbs-cx231xx-stack (= 1.0+git-r1), tbs-frontend-tas2101-dev, tbs-kernel-module-cx231xx-4.4.176-dev, tbs-kernel-module-cx231xx-dvb-ci-4.4.176-dev, tbs-kernel-module-tas2101-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6382cf451ef1559c979d21cca354a0f0
+SHA256sum: ac94469db85920cf93e3b729186f91dda3df337b1f4e722a25bc82f50d65c38a
+Size: 750
+Filename: tbs-cx231xx-stack-dev_1.0+git-r1_pulse4kmini.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: TBS-modified CX231xx stack for the TBS5990 dual DVB-S/S2 CI tuner - Development files
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-cx231xx-stack
+Version: 1.0+git-r1
+Depends: firmware-cx231xx, tbs-frontend-tas2101, tbs-kernel-module-cx231xx-4.4.176, tbs-kernel-module-cx231xx-dvb-ci-4.4.176, tbs-tuner-av201x
+Replaces: kernel-module-cx231xx, kernel-module-cx231xx-4.4.176, kernel-module-cx231xx-dvb-ci, kernel-module-cx231xx-dvb-ci-4.4.176
+Conflicts: kernel-module-cx231xx, kernel-module-cx231xx-4.4.176, kernel-module-cx231xx-dvb-ci, kernel-module-cx231xx-dvb-ci-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: cbfc9280d09e819e096a450d97058e69
+SHA256sum: db6f12c0b0e992cff016a57ad879b34a1ca469d9b9a90078b14afff71b08e498
+Size: 664
+Filename: tbs-cx231xx-stack_1.0+git-r1_pulse4kmini.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: TBS-modified CX231xx stack for the TBS5990 dual DVB-S/S2 CI tuner
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-avl62x1-dbg
+Version: 1.0.15-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 0bc49b1f6efa94a8e3ed42953dd9f40b
+SHA256sum: 7fa95983f1bcb0b11c343b333276cfb597123d3a679ae52a8a2a17abe901ef9d
+Size: 4022
+Filename: tbs-frontend-avl62x1-dbg_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: TBS AVL62x1 satellite demodulator module - Debugging files
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-avl62x1-dev
+Version: 1.0.15-r0
+Recommends: firmware-dvb-demod-avl62x1-dev, kernel-4.4.176-dev, tbs-frontend-avl62x1 (= 1.0.15-r0), tbs-kernel-module-avl62x1-4.4.176-dev, tbs5927se-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 553700d19efdd0d8f3c287e9fdd15478
+SHA256sum: fcbe0008438819a027b8d428847af5ddc83cb151beca6b9dd47367fe702885d9
+Size: 696
+Filename: tbs-frontend-avl62x1-dev_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: TBS AVL62x1 satellite demodulator module - Development files
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-avl62x1
+Version: 1.0.15-r0
+Depends: firmware-dvb-demod-avl62x1, tbs-kernel-module-avl62x1-4.4.176
+Replaces: kernel-module-avl62x1, kernel-module-avl62x1-4.4.176
+Conflicts: kernel-module-avl62x1, kernel-module-avl62x1-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 21bf20c720cb50f39322c36cc69b3365
+SHA256sum: 33f903449b8bcd2168bafa278c7baef2a9632cb1877ed85d5749bca0a7cc541d
+Size: 612
+Filename: tbs-frontend-avl62x1_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: TBS AVL62x1 satellite demodulator module
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-cxd2878-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 83c293a2870374a1712778bdbebb4f1c
+SHA256sum: d473200bfbe7c55ac44842bab6bd06071211d0b11ece9f063d265e7791308e2a
+Size: 5678
+Filename: tbs-frontend-cxd2878-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: TBS CXD2878 multi-standard frontend module - Debugging files
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-cxd2878-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.4.176-dev, tbs-frontend-cxd2878 (= 1.0+git-r0), tbs-kernel-module-cxd2878-4.4.176-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 3298a3b860e8ff848b2873cf63f9f471
+SHA256sum: 0cf542c4a040ed6a2863271e32dbac86da88a9f842fd735bc0317fc698f9cdf2
+Size: 688
+Filename: tbs-frontend-cxd2878-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: TBS CXD2878 multi-standard frontend module - Development files
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-cxd2878
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-cxd2878-4.4.176
+Replaces: kernel-module-cxd2878, kernel-module-cxd2878-4.4.176
+Conflicts: kernel-module-cxd2878, kernel-module-cxd2878-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: d1a82987b0b2b0f17aedd30663808a55
+SHA256sum: c9c08c67b4c06aa7a7da159ca3f3f15f097d2b12ab31abdc778281a0099878a9
+Size: 596
+Filename: tbs-frontend-cxd2878_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: TBS CXD2878 multi-standard frontend module
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-gx1133-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 8f966f3d33a83748d7839a4d35817536
+SHA256sum: 687b22800dc962b94c2e06f5ad965533ef31080db8e50790267a94cde918c708
+Size: 4972
+Filename: tbs-frontend-gx1133-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: TBS GX1133 DVB-S/S2 frontend module - Debugging files
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-gx1133-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.4.176-dev, tbs-frontend-gx1133 (= 1.0+git-r0), tbs-kernel-module-gx1133-4.4.176-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: c1f61a516877606e2ba3631bac9fcd6f
+SHA256sum: ba5ca5bee740de707c62b0c8dcdb60b29517c9419e9fcf246922ff356af7fd96
+Size: 684
+Filename: tbs-frontend-gx1133-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: TBS GX1133 DVB-S/S2 frontend module - Development files
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-gx1133
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-gx1133-4.4.176
+Replaces: kernel-module-gx1133, kernel-module-gx1133-4.4.176
+Conflicts: kernel-module-gx1133, kernel-module-gx1133-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 4132028ba6ee423ceaa9918d68e1053f
+SHA256sum: 4f33aa42d082865920ce3fb67992ada1587a70ac1ce9a29459ca59560bc34bc3
+Size: 590
+Filename: tbs-frontend-gx1133_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: TBS GX1133 DVB-S/S2 frontend module
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-m88rs6060-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a48f21528dfd2c9dde05a061a0f9a0ab
+SHA256sum: c1ca6ab81714ceb40801ed990089546d08a95785dc0d78527b31fcd886b83189
+Size: 6790
+Filename: tbs-frontend-m88rs6060-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: TBS M88RS6060 DVB-S/S2/S2X frontend module - Debugging files
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-m88rs6060-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-demod-m88rs6060-dev, kernel-4.4.176-dev, tbs-frontend-m88rs6060 (= 1.0+git-r0), tbs-kernel-module-m88rs6060-4.4.176-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ea8cb3af92dd79b25608c018e1a0b1b2
+SHA256sum: 4b2793ae40b1ebc883c438cd871331f46b0be64070496adc0868e476b9b23cf4
+Size: 708
+Filename: tbs-frontend-m88rs6060-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: TBS M88RS6060 DVB-S/S2/S2X frontend module - Development files
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-m88rs6060
+Version: 1.0+git-r0
+Depends: firmware-dvb-demod-m88rs6060, tbs-kernel-module-m88rs6060-4.4.176
+Replaces: kernel-module-m88rs6060, kernel-module-m88rs6060-4.4.176
+Conflicts: kernel-module-m88rs6060, kernel-module-m88rs6060-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: e17c10260ad540d72f925ece8b5bcb7f
+SHA256sum: 21a186321aa79c9e8ee239a3a4963b5cb515e6c8c7cc9758ef607352075aff7d
+Size: 620
+Filename: tbs-frontend-m88rs6060_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: TBS M88RS6060 DVB-S/S2/S2X frontend module
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-si2183-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: fe63579076cc6ca8572af67c0c6c90fa
+SHA256sum: 32f8d4f5a5dceeb9d72af23fe97572b9684e5c8fb883f8b25c64a6182bee532f
+Size: 5214
+Filename: tbs-frontend-si2183-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: TBS Si2183 multi-standard frontend module - Debugging files
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-si2183-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-demod-si2183-dev, kernel-4.4.176-dev, tbs-frontend-si2183 (= 1.0+git-r0), tbs-kernel-module-si2183-4.4.176-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 71864a71be086c8b2ecea035ddd7bc95
+SHA256sum: 4f8ae9c1d95629bfa9d0b7d32aa3650e2602a78a0ae45524442717cc4692cb72
+Size: 698
+Filename: tbs-frontend-si2183-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: TBS Si2183 multi-standard frontend module - Development files
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-si2183
+Version: 1.0+git-r0
+Depends: firmware-dvb-demod-si2183, tbs-kernel-module-si2183-4.4.176
+Replaces: kernel-module-si2183, kernel-module-si2183-4.4.176
+Conflicts: kernel-module-si2183, kernel-module-si2183-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2ab6d05e320819c536751d36968b1cbf
+SHA256sum: 8493135ba55465df11b409f17a86b7a0af47ea47bb315fc783eff5a429ca1a46
+Size: 614
+Filename: tbs-frontend-si2183_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: TBS Si2183 multi-standard frontend module
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-stv091x-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: d234584667ec3d64aa2b89107a616216
+SHA256sum: 518c2ab94eeb78802b389dc6554cad2412faac43113f96ad02679286e3d1d8b5
+Size: 3714
+Filename: tbs-frontend-stv091x-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: TBS STV091x DVB-S/S2 frontend module - Debugging files
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-stv091x-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.4.176-dev, tbs-frontend-stv091x (= 1.0+git-r0), tbs-kernel-module-stv091x-4.4.176-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b9f3110c39cef2dbffe24529a859760c
+SHA256sum: 6c0579ae39b8d4186887026d5b9b2cc39990ac77d0725f7f5eef96d8b2d6b5a2
+Size: 706
+Filename: tbs-frontend-stv091x-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: TBS STV091x DVB-S/S2 frontend module - Development files
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-stv091x
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-stv091x-4.4.176
+Replaces: kernel-module-stv091x, kernel-module-stv091x-4.4.176
+Conflicts: kernel-module-stv091x, kernel-module-stv091x-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 73d00bee6ac4cd29dd88ccc70e2163ff
+SHA256sum: 79c051a720fe44cb46b1ddf88d775908b0bb94ebd7c2b7ae20c45ea57b5154db
+Size: 620
+Filename: tbs-frontend-stv091x_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: TBS STV091x DVB-S/S2 frontend module
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tas2101-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: de42f6ffed158c2582559763da6bbe02
+SHA256sum: ef942a995b421c82b782efa5e5ee194bdb9861b6ae488612e8a4304cd38f4a25
+Size: 4484
+Filename: tbs-frontend-tas2101-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: TBS TAS2101 DVB-S/S2 frontend module - Debugging files
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tas2101-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.4.176-dev, tbs-frontend-tas2101 (= 1.0+git-r0), tbs-kernel-module-tas2101-4.4.176-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6d5496fc16533f49246e8f5fc052d302
+SHA256sum: 55964b3463244a3fdd7acedf9cd7ffcd6c5127599ca32f32c12de0b91e1f1781
+Size: 682
+Filename: tbs-frontend-tas2101-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: TBS TAS2101 DVB-S/S2 frontend module - Development files
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tas2101
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-tas2101-4.4.176
+Replaces: kernel-module-tas2101, kernel-module-tas2101-4.4.176
+Conflicts: kernel-module-tas2101, kernel-module-tas2101-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f6e6698adf10b6fa232ba0e33f1e5828
+SHA256sum: c004e44380799e724210be6a1950c3bd3101dd22c5dc42ef1fa242358acc8cec
+Size: 590
+Filename: tbs-frontend-tas2101_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: TBS TAS2101 DVB-S/S2 frontend module
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tbs-priv-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 9fcdcdd54d38b6d2d5ddc5c25d230182
+SHA256sum: d34ec5947cd274dd96db2e4bc4f7c41eae79b9c30072b5762efbfd544b2fd8c4
+Size: 2214
+Filename: tbs-frontend-tbs-priv-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: TBS ASI pseudo frontend module - Debugging files
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tbs-priv-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.4.176-dev, tbs-frontend-tbs-priv (= 1.0+git-r0), tbs-kernel-module-tbs-priv-4.4.176-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b35f4cee25f7967c24ebdb6cc1cc550c
+SHA256sum: e04944b86ba5f78442e66b89d95f4189d74fd866aa8c58337055d4df3e7a8b95
+Size: 678
+Filename: tbs-frontend-tbs-priv-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: TBS ASI pseudo frontend module - Development files
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tbs-priv
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-tbs-priv-4.4.176
+Replaces: kernel-module-tbs-priv, kernel-module-tbs-priv-4.4.176
+Conflicts: kernel-module-tbs-priv, kernel-module-tbs-priv-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: cd9b4e67f5f93cbd6484f02293feb7d0
+SHA256sum: fee11678897ac4649ddad941ff6a64c1bd68ad5d33c800f7e4fbb3380e67e505
+Size: 586
+Filename: tbs-frontend-tbs-priv_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: TBS ASI pseudo frontend module
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-av201x-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-av201x
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 294c2e20708b48c56ead03e028fc53db
+SHA256sum: 3ee46df0764b055ad54b83a6830e944fbdb672a1273038ad688fa5fa433983d8
+Size: 5574
+Filename: tbs-kernel-module-av201x-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: av201x kernel module
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-avl62x1-4.4.176
+Version: 1.0.15-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-avl62x1
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5efd6c1957d656fdca9442ea4c78b193
+SHA256sum: 572eda4d416b17c7aeec15335cf27f2e7c99f333f988dcb2aa476e4e0488fb06
+Size: 17348
+Filename: tbs-kernel-module-avl62x1-4.4.176_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: avl62x1 kernel module
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-cx231xx-4.4.176
+Version: 1.0+git-r1
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-cx231xx
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a9436e99a835a4e7b180c8f4bf7eea56
+SHA256sum: 0eac76c184189f7d76fa9616bc29a90f4780d71241525c4f6b9b2a0eea518ef6
+Size: 61206
+Filename: tbs-kernel-module-cx231xx-4.4.176_1.0+git-r1_pulse4kmini.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: cx231xx kernel module
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-cx231xx-dvb-ci-4.4.176
+Version: 1.0+git-r1
+Depends: kernel-4.4.176, tbs-kernel-module-cx231xx-4.4.176, tbs-kernel-module-tas2101-4.4.176
+Provides: tbs-kernel-module-cx231xx-dvb-ci
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6f82a9fab2bdd59d96561945955757c4
+SHA256sum: d7df57276e53c030dfdf7666ec771d86d52c4cdb4c50166f45a7a65e995924b1
+Size: 11662
+Filename: tbs-kernel-module-cx231xx-dvb-ci-4.4.176_1.0+git-r1_pulse4kmini.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: cx231xx-dvb-ci kernel module
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-cxd2878-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-cxd2878
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: cb4b00723c0c897730e3ab752735e736
+SHA256sum: 8237368d128d831cceaf323a01ee1a6b2c4a88189a8daf7976e8acac5541938f
+Size: 24956
+Filename: tbs-kernel-module-cxd2878-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: cxd2878 kernel module
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5520se-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5520se
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ce8984e1d271d7df445c139e88e4e96c
+SHA256sum: 5bb5dfa391707865c217985d146ca491be6dd585c638ff8c6325dfffb5a9651c
+Size: 6766
+Filename: tbs-kernel-module-dvb-usb-tbs5520se-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: dvb-usb-tbs5520se kernel module
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5530-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5530
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 937681b2bf66509c985dd218d6c7992e
+SHA256sum: 391868ed1c9fda635d68cf58ca7d134b417d725923e1bc8ea4d162e4b9120afa
+Size: 6388
+Filename: tbs-kernel-module-dvb-usb-tbs5530-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: dvb-usb-tbs5530 kernel module
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5580-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5580
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 69a3da3ff7c0215e5ea0617352ad6794
+SHA256sum: b4cc687c79f202405a95f6145d3d42cc145844b70787efdb64742a7f6d5efde1
+Size: 8638
+Filename: tbs-kernel-module-dvb-usb-tbs5580-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: dvb-usb-tbs5580 kernel module
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5590-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5590
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ab0bbe96922e1f8bc5baf7dc071721de
+SHA256sum: b2bab3a8d57b4513e2b72a4568393f91517b8ed95bca4390158d9898695ffb5c
+Size: 8186
+Filename: tbs-kernel-module-dvb-usb-tbs5590-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: dvb-usb-tbs5590 kernel module
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5881-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5881
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: c07b32607a766b5899fbf3c68722a954
+SHA256sum: 3ef4e3566ed967b7d8f6de4de6c9e7de30cb4c1790149b85e3bb4bab820345c7
+Size: 7986
+Filename: tbs-kernel-module-dvb-usb-tbs5881-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: dvb-usb-tbs5881 kernel module
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5925-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5925
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 580d5984902ea190ba69b3e829be4e43
+SHA256sum: 5520a69b45155a509d3d9e74e1c47f193c38d5d0fc7451e94f6139ff0f1f2a8d
+Size: 7060
+Filename: tbs-kernel-module-dvb-usb-tbs5925-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: dvb-usb-tbs5925 kernel module
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5927-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5927
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: e3772463b09c456692a0b6238e76b32d
+SHA256sum: 17546c9db7d35ae64a43a6eef374c90ede124d849ffae262b88816db0af931bf
+Size: 6840
+Filename: tbs-kernel-module-dvb-usb-tbs5927-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: dvb-usb-tbs5927 kernel module
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5927se-4.4.176
+Version: 1.0.15-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5927se
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 86fa4255a44ef0c38459b57bb3cde7c9
+SHA256sum: 232a455cb5340df72c396f5ee1522073f8b3d5339fae3ae4817e2b5031c8e924
+Size: 5314
+Filename: tbs-kernel-module-dvb-usb-tbs5927se-4.4.176_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: dvb-usb-tbs5927se kernel module
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5931-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176, tbs-kernel-module-gx1133-4.4.176, tbs-kernel-module-tas2101-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbs5931
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 60835a57e691224d46effc25732a63b8
+SHA256sum: 2b53287e170be5ee95c19868a6ee4cc694ea3f594fe9e032ba6b89e6c538e1de
+Size: 6420
+Filename: tbs-kernel-module-dvb-usb-tbs5931-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: dvb-usb-tbs5931 kernel module
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbsqbox2ci-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176, kernel-module-dvb-usb-4.4.176
+Provides: tbs-kernel-module-dvb-usb-tbsqbox2ci
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b48a6bc4272227cac01537a42d4d0caf
+SHA256sum: 7ecf41ac593579de5c1a11fac29d01f68368365ade1c4293e0174d06fa1fbf26
+Size: 9092
+Filename: tbs-kernel-module-dvb-usb-tbsqbox2ci-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: dvb-usb-tbsqbox2ci kernel module
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-gx1133-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-gx1133
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: cb7211fc6f50ff087077ad1611a10926
+SHA256sum: c8f92c440093f77077adcd5e5e50aa7e7cbf8441df1be0e87a8043cf8bcf587c
+Size: 13498
+Filename: tbs-kernel-module-gx1133-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: gx1133 kernel module
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-m88rs6060-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-m88rs6060
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 108067c06ac11c865297340f05ac7f46
+SHA256sum: 30b6736ca9fe0f244a92911dba286283a76d9bcabab830358f42bc770a9891b8
+Size: 24350
+Filename: tbs-kernel-module-m88rs6060-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: m88rs6060 kernel module
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-rda5815-4.4.176
+Version: 1.0.15-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-rda5815
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 9ddefd4e1cb512ac25a169d87fd74b8f
+SHA256sum: 128c5eb6164e3b85017d1f38ff590842aa3b4d105f3b85155fedf0e7d3374411
+Size: 5992
+Filename: tbs-kernel-module-rda5815-4.4.176_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: rda5815 kernel module
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-si2183-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-si2183
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a98b092392fb9aa8e11803a97cad1e0d
+SHA256sum: ff8682587981b634ad44e335710fd55b1f87e91a0db588e2f93caa6511ff0620
+Size: 12572
+Filename: tbs-kernel-module-si2183-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: si2183 kernel module
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-stv091x-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-stv091x
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 142473e56638e67cd7f72e5bd1c2aaad
+SHA256sum: 16d192e68a46bfae9f1ea9d499b4bdaaef78059e4776343a58b8f77ae2ae2643
+Size: 12860
+Filename: tbs-kernel-module-stv091x-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: stv091x kernel module
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-stv6120-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-stv6120
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: d027b085a36dc90e2750dcb41969e5a5
+SHA256sum: 65450ca55cd3b9e6e5fb167848c0f05ab3ea10a4cdc1a64a11acf9560cce8f0c
+Size: 4912
+Filename: tbs-kernel-module-stv6120-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: stv6120 kernel module
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-tas2101-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-tas2101
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: d1a398462b017e7d4f14b43455c3e5ec
+SHA256sum: 006ee7305fa5e84bf1c706eb22c3c28fa1b6c01f5447da5f453e4bed1795d39f
+Size: 9874
+Filename: tbs-kernel-module-tas2101-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: tas2101 kernel module
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-tbs-priv-4.4.176
+Version: 1.0+git-r0
+Depends: kernel-4.4.176
+Provides: tbs-kernel-module-tbs-priv
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6c872dd21b7c2a6fdf64a081beb715b2
+SHA256sum: 912f344f7626e614c3ed1afd9fc0e5a664fc7c915e60a90ef4dfef42bea350c0
+Size: 3030
+Filename: tbs-kernel-module-tbs-priv-4.4.176_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: tbs-priv kernel module
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-av201x-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 21be99c6f1872b52df05ad1409365a71
+SHA256sum: e06e81e7498a987226cb709b1524a9f55489d7d3c19df53f4bebdf745d05f21e
+Size: 2998
+Filename: tbs-tuner-av201x-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: TBS AV201x satellite tuner module - Debugging files
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-av201x-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.4.176-dev, tbs-kernel-module-av201x-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-av201x (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: e8ad919db8a4c5de8f21fa30088cef25
+SHA256sum: 893de85afe146c8d93e69bbb83158cc9e89dc2da6183bce8d7095249cd697892
+Size: 674
+Filename: tbs-tuner-av201x-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: TBS AV201x satellite tuner module - Development files
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-av201x
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-av201x-4.4.176
+Replaces: kernel-module-av201x, kernel-module-av201x-4.4.176
+Conflicts: kernel-module-av201x, kernel-module-av201x-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 8907cb3bd7c15497773b09fc4f0efda1
+SHA256sum: 918535ec6ac93716fc95273b0c01433ba1a46d921f04e63ba88cfe035f8a1ff9
+Size: 590
+Filename: tbs-tuner-av201x_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: TBS AV201x satellite tuner module
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-rda5815-dbg
+Version: 1.0.15-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: dc9796c12ade87eea41e6157a110560d
+SHA256sum: 0389afcb2e171d3316b2c5bfabfb000ec57f26e43df7c95b45b5a5e09eb5bb24
+Size: 2576
+Filename: tbs-tuner-rda5815-dbg_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: TBS RDA5815 satellite tuner module - Debugging files
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-rda5815-dev
+Version: 1.0.15-r0
+Recommends: kernel-4.4.176-dev, tbs-kernel-module-rda5815-4.4.176-dev, tbs-tuner-rda5815 (= 1.0.15-r0), tbs5927se-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 9e627d016e5e06f373c10a05849a0243
+SHA256sum: e16bd72c444a981d77d651a0cc040161b54ea6c5054483cc2c399a4f83f4aa43
+Size: 678
+Filename: tbs-tuner-rda5815-dev_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: TBS RDA5815 satellite tuner module - Development files
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-rda5815
+Version: 1.0.15-r0
+Depends: tbs-kernel-module-rda5815-4.4.176
+Replaces: kernel-module-rda5815, kernel-module-rda5815-4.4.176
+Conflicts: kernel-module-rda5815, kernel-module-rda5815-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a4a4bb441f7ba84f3aceb5e2a36adace
+SHA256sum: f65d0492922339318b6eace286e89ecd14ce3c738577c8bac8537be9f0261e86
+Size: 590
+Filename: tbs-tuner-rda5815_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: TBS RDA5815 satellite tuner module
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-stv6120-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a2414ddd5b09acfb3f89229db6638b54
+SHA256sum: 1a4fb41afe5b9042542c9584b66001ac4892692812292213fbe889859b0befd7
+Size: 2480
+Filename: tbs-tuner-stv6120-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: TBS STV6120 satellite tuner module - Debugging files
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-stv6120-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.4.176-dev, tbs-kernel-module-stv6120-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-stv6120 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: e6ed924b05c3680eb8dc8a8ee1494643
+SHA256sum: 1c5619afddbe53416329ab573e3ea35241687fb0ec68d1112f1d01fd1c104b54
+Size: 678
+Filename: tbs-tuner-stv6120-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: TBS STV6120 satellite tuner module - Development files
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-stv6120
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-stv6120-4.4.176
+Replaces: kernel-module-stv6120, kernel-module-stv6120-4.4.176
+Conflicts: kernel-module-stv6120, kernel-module-stv6120-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 96dd46bb4e52c1e81954a271231aea8f
+SHA256sum: 1975318bd1dedeab11a68da5988e103e48a4d41bdc390ed4a7e3f54c501ee965
+Size: 590
+Filename: tbs-tuner-stv6120_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: TBS STV6120 satellite tuner module
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5520se-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 12e97efeecc42841ae0dd717931f953c
+SHA256sum: 7bc4fd8fee592b331b0f5e61c976f74abb28d6b634101b81c4745499f304054a
+Size: 3582
+Filename: tbs-usb-bridge-5520se-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: TBS5520SE USB multi-standard DVB bridge driver - Debugging files
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5520se-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5520se-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, kernel-module-si2157-dev, tbs-frontend-si2183-dev, tbs-kernel-module-dvb-usb-tbs5520se-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5520se (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 82971fd9b3be240223153b6268b9e1da
+SHA256sum: 5e563a989abe201bab172866c16d27aee74cf6c828d706282e477498d07e4f19
+Size: 752
+Filename: tbs-usb-bridge-5520se-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: TBS5520SE USB multi-standard DVB bridge driver - Development files
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5520se
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5520se, kernel-module-si2157, tbs-frontend-si2183, tbs-kernel-module-dvb-usb-tbs5520se-4.4.176, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5520se, kernel-module-dvb-usb-tbs5520se-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5520se, kernel-module-dvb-usb-tbs5520se-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 1c6fa12236c375ecf0c3a4358c71bb5c
+SHA256sum: 63464e3d7b19867aa0562510e89d72b159913e758b4610af1db07deabd3d9536
+Size: 664
+Filename: tbs-usb-bridge-5520se_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: TBS5520SE USB multi-standard DVB bridge driver
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5530-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b0492c0705e99d90e2f63d597cc93bef
+SHA256sum: a7507b6e4420b33e07625b0e1f8f9d63a66ccdaf46aae33de4545e37e428d1fb
+Size: 3532
+Filename: tbs-usb-bridge-5530-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: TBS5530 USB multi-standard DVB bridge driver - Debugging files
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5530-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5530-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, tbs-frontend-cxd2878-dev, tbs-frontend-m88rs6060-dev, tbs-kernel-module-dvb-usb-tbs5530-4.4.176-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5530 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 39f826a6eeb4d6a65e858dc7671a056f
+SHA256sum: 3df1e92a24aef383d076608c17f2f2e47cb280977f90ca3a57068883057330c3
+Size: 732
+Filename: tbs-usb-bridge-5530-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: TBS5530 USB multi-standard DVB bridge driver - Development files
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5530
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5530, tbs-frontend-cxd2878, tbs-frontend-m88rs6060, tbs-kernel-module-dvb-usb-tbs5530-4.4.176
+Replaces: kernel-module-dvb-usb-tbs5530, kernel-module-dvb-usb-tbs5530-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5530, kernel-module-dvb-usb-tbs5530-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6e17c3c2ea2218ff2a46aa52c9537791
+SHA256sum: dd8192c52e347f174f36c3a98a8da9a6df20fe0448b844e3981470a522ed577a
+Size: 644
+Filename: tbs-usb-bridge-5530_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: TBS5530 USB multi-standard DVB bridge driver
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5580-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2bd85cf8b38cc4c4d1cd8eca68e5019c
+SHA256sum: 5f5dd7d69b4cb171f9a2c2e836ee7fc4a92ff49c71579410d9a31ae8ab482326
+Size: 4346
+Filename: tbs-usb-bridge-5580-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: TBS5580 USB multi-standard DVB-CI bridge driver - Debugging files
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5580-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5580-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, kernel-module-si2157-dev, tbs-frontend-si2183-dev, tbs-kernel-module-dvb-usb-tbs5580-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5580 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: b8986afd253f3f75254837f9e154fc56
+SHA256sum: b064dbdb23de1071bb087c129fcad4cea71a4b219b1565c9fd11bee08b69e1da
+Size: 754
+Filename: tbs-usb-bridge-5580-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: TBS5580 USB multi-standard DVB-CI bridge driver - Development files
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5580
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5580, kernel-module-si2157, tbs-frontend-si2183, tbs-kernel-module-dvb-usb-tbs5580-4.4.176, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5580, kernel-module-dvb-usb-tbs5580-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5580, kernel-module-dvb-usb-tbs5580-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6c580a00937b7a79c8427974c315041d
+SHA256sum: daf7b97467355041b34bc9a33ca25c77958bd8299dd2c38283f36161b38b7046
+Size: 664
+Filename: tbs-usb-bridge-5580_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: TBS5580 USB multi-standard DVB-CI bridge driver
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5590-v2-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 2270454f9c3a43df3da27a3a8e61fc5e
+SHA256sum: 6d2abeca99ce5bb652fdf0808addfac2c1ab83dea47aa0577dd2bdf6b9c796a5
+Size: 4050
+Filename: tbs-usb-bridge-5590-v2-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: TBS5590 V2 USB multi-standard DVB/ASI bridge driver - Debugging files
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5590-v2-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5590-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, kernel-module-si2157-dev, tbs-frontend-cxd2878-dev, tbs-frontend-m88rs6060-dev, tbs-frontend-si2183-dev, tbs-frontend-tbs-priv-dev, tbs-kernel-module-dvb-usb-tbs5590-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5590-v2 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5e618af891d2c30781dfb64e0bdd0730
+SHA256sum: dc713bb626e5f9efa3d25741ee1f3850ffd7b73928b37c4b6fe960cc530bbca4
+Size: 784
+Filename: tbs-usb-bridge-5590-v2-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: TBS5590 V2 USB multi-standard DVB/ASI bridge driver - Development files
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5590-v2
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5590, kernel-module-si2157, tbs-frontend-cxd2878, tbs-frontend-m88rs6060, tbs-frontend-si2183, tbs-frontend-tbs-priv, tbs-kernel-module-dvb-usb-tbs5590-4.4.176, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5590, kernel-module-dvb-usb-tbs5590-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5590, kernel-module-dvb-usb-tbs5590-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f4c0729ac2fa29804f4b4406e0442f9e
+SHA256sum: be01197a5cc8fff84de93aa464c572b421c8ef0370fd6ba7477c499e87d047c1
+Size: 692
+Filename: tbs-usb-bridge-5590-v2_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: TBS5590 V2 USB multi-standard DVB/ASI bridge driver
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5881-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 4bdf9adedc5d4cb9f2e8fa6f10ca11b2
+SHA256sum: b0c9247f8dd92bebd0de9dfc53f68e15d7842b34547d67d9a9ea007025da85fb
+Size: 4068
+Filename: tbs-usb-bridge-5881-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: TBS5881 USB DVB-T/T2/C CI bridge driver - Debugging files
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5881-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5881-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, kernel-module-si2157-dev, kernel-module-si2168-dev, tbs-kernel-module-dvb-usb-tbs5881-4.4.176-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5881 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: d4077070ecb3b25d5e716c3c46a1fa9f
+SHA256sum: 3dc41d2b730933d38b1da7ebbbb297d0d5931a13edfb7017c172665a1f96bdeb
+Size: 730
+Filename: tbs-usb-bridge-5881-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: TBS5881 USB DVB-T/T2/C CI bridge driver - Development files
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5881
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5881, kernel-module-si2157, kernel-module-si2168, tbs-kernel-module-dvb-usb-tbs5881-4.4.176
+Replaces: kernel-module-dvb-usb-tbs5881, kernel-module-dvb-usb-tbs5881-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5881, kernel-module-dvb-usb-tbs5881-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 739972a905ed111c9171482140e7e95c
+SHA256sum: 500a06ba1790956a2f0898bc843f37a8b8ce3a431274de76ca322ab2242f7705
+Size: 638
+Filename: tbs-usb-bridge-5881_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: TBS5881 USB DVB-T/T2/C CI bridge driver
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5925-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 6ac337c8947dd0e31804e3b7e1923d13
+SHA256sum: 2f5ab5f49571938774513922b8ad03b88a50b36c656cae30a83fa0d16d57addd
+Size: 3854
+Filename: tbs-usb-bridge-5925-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: TBS5925 USB DVB-S/S2 bridge driver - Debugging files
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5925-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5925-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, kernel-module-stb6100-dev, kernel-module-stv090x-dev, tbs-kernel-module-dvb-usb-tbs5925-4.4.176-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5925 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a975830adb7da9cbc29ab61049e5e2db
+SHA256sum: cf7a1c430f006333a19437bf0e26d6fc465d92c496739437c8dd77f9272cc10d
+Size: 718
+Filename: tbs-usb-bridge-5925-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: TBS5925 USB DVB-S/S2 bridge driver - Development files
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5925
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5925, kernel-module-stb6100, kernel-module-stv090x, tbs-kernel-module-dvb-usb-tbs5925-4.4.176
+Replaces: kernel-module-dvb-usb-tbs5925, kernel-module-dvb-usb-tbs5925-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5925, kernel-module-dvb-usb-tbs5925-4.4.176, kernel-module-dvb-usb-tbsusb
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: e428a9a9596e91900c257cdb8995cbb5
+SHA256sum: 1349ecad39da49a0257181e8e725506198275870d7fb1071771cbada16f32186
+Size: 632
+Filename: tbs-usb-bridge-5925_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: TBS5925 USB DVB-S/S2 bridge driver
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 1b1f965466a87c55802f6b2cf8510917
+SHA256sum: d3bf03613df4703420a1dcba512f4be953ca92c42c89451ca07520a37fcc3c01
+Size: 3676
+Filename: tbs-usb-bridge-5927-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: TBS5927 USB DVB-S/S2 bridge driver - Debugging files
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5927-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, tbs-frontend-stv091x-dev, tbs-kernel-module-dvb-usb-tbs5927-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-stv6120-dev, tbs-usb-bridge-5927 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 0f7904779b388beb0155c19b6d8b9014
+SHA256sum: 4923052c668911b0f702295f0a04a72068a40ecbcafcaec6eb1697afb0ba4c2b
+Size: 726
+Filename: tbs-usb-bridge-5927-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: TBS5927 USB DVB-S/S2 bridge driver - Development files
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5927, tbs-frontend-stv091x, tbs-kernel-module-dvb-usb-tbs5927-4.4.176, tbs-tuner-stv6120
+Replaces: kernel-module-dvb-usb-tbs5927, kernel-module-dvb-usb-tbs5927-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5927, kernel-module-dvb-usb-tbs5927-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: ccf4f5c6df46b00155ca6ef2d1383357
+SHA256sum: 34e6d79ac4e1f4e61ee411b0ba207e89fc56b35d06eb2296481a6291ee2375df
+Size: 640
+Filename: tbs-usb-bridge-5927_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: TBS5927 USB DVB-S/S2 bridge driver
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927se-dbg
+Version: 1.0.15-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 67bc2b4cd8e4b8228c8ab959e7fb191d
+SHA256sum: 0998f3534b92130b47da753e16d64160237b695b4d574de175dec37e11065d11
+Size: 3264
+Filename: tbs-usb-bridge-5927se-dbg_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: TBS5927SE USB DVB-S/S2/S2X bridge driver - Debugging files
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927se-dev
+Version: 1.0.15-r0
+Recommends: firmware-dvb-usb-tbs5927se-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, tbs-frontend-avl62x1-dev, tbs-kernel-module-dvb-usb-tbs5927se-4.4.176-dev, tbs-tuner-rda5815-dev, tbs-usb-bridge-5927se (= 1.0.15-r0), tbs5927se-source-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: e554d097bf4742d57de6eba399197a58
+SHA256sum: c4f8ac934f909e4cc5988ef7eae1de8eff8e88347a26ef9d6ad25b5b0fa6b3ce
+Size: 774
+Filename: tbs-usb-bridge-5927se-dev_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: TBS5927SE USB DVB-S/S2/S2X bridge driver - Development files
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927se
+Version: 1.0.15-r0
+Depends: firmware-dvb-usb-tbs5927se, tbs-frontend-avl62x1, tbs-kernel-module-dvb-usb-tbs5927se-4.4.176, tbs-tuner-rda5815
+Replaces: kernel-module-dvb-usb-tbs5927se, kernel-module-dvb-usb-tbs5927se-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5927se, kernel-module-dvb-usb-tbs5927se-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: eca9c7897a9a01b90124d438526b40d4
+SHA256sum: 548f2a73cbe04734821fcb359cf2300ddf2e7bf784e8d713d8df891fcd7d1252
+Size: 694
+Filename: tbs-usb-bridge-5927se_1.0.15-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: TBS5927SE USB DVB-S/S2/S2X bridge driver
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5930-lite-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f9b977db923f1b6870add02ada7ab796
+SHA256sum: d04612002f4d93b610a9668647cfab07e1d2025e66d0894f09b4d509cc04d30c
+Size: 3544
+Filename: tbs-usb-bridge-5930-lite-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: TBS5930 Lite USB DVB-S/S2 bridge driver - Debugging files
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5930-lite-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5931-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, tbs-frontend-gx1133-dev, tbs-frontend-tas2101-dev, tbs-kernel-module-dvb-usb-tbs5931-4.4.176-dev, tbs-kernel-module-gx1133-4.4.176-dev, tbs-kernel-module-tas2101-4.4.176-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5930-lite (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: a5d528f1dab8db8858a43d078f5e5a4a
+SHA256sum: ef1d2002d3dda5677c3ca7f825e45175ca3cd18faa0d2330e88b124dc552fbc2
+Size: 780
+Filename: tbs-usb-bridge-5930-lite-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: TBS5930 Lite USB DVB-S/S2 bridge driver - Development files
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5930-lite
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5931, tbs-frontend-gx1133, tbs-frontend-tas2101, tbs-kernel-module-dvb-usb-tbs5931-4.4.176, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5931, kernel-module-dvb-usb-tbs5931-4.4.176
+Conflicts: kernel-module-dvb-usb-tbs5931, kernel-module-dvb-usb-tbs5931-4.4.176
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: bd0e3fec42145eefb8289cbcf189f80e
+SHA256sum: 72660b30fd25b07c9d70620ab003323590f4d75481e9fa0448a46230bbafb4a4
+Size: 680
+Filename: tbs-usb-bridge-5930-lite_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: TBS5930 Lite USB DVB-S/S2 bridge driver
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5980-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 311947e6d0646504c8072f053149e96d
+SHA256sum: 8cc1501aef12a5b14189b027d4fde588af3e97c0fb92434a19126c2ec5244812
+Size: 4696
+Filename: tbs-usb-bridge-5980-dbg_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: TBS5980 USB DVB-S/S2 CI bridge driver - Debugging files
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5980-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5980-dev, kernel-4.4.176-dev, kernel-module-dvb-usb-4.4.176-dev, kernel-module-stb6100-dev, kernel-module-stv090x-dev, tbs-kernel-module-dvb-usb-tbsqbox2ci-4.4.176-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5980 (= 1.0+git-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 12e24e56f222e255e017d3fdb83bc548
+SHA256sum: 162208b6e1715f5e6019162a22031cdfdbfc32dc9a5d4277fe4916ae98739a21
+Size: 726
+Filename: tbs-usb-bridge-5980-dev_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: TBS5980 USB DVB-S/S2 CI bridge driver - Development files
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5980
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5980, kernel-module-stb6100, kernel-module-stv090x, tbs-kernel-module-dvb-usb-tbsqbox2ci-4.4.176
+Replaces: kernel-module-dvb-usb-tbsqbox2ci, kernel-module-dvb-usb-tbsqbox2ci-4.4.176
+Conflicts: kernel-module-dvb-usb-tbsqbox2ci, kernel-module-dvb-usb-tbsqbox2ci-4.4.176, kernel-module-dvb-usb-tbsusb
+Section: kernel/modules
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 01e2ceb1fbd510ef221bb9f5c18fc065
+SHA256sum: 149d79a8a0537952887fd873f7e95a8124edf25cb469bc831a635275bcd22b27
+Size: 642
+Filename: tbs-usb-bridge-5980_1.0+git-r0_pulse4kmini.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: TBS5980 USB DVB-S/S2 CI bridge driver
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: webkit-hbbtv-plugin-dbg
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: f8d530ab6800e098f845c2b974a723d9
+SHA256sum: ac3c815ca96abb66aa50144a7dc798117898367da06b5074bb3dfd3ab1642e7a
+Size: 616
+Filename: webkit-hbbtv-plugin-dbg_2.0-r0-79+078d3e90+078d3e9c54-r0_pulse4kmini.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0 - Debugging files
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-plugin-dev
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Recommends: glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugin-dvbmediasink-dev, gstreamer1.0-plugins-bad-autoconvert-dev, gstreamer1.0-plugins-bad-dash-dev, gstreamer1.0-plugins-bad-faad-dev, gstreamer1.0-plugins-bad-hls-dev, gstreamer1.0-plugins-bad-mpegpsdemux-dev, gstreamer1.0-plugins-bad-mpegtsdemux-dev, gstreamer1.0-plugins-bad-mpegtsmux-dev, gstreamer1.0-plugins-bad-rtmp-dev, gstreamer1.0-plugins-bad-smoothstreaming-dev, gstreamer1.0-plugins-bad-videoparsersbad-dev, gstreamer1.0-plugins-base-alsa-dev, gstreamer1.0-plugins-base-app-dev, gstreamer1.0-plugins-base-audioconvert-dev, gstreamer1.0-plugins-base-audiorate-dev, gstreamer1.0-plugins-base-audioresample-dev, gstreamer1.0-plugins-base-dev, gstreamer1.0-plugins-base-ivorbisdec-dev, gstreamer1.0-plugins-base-ogg-dev, gstreamer1.0-plugins-base-opus-dev, gstreamer1.0-plugins-base-playback-dev, gstreamer1.0-plugins-base-rawparse-dev, gstreamer1.0-plugins-base-subparse-dev, gstreamer1.0-plugins-base-typefindfunctions-dev, gstreamer1.0-plugins-base-videoconvertscale-dev, gstreamer1.0-plugins-base-vorbis-dev, gstreamer1.0-plugins-good-apetag-dev, gstreamer1.0-plugins-good-audioparsers-dev, gstreamer1.0-plugins-good-autodetect-dev, gstreamer1.0-plugins-good-avi-dev, gstreamer1.0-plugins-good-flac-dev, gstreamer1.0-plugins-good-flv-dev, gstreamer1.0-plugins-good-icydemux-dev, gstreamer1.0-plugins-good-id3demux-dev, gstreamer1.0-plugins-good-isomp4-dev, gstreamer1.0-plugins-good-matroska-dev, gstreamer1.0-plugins-good-rtp-dev, gstreamer1.0-plugins-good-rtpmanager-dev, gstreamer1.0-plugins-good-rtsp-dev, gstreamer1.0-plugins-good-soup-dev, gstreamer1.0-plugins-good-udp-dev, gstreamer1.0-plugins-good-wavpack-dev, gstreamer1.0-plugins-good-wavparse-dev, libgcc-dev, libstdc++-dev, libupnp1.6-dev, webkit-classic-browser-dev, webkit-classic-dev, webkit-hbbtv-plugin (= 2.0-r0-79+078d3e90+078d3e9c54-r0)
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: d9eaf8323d822334e04b791849e3a4a5
+SHA256sum: cd20a59a1dc82df468ccc3d7787622d0557841b22a6864c86bb417f927dad74f
+Size: 936
+Filename: webkit-hbbtv-plugin-dev_2.0-r0-79+078d3e90+078d3e9c54-r0_pulse4kmini.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0 - Development files
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-plugin
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Depends: gstreamer1.0, gstreamer1.0-plugin-dvbmediasink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-mpegtsmux, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-opus, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libupnp1.6, webkit-classic, webkit-classic-browser
+Section: base
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 17cf492aa960980ca05930d465d3de18
+SHA256sum: 5ac86211f20b2270349dc234d0d313851299bcc78faebf4705da241c98237b8f
+Size: 350144
+Filename: webkit-hbbtv-plugin_2.0-r0-79+078d3e90+078d3e9c54-r0_pulse4kmini.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: wireguard-module-dbg
+Version: 1.0.20220627-r2
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 5e4e14e9aa2d01f393c42cf30a15f626
+SHA256sum: 293da2e8cc512d9f2424ff7fd6182d569bd460dada074543644587a97739416c
+Size: 21276
+Filename: wireguard-module-dbg_1.0.20220627-r2_pulse4kmini.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: WireGuard is an extremely simple yet fast and modern VPN - Debugging files
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
+Package: wireguard-module-dev
+Version: 1.0.20220627-r2
+Recommends: kernel-4.4.176-dev, kernel-module-wireguard (= 1.0.20220627-r2), kernel-module-wireguard-4.4.176-dev, libmnl-dev
+Section: devel
+Architecture: pulse4kmini
+Maintainer: foxbob
+MD5Sum: 4cef59e190b1bc90b1e1d35345970bc4
+SHA256sum: 285341afe8f110cb7920acf804a54d3af353f3a571eef4174c68caad09eb376d
+Size: 848
+Filename: wireguard-module-dev_1.0.20220627-r2_pulse4kmini.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: WireGuard is an extremely simple yet fast and modern VPN - Development files
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
