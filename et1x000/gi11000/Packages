@@ -1,0 +1,3249 @@
+Package: 3rd-party-feed-configs-dbg
+Version: 1.2-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: f72431628e90f4c86621b2a2f7cf1796
+SHA256sum: ddf0fab0565aaca3407c91f8e6d1162239040ebd2b867b2e9021c45b40e53d43
+Size: 562
+Filename: 3rd-party-feed-configs-dbg_1.2-r0_gi11000.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Debugging files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs-dev
+Version: 1.2-r0
+Recommends: 3rd-party-feed-configs (= 1.2-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: f6409aaae8251bcb14f77e02ef7b5817
+SHA256sum: ca52f6c20d5d0fbde9e0d646f6226a56d82f1f156ced33187a2b462dd50a446f
+Size: 602
+Filename: 3rd-party-feed-configs-dev_1.2-r0_gi11000.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0 - Development files
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: 3rd-party-feed-configs
+Version: 1.2-r0
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: f780a1c8a3ac094243c759d53128d981
+SHA256sum: 9edf08480a7c45ce3686767297efbe34da81b8e460f7bb0020e30b7b1516934a
+Size: 856
+Filename: 3rd-party-feed-configs_1.2-r0_gi11000.ipk
+Source: 3rd-party-feed-configs.bb
+Description: 3rd-party-feed-configs version 1.2-r0
+OE: 3rd-party-feed-configs
+License: GPL-2.0-only
+Priority: optional
+
+Package: ax88179-178a-dbg
+Version: 1.4.0-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 1b744ea3e29df7da7418899cdfe403c5
+SHA256sum: 493454437bd3adb526f208bd4906750ffa4eaaaeed6fce393deb5bf1935619bc
+Size: 4502
+Filename: ax88179-178a-dbg_1.4.0-r0_gi11000.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ASIX AX88179_178A USB 3.0/2.0 Gigabit Ethernet Network Adapter - Debugging files
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: ax88179-178a-dev
+Version: 1.4.0-r0
+Recommends: ax88179-178a (= 1.4.0-r0), kernel-4.1.37-dev, kernel-module-ax88179-178a-4.1.37-dev, kernel-module-usbnet-4.1.37-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 075da4965629aed0e1921cb4cf6dc94b
+SHA256sum: 80ce9f7e1b92bbbcee2def9334e736e7f024ea54f3b82d05cb1c006914c8dc3d
+Size: 684
+Filename: ax88179-178a-dev_1.4.0-r0_gi11000.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ASIX AX88179_178A USB 3.0/2.0 Gigabit Ethernet Network Adapter - Development files
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: ax88179-178a
+Version: 1.4.0-r0
+Depends: kernel-module-ax88179-178a-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 84ec52dcda8c54dee15a396c4af416fc
+SHA256sum: f58a6a729d6bb9fd2d1c06ed5ef3a1d5de6b0432cf8acca1266b847b518e0ce8
+Size: 572
+Filename: ax88179-178a_1.4.0-r0_gi11000.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ASIX AX88179_178A USB 3.0/2.0 Gigabit Ethernet Network Adapter
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dbg
+Version: 3.0.14-rGCC~162
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 2f4e414b354df5d7debb3f0301cffbde
+SHA256sum: 78867db39336a817f55a53f5afa7c17962fe573fdd004ff70d34058cab737a7f
+Size: 630
+Filename: base-files-dbg_3.0.14-rGCC~162_gi11000.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Debugging files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-dev
+Version: 3.0.14-rGCC~162
+Recommends: base-files (= 3.0.14-rGCC~162)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 3e9d10c663f38f2dc32ece60681173cc
+SHA256sum: 8e7b5c9e5d5f290042307f799d58cef7df4dbc1c9819497c2bda444195e5a05f
+Size: 666
+Filename: base-files-dev_3.0.14-rGCC~162_gi11000.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Development files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files-doc
+Version: 3.0.14-rGCC~162
+Section: doc
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9c7b9564c140a34c5d14250111553087
+SHA256sum: 9064dc90e3a9d6b92c798df0c683fcc12f0b2ac07500c233e0f984695b8c65cb
+Size: 740
+Filename: base-files-doc_3.0.14-rGCC~162_gi11000.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system - Documentation files
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-files
+Version: 3.0.14-rGCC~162
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: fa18b5029660565e6e220661f6a7d9f3
+SHA256sum: 4a9694f1b01c3896ba7d6c552c988033db5c1963527caeb1bbd60a86fa66857e
+Size: 3786
+Filename: base-files_3.0.14-rGCC~162_gi11000.ipk
+Source: base-files_3.0.14.bb
+Description: Miscellaneous files for the base system
+OE: base-files
+License: GPL-2.0-only
+Priority: optional
+
+Package: dmxcsa-dbg
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: cfd237b8fe2073a111a6d904e7774463
+SHA256sum: 6245280cc186bf2c9a1bf086251360ea598441b4360e82d6d2d93a38f9c4e833
+Size: 32580
+Filename: dmxcsa-dbg_2.1.0-git326+417f9a70+417f9a7ba5-r0_gi11000.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Debugging files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa-dev
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Recommends: dmxcsa (= 2.1.0-git326+417f9a70+417f9a7ba5-r0), initscripts-dev, kernel-4.1.37-dev, kernel-module-dmxcsa-4.1.37-dev, update-rc.d-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8a7a2cac69860bc5dce2de0edad893b4
+SHA256sum: 63d39af517bf8ece201f467740b3108c1e3796c981ce9d675e9afa7dc65d68b3
+Size: 828
+Filename: dmxcsa-dev_2.1.0-git326+417f9a70+417f9a7ba5-r0_gi11000.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler - Development files
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: dmxcsa
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Depends: kernel-module-dmxcsa-4.1.37
+Recommends: enigma2-plugin-extensions-dmxcsamonitor, update-rc.d
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 763274cf7280637ef57060307142a4b8
+SHA256sum: 9a7c2c24f55e82e7ebc504a430bac5b6da15f309b8b7623ae84ae1ba1eb930a2
+Size: 1208
+Filename: dmxcsa_2.1.0-git326+417f9a70+417f9a7ba5-r0_gi11000.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa - in-kernel CSA-ALT descrambler
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma-info
+Version: GCC-16.2-r0
+Replaces: enigma-kernel-module
+Conflicts: enigma-kernel-module
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8d9bf3c2846bf33408fa7f68469e0ca9
+SHA256sum: 40489ae4df3613ba3a0ef6ce685e3045491aa7935283a352da6cdce26eab9793
+Size: 1390
+Filename: enigma-info_GCC-16.2-r0_gi11000.ipk
+Source: enigma-info.bb
+Description: enigma.info used by BoxInfo
+OE: enigma-info
+License: GPL-2.0-only
+Priority: required
+
+Package: kernel-module-8192cu-4.1.37
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8192cu
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8269ad4c2a7066a7e5c3076eabc045b2
+SHA256sum: 77b0515ac0f37444df6f03d86d3e6a92c4f5b68d8aaf1dd5c488e50d357b81ca
+Size: 236638
+Filename: kernel-module-8192cu-4.1.37_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_gi11000.ipk
+Source: rtl8192cu.bb
+Description: 8192cu kernel module
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8192eu-4.1.37
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8192eu
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 4d0ee4b377502108560a65e84e2ca974
+SHA256sum: bcf51f9eb9d86850c73610e9e6855f3ec66576c5839ce6402852c929055819b1
+Size: 683214
+Filename: kernel-module-8192eu-4.1.37_5.11.2.3+git48+f398c860+f398c8657b-r2.1_gi11000.ipk
+Source: rtl8192eu.bb
+Description: 8192eu kernel module
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: kernel-module-8192fu-4.1.37
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8192fu
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9c058808dec68f0e20f844b6bce7b1ac
+SHA256sum: 17c17475ecbb813dae6fc166d1f0bca23a8331774e67354ac75f9d6d9261d23d
+Size: 905530
+Filename: kernel-module-8192fu-4.1.37_1.0+git8+5be74d90+5be74d9182-r2.1_gi11000.ipk
+Source: rtl8192fu.bb
+Description: 8192fu kernel module
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8723au-4.1.37
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8723au
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 4a43869e09cc8bb83177deb02bdb7c32
+SHA256sum: e0c57b7b757861bf29400d62d4ce10ad8961feb14e7ecb0657ce493c8dda9641
+Size: 440042
+Filename: kernel-module-8723au-4.1.37_4.1.6+git9+123435d0+123435d68f-r1.1_gi11000.ipk
+Source: rt8723a.bb
+Description: 8723au kernel module
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8812au-4.1.37
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8812au
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 4d8adf55e71b9ef76d32f995245803ce
+SHA256sum: c02cb1b2daf19d1624e485a81d1e95d0f7823ff43938882aca696b71b3aa6e70
+Size: 887246
+Filename: kernel-module-8812au-4.1.37_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_gi11000.ipk
+Source: rtl88xxau.bb
+Description: 8812au kernel module
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8814au-4.1.37
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8814au
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c2822804da1b3684979c26093c32244f
+SHA256sum: 1a158080ec8edb0220483dc83d9b073c858fca9d46822f1425e92d9c19c32160
+Size: 878200
+Filename: kernel-module-8814au-4.1.37_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_gi11000.ipk
+Source: rt8814au.bb
+Description: 8814au kernel module
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8821au-4.1.37
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8821au
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 654b7bb72c8c03cfb15bcd23e936d40b
+SHA256sum: aa36faa6a114f1a7ea1d1e659412f6e729e1ee4a7766a04f75ba5e33e24173e8
+Size: 911028
+Filename: kernel-module-8821au-4.1.37_1.0+git265+c64d0520+c64d052e93-r1.1_gi11000.ipk
+Source: rtl8821au.bb
+Description: 8821au kernel module
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8821cu-4.1.37
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8821cu
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 901b89d0b2181529c2fb60c109633d03
+SHA256sum: 8d1dabe4fd0a724237839ce7abd002dabed4cc1ea4120e660d347e1a4879084a
+Size: 1062122
+Filename: kernel-module-8821cu-4.1.37_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_gi11000.ipk
+Source: rt8821cu.bb
+Description: 8821cu kernel module
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8822bu-4.1.37
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8822bu
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: bf1e599c808c75a0b05d300acf60678b
+SHA256sum: ce9ad2e8b14919c51818169b9e57f8d9b54a2c4b315a7123bdb7c4b860e1003f
+Size: 1199080
+Filename: kernel-module-8822bu-4.1.37_5.8.7+git238+fc903bb0+fc903bb238-r3.1_gi11000.ipk
+Source: rtl88x2bu.bb
+Description: 8822bu kernel module
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8852bu-4.1.37
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8852bu
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 1e9a3fee78839e622f054ed67943fe70
+SHA256sum: 958abf459e25e9bba1c49fd98c73f834e9dd50b3ddcc53eeba1110f80938da7e
+Size: 2024596
+Filename: kernel-module-8852bu-4.1.37_1.0+git47+11299950+1129995f66-r2.1_gi11000.ipk
+Source: rtl8852bu.bb
+Description: 8852bu kernel module
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-8852cu-4.1.37
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Depends: kernel-4.1.37
+Provides: kernel-module-8852cu
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5bcac909bd99b2b78503468aae088f23
+SHA256sum: b9d255830550f4eddb25d2b66d900679ec33f84fb46d74bf192f089b40b13cb9
+Size: 2695828
+Filename: kernel-module-8852cu-4.1.37_1.0+git52+3fa67b10+3fa67b1f73-r3.1_gi11000.ipk
+Source: rtl8852cu.bb
+Description: 8852cu kernel module
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-ax88179-178a-4.1.37
+Version: 1.4.0-r0
+Depends: kernel-4.1.37, kernel-module-usbnet-4.1.37
+Provides: kernel-module-ax88179-178a
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ad1faf9205fd6d3dfdd1dbe19f310c0f
+SHA256sum: 78133798c9e32934914d2b744fc7c02cb0733d9fd8c51e02b16dc82b1cb6211d
+Size: 11958
+Filename: kernel-module-ax88179-178a-4.1.37_1.4.0-r0_gi11000.ipk
+Source: ax88179-178a_1.4.0.bb
+Description: ax88179-178a kernel module
+OE: ax88179-178a
+HomePage: http://www.asix.com.tw/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-dmxcsa-4.1.37
+Version: 2.1.0-git326+417f9a70+417f9a7ba5-r0
+Depends: kernel-4.1.37
+Provides: kernel-module-dmxcsa
+Replaces: kernel-module-dmxcsa
+Conflicts: kernel-module-dmxcsa
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: a038f3041a42660a26fee5321ba81f54
+SHA256sum: 6e76da0e750926919c26e9bec31aee393dca13151b60682a219587c73bdda628
+Size: 130766
+Filename: kernel-module-dmxcsa-4.1.37_2.1.0-git326+417f9a70+417f9a7ba5-r0_gi11000.ipk
+Source: dmxcsa_git.bb
+Description: dmxcsa kernel module
+OE: dmxcsa
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: kernel-module-gb-stc-host-4.1.37
+Version: 1.0-r4
+Depends: kernel-4.1.37
+Provides: kernel-module-gb-stc-host
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c98e44711ce42d6451a4599654d05ea5
+SHA256sum: fd0c0a4ca118e234d6a3246a3bd5bbbf9cda5585c5091df56b0dd444c521f362
+Size: 4758
+Filename: kernel-module-gb-stc-host-4.1.37_1.0-r4_gi11000.ipk
+Source: stb-stc-host_1.0.bb
+Description: gb-stc-host kernel module
+OE: stb-stc-host
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-mt7601usta-4.1.37
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Depends: kernel-4.1.37
+Provides: kernel-module-mt7601usta
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: bae10e64f5f12ef1aa8bd25754ff3914
+SHA256sum: b2d58ba1bcae49bf758ad555476405862d7b9053d2877c0c18bd1837a56efd77
+Size: 440038
+Filename: kernel-module-mt7601usta-4.1.37_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_gi11000.ipk
+Source: mt7601u.bb
+Description: mt7601usta kernel module
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-mt7650u-sta-4.1.37
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Depends: kernel-4.1.37
+Provides: kernel-module-mt7650u-sta
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 178351658c2f29b3f5fb19586e273105
+SHA256sum: 079c6db6d25216e31b449aa5dac74b0e02ef6592ab7ec80aae14adf2fd6058d4
+Size: 475616
+Filename: kernel-module-mt7650u-sta-4.1.37_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_gi11000.ipk
+Source: mt7610u.bb
+Description: mt7650u-sta kernel module
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-r8723bs-4.1.37
+Version: 4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1
+Depends: kernel-4.1.37
+Provides: kernel-module-r8723bs
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5d8306d945f34bdd9e5ed07aed5497b5
+SHA256sum: ff7c8364c87e2767522040b70493de24b519975b355b88e8c01eee6743cb8385
+Size: 576510
+Filename: kernel-module-r8723bs-4.1.37_4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1_gi11000.ipk
+Source: rt8723bs.bb
+Description: r8723bs kernel module
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-rtk-btusb-4.1.37
+Version: git-r0.1
+Depends: kernel-4.1.37
+Provides: kernel-module-rtk-btusb
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 37becf0d877ab6fc44f9ed92baf86c30
+SHA256sum: 3e66ce643b514ae713d51e7d995d51c0c4a5a6c3c85e03c9fa21bb9df3cfd947
+Size: 34976
+Filename: kernel-module-rtk-btusb-4.1.37_git-r0.1_gi11000.ipk
+Source: rtk-btusb_git.bb
+Description: rtk-btusb kernel module
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: kernel-module-rtl8188fu-4.1.37
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Depends: kernel-4.1.37
+Provides: kernel-module-rtl8188fu
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: dcaad37f105cc22cb82811403e4962be
+SHA256sum: 5823e08550963af54c8bfb79f7eda3bb02b243a5e88f5f5bbb5361c107a9a5cb
+Size: 599678
+Filename: kernel-module-rtl8188fu-4.1.37_git47+d1b39b60+d1b39b6f03-r1.1_gi11000.ipk
+Source: rt8188fu.bb
+Description: rtl8188fu kernel module
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-wireguard-4.1.37
+Version: 1.0.20220627-r2
+Depends: kernel-4.1.37, kernel-module-ipv6-4.1.37
+Provides: kernel-module-wireguard
+Recommends: kernel-module-ip6-udp-tunnel-4.1.37, kernel-module-udp-tunnel-4.1.37
+Section: networking
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 01374d59e5cfb20100e4a8fa482267c4
+SHA256sum: fa908b6ac8e4474f43347e51a44a9e887418b7ffcb912b624ac0c77caeac7790
+Size: 78902
+Filename: kernel-module-wireguard-4.1.37_1.0.20220627-r2_gi11000.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: wireguard kernel module
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
+Package: kernel-module-wireguard
+Version: 1.0.20220627-r2
+Depends: kernel-module-wireguard-4.1.37
+Provides: wireguard-module
+Recommends: kernel-module-xt-hashlimit
+Section: networking
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 2c99fab981ff3075672df4cabf4e78b9
+SHA256sum: 44ba1d51b6cf1151e38c72f6b81b99424ea8e79f8f0d841f9352ab61f5182027
+Size: 772
+Filename: kernel-module-wireguard_1.0.20220627-r2_gi11000.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: WireGuard is an extremely simple yet fast and modern VPN
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7601u-dbg
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 0e7716de7f5ac5113615e366051dd048
+SHA256sum: 0974176ec1715dbe74e84ed53ba2fbed4e140b0768fce8a7c9e80ea215e3ebec
+Size: 125212
+Filename: mt7601u-dbg_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_gi11000.ipk
+Source: mt7601u.bb
+Description: mediatek 7601 v3.0.0.4 - Debugging files
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7601u-dev
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Recommends: kernel-4.1.37-dev, kernel-module-mt7601usta-4.1.37-dev, mt7601u (= 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: d4a9f082c02a3bff61312d069a346680
+SHA256sum: 766b27ebc5022e5a1e4b6e3d5280bf3338b58da6e6fa47848ec79ddcdcd4462f
+Size: 642
+Filename: mt7601u-dev_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_gi11000.ipk
+Source: mt7601u.bb
+Description: mediatek 7601 v3.0.0.4 - Development files
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7601u
+Version: 3.0.0.4+git3+d1c77570+d1c77575f4-r2.1
+Depends: kernel-module-mt7601usta-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 278bb2ba8171510f78cfb00401ef8903
+SHA256sum: 593ffb960ed3a1ea6b44a8a225da447213645e1bf72b71f271ba23df3dbb2b11
+Size: 1588
+Filename: mt7601u_3.0.0.4+git3+d1c77570+d1c77575f4-r2.1_gi11000.ipk
+Source: mt7601u.bb
+Description: mediatek 7601 v3.0.0.4
+OE: mt7601u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7610u-dbg
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 11109922b3408c924d3807a1c5fcde45
+SHA256sum: 09c08c53489942c0a63f87708d1f00667030ab63fdddeec5d67bd7583d121b18
+Size: 4172426
+Filename: mt7610u-dbg_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_gi11000.ipk
+Source: mt7610u.bb
+Description: mt7610u version 3.0.0.2+git-r1.1 - Debugging files
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7610u-dev
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Recommends: kernel-4.1.37-dev, kernel-module-mt7650u-sta-4.1.37-dev, mt7610u (= 3.0.0.2+git8+ba365e40+ba365e47da-r1.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ce141f2e587bcaa6c99763335dac01ac
+SHA256sum: 207123f2a0c0584a881c03450aeda6e398a848b69e6b7dcd3d1e93d7a40619fb
+Size: 684
+Filename: mt7610u-dev_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_gi11000.ipk
+Source: mt7610u.bb
+Description: mt7610u version 3.0.0.2+git-r1.1 - Development files
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: mt7610u
+Version: 3.0.0.2+git8+ba365e40+ba365e47da-r1.1
+Depends: kernel-module-mt7650u-sta-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 426351d39bc4b8fd750763a357a5cd65
+SHA256sum: f862f08b8c5f0d6b4ea8e5b3e99cf7092039fa01be294676b74a8a71992a775a
+Size: 2118
+Filename: mt7610u_3.0.0.2+git8+ba365e40+ba365e47da-r1.1_gi11000.ipk
+Source: mt7610u.bb
+Description: mt7610u version 3.0.0.2+git-r1.1
+OE: mt7610u
+HomePage: www.mediatek.com
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-dbg
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000
+Recommends: glibc-dbg
+Section: devel
+Architecture: gi11000
+Maintainer: oe-alliance team
+MD5Sum: e48556c061a70c2a797bcd49ebfe5e17
+SHA256sum: 5655355936bdd74cf17c80e60ad1ea57f2609a5c9d3691940133681ec3d3dffb
+Size: 101182
+Filename: oe-alliance-branding-dbg_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000_gi11000.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-gi11000 - Debugging files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-dev
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000
+Recommends: glibc-dev, oe-alliance-branding (= GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000), python3-dev
+Section: devel
+Architecture: gi11000
+Maintainer: oe-alliance team
+MD5Sum: 77d76ad3b680632a223b372e19495439
+SHA256sum: 269f0d83074c0590acd750899944cd3dfab6f3e613d903e0ca78cd15459c1709
+Size: 640
+Filename: oe-alliance-branding-dev_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000_gi11000.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-gi11000 - Development files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding-src
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000
+Section: devel
+Architecture: gi11000
+Maintainer: oe-alliance team
+MD5Sum: fd2cc1eff9e3057aa0ab47006e271c98
+SHA256sum: d14adac2d43fa86613b4eb21821b567bb85afc9dc7c53a6ee9698f931d69c798
+Size: 4390
+Filename: oe-alliance-branding-src_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000_gi11000.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-gi11000 - Source files
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-branding
+Version: GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000
+Depends: libc6 (>= 2.44+git0+34106fee69)
+Section: base
+Architecture: gi11000
+Maintainer: oe-alliance team
+MD5Sum: 5766f4835e1f383ba65e7197be93ea29
+SHA256sum: 8318700432c35ff492bc12801b410b1b481e853591a9c2a70f5c856ee18c6363
+Size: 173042
+Filename: oe-alliance-branding_GCC-16.2+git1172+eec06ad0+eec06ad05a-r5-gi11000_gi11000.ipk
+Source: oe-alliance-branding.bb
+Description: oe-alliance-branding version GCC-16.2+git-r5-gi11000
+OE: oe-alliance-branding
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dbg
+Version: GCC-16.2+git156+a4685140+a468514620-r4-gi11000
+Section: devel
+Architecture: gi11000
+Maintainer: OE-Alliance
+MD5Sum: 8156e3f0998b09e9bbab770b3a9f80ec
+SHA256sum: 20c7f436001281880a03c10518a694e1abe5478154cfdfb055a685366f3fbc47
+Size: 608
+Filename: oe-alliance-remote-dbg_GCC-16.2+git156+a4685140+a468514620-r4-gi11000_gi11000.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r4-gi11000 - Debugging files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote-dev
+Version: GCC-16.2+git156+a4685140+a468514620-r4-gi11000
+Recommends: oe-alliance-remote (= GCC-16.2+git156+a4685140+a468514620-r4-gi11000)
+Section: devel
+Architecture: gi11000
+Maintainer: OE-Alliance
+MD5Sum: b162384d2b1caeef5361903859040fd6
+SHA256sum: acd51883dfd428e097246523f5876a053f95958043220ce97e03d56c98740bb7
+Size: 646
+Filename: oe-alliance-remote-dev_GCC-16.2+git156+a4685140+a468514620-r4-gi11000_gi11000.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r4-gi11000 - Development files
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: oe-alliance-remote
+Version: GCC-16.2+git156+a4685140+a468514620-r4-gi11000
+Section: base
+Architecture: gi11000
+Maintainer: OE-Alliance
+MD5Sum: 9ae9ef5937a0495001afb509a25f8630
+SHA256sum: abf9af15875d1b73cf8461ee4f825ff71d9bc80fd897317589b74775ba7b3cbe
+Size: 1052988
+Filename: oe-alliance-remote_GCC-16.2+git156+a4685140+a468514620-r4-gi11000_gi11000.ipk
+Source: oe-alliance-remote.bb
+Description: oe-alliance-remote version GCC-16.2+git-r4-gi11000
+OE: oe-alliance-remote
+License: GPL-2.0-only
+Priority: optional
+
+Package: opkg-arch-config-dbg
+Version: 1.0-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: aa5e9632326fbbf2a2eddfdbb9b12e9a
+SHA256sum: 92149d08188f566b2754a19935053b175a76ea250adb9cd5359710a775c1971e
+Size: 586
+Filename: opkg-arch-config-dbg_1.0-r0_gi11000.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Debugging files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config-dev
+Version: 1.0-r0
+Recommends: opkg-arch-config (= 1.0-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 66b01e3dad667b591a465923f88d62a4
+SHA256sum: 26cf0764f3a67ea8e2f39110c5c875fe3e85d74282b1286cef606b194bc297fc
+Size: 620
+Filename: opkg-arch-config-dev_1.0-r0_gi11000.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg - Development files
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: opkg-arch-config
+Version: 1.0-r0
+Provides: opkg-config-base
+Replaces: opkg-config-base
+Conflicts: opkg-config-base
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 6ad583aa7e2052e02626fe5c15808048
+SHA256sum: ad5a0d3446f67ec5ca3c4604580109d7ac218ef3337fa5936e55d98479089a5b
+Size: 790
+Filename: opkg-arch-config_1.0-r0_gi11000.ipk
+Source: opkg-arch-config_1.0.bb
+Description: Architecture-dependent configuration for opkg
+OE: opkg-arch-config
+HomePage: https://git.yoctoproject.org/opkg/
+License: MIT
+Priority: optional
+
+Package: rt8188fu-dbg
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5e7cce887e388ab55070f5f000193463
+SHA256sum: db4f4cfb1302524b2c1b5ca31091861b93e2d89d3b1e58dc4fd802c7dfa916c0
+Size: 235378
+Filename: rt8188fu-dbg_git47+d1b39b60+d1b39b6f03-r1.1_gi11000.ipk
+Source: rt8188fu.bb
+Description: Realtek rtl8188fu - Debugging files
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8188fu-dev
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Recommends: kernel-4.1.37-dev, kernel-module-rtl8188fu-4.1.37-dev, rt8188fu (= git47+d1b39b60+d1b39b6f03-r1.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: cbe5c9c93b6428189330d6b902f0d82f
+SHA256sum: c929f89daaa7898ad98cc4354bb238e53764180b73db009c54a41adc11c5ad0a
+Size: 642
+Filename: rt8188fu-dev_git47+d1b39b60+d1b39b6f03-r1.1_gi11000.ipk
+Source: rt8188fu.bb
+Description: Realtek rtl8188fu - Development files
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8188fu
+Version: git47+d1b39b60+d1b39b6f03-r1.1
+Depends: kernel-module-rtl8188fu-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e005eef91cbdb44ed334f2d28e1ea8c9
+SHA256sum: d74e901aaffced60640eef2a3b8ee5a7b87598e36908b3ae1eafddf4977306c5
+Size: 540
+Filename: rt8188fu_git47+d1b39b60+d1b39b6f03-r1.1_gi11000.ipk
+Source: rt8188fu.bb
+Description: Realtek rtl8188fu
+OE: rt8188fu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723a-dbg
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 3b5b2c214991d99c40b438d2848efe8d
+SHA256sum: 2e13c216ee92f95eaa9135ae9d744a43bb6c14813266f8207aa83e04163887ce
+Size: 158010
+Filename: rt8723a-dbg_4.1.6+git9+123435d0+123435d68f-r1.1_gi11000.ipk
+Source: rt8723a.bb
+Description: Realtek 8723A v1.0 - Debugging files
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723a-dev
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Recommends: kernel-4.1.37-dev, kernel-module-8723au-4.1.37-dev, rt8723a (= 4.1.6+git9+123435d0+123435d68f-r1.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ee51910433950dd289f6c51b8260402c
+SHA256sum: d680ded3e9cc2d5af876456ce5374f6e2936882d193f3bfaceb4c80b45a1dee4
+Size: 650
+Filename: rt8723a-dev_4.1.6+git9+123435d0+123435d68f-r1.1_gi11000.ipk
+Source: rt8723a.bb
+Description: Realtek 8723A v1.0 - Development files
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723a
+Version: 4.1.6+git9+123435d0+123435d68f-r1.1
+Depends: kernel-module-8723au-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9c0ba80edc048af4a10166b026efe491
+SHA256sum: a13814090d3cb4e54de736a07ebf431e5b5e2dee78e347cd01a888832150f25c
+Size: 548
+Filename: rt8723a_4.1.6+git9+123435d0+123435d68f-r1.1_gi11000.ipk
+Source: rt8723a.bb
+Description: Realtek 8723A v1.0
+OE: rt8723a
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723bs-dbg
+Version: 4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: bf4947cedd820572f954f354d241abe2
+SHA256sum: 88db18d1ee38c7ae0c94a8c6297ebf8baf4f276e06f69644a25f486b89bd30cb
+Size: 182540
+Filename: rt8723bs-dbg_4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1_gi11000.ipk
+Source: rt8723bs.bb
+Description: Driver for Realtek 8723BS wireless/bluetooth devices - Debugging files
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723bs-dev
+Version: 4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1
+Recommends: kernel-4.1.37-dev, kernel-module-r8723bs-4.1.37-dev, rt8723bs (= 4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 71ebe5cbb3b2e24105717c80f6e9bc39
+SHA256sum: cadefc8c4f9a224170c4cd0b5ade69d2fc9b5fd2da3d8d68f9340b4c795743fe
+Size: 676
+Filename: rt8723bs-dev_4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1_gi11000.ipk
+Source: rt8723bs.bb
+Description: Driver for Realtek 8723BS wireless/bluetooth devices - Development files
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8723bs
+Version: 4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1
+Depends: kernel-module-r8723bs-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e16e74f27b64356642f832838c19b2c0
+SHA256sum: add0281af47f3c285d1bbe4f72ef2f4c0223e90d4c987652444f3c62e0594694
+Size: 572
+Filename: rt8723bs_4.4.1+git23+8a2ed6a-4.1.370+8a2ed6ade1-r4.1_gi11000.ipk
+Source: rt8723bs.bb
+Description: Driver for Realtek 8723BS wireless/bluetooth devices
+OE: rt8723bs
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8814au-dbg
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 0b49d87eae8f031460ff550628991f41
+SHA256sum: 571728186a11ad35c0f2135323e8e5d87fde12656a1c42b2051b20ec2ba3d0f6
+Size: 346802
+Filename: rt8814au-dbg_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_gi11000.ipk
+Source: rt8814au.bb
+Description: Realtek RTL8814AU - Debugging files
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8814au-dev
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Recommends: kernel-4.1.37-dev, kernel-module-8814au-4.1.37-dev, rt8814au (= 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 735aebafe609f6678c8e285525933e2b
+SHA256sum: d05a167282e72d973a8a3586e930cd0c8d64ef8ad3a210534cab15f5c14f28e7
+Size: 654
+Filename: rt8814au-dev_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_gi11000.ipk
+Source: rt8814au.bb
+Description: Realtek RTL8814AU - Development files
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8814au
+Version: 4.3.21+git209+55ac04d0+55ac04dbf4-r2.1
+Depends: kernel-module-8814au-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: bf9d7e372f7f86ce4e8729b4702c8867
+SHA256sum: 098963bd8385806855661037fccacab78ab59761bacb4e522c45d63e9685c9bb
+Size: 550
+Filename: rt8814au_4.3.21+git209+55ac04d0+55ac04dbf4-r2.1_gi11000.ipk
+Source: rt8814au.bb
+Description: Realtek RTL8814AU
+OE: rt8814au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8821cu-dbg
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: fdfab8f59960178b0c4a4effb4812a7a
+SHA256sum: ea6b25f151825b0b460600a3b26b54bfad10251e041ccc1957427257c6563655
+Size: 371868
+Filename: rt8821cu-dbg_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_gi11000.ipk
+Source: rt8821cu.bb
+Description: Realtek RTL8811CU and RTL8821CU - Debugging files
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8821cu-dev
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Recommends: kernel-4.1.37-dev, kernel-module-8821cu-4.1.37-dev, rt8821cu (= 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 79183ab3bc623df3438d36ce656231a3
+SHA256sum: 24c0adb90c221e93989326ee9cc52b47794fa2a426ce5845219654fdea08b488
+Size: 658
+Filename: rt8821cu-dev_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_gi11000.ipk
+Source: rt8821cu.bb
+Description: Realtek RTL8811CU and RTL8821CU - Development files
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rt8821cu
+Version: 5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1
+Depends: kernel-module-8821cu-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9394802d90a39c705ba8ccd38eb0bc48
+SHA256sum: c11f9a0d130a4707138298e2c0b4ab7b0595b5785fe15251c8353704e5059357
+Size: 556
+Filename: rt8821cu_5.8.1+git214+7f3b3d60+7f3b3d614c-r2.1_gi11000.ipk
+Source: rt8821cu.bb
+Description: Realtek RTL8811CU and RTL8821CU
+OE: rt8821cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtk-btusb-dbg
+Version: git-r0.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 680157eb8ddf4bca125eef8cd0d3dae9
+SHA256sum: 28afdb75f9dc8e3b9d6c17764c1ae8e94e15711c6f5a0159f474ef668c1da11d
+Size: 13474
+Filename: rtk-btusb-dbg_git-r0.1_gi11000.ipk
+Source: rtk-btusb_git.bb
+Description: Realtek Bluetooth USB driver - Debugging files
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: rtk-btusb-dev
+Version: git-r0.1
+Recommends: kernel-4.1.37-dev, kernel-module-rtk-btusb-4.1.37-dev, rtk-btusb (= git-r0.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 613dcee23749d766b84bace0b4a6dddc
+SHA256sum: dd71aba853a5b3331639847b1bc615b9c63f9f0461d4820525a100de02ad2c18
+Size: 644
+Filename: rtk-btusb-dev_git-r0.1_gi11000.ipk
+Source: rtk-btusb_git.bb
+Description: Realtek Bluetooth USB driver - Development files
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: rtk-btusb
+Version: git-r0.1
+Depends: kernel-module-rtk-btusb-4.1.37
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 74445933f2403abec710e7079e9f1b7a
+SHA256sum: 49dd88e2c0fab27ae9c34a3f0d7ff60722fb30c4007c51819ac85acea8bcb4b0
+Size: 542
+Filename: rtk-btusb_git-r0.1_gi11000.ipk
+Source: rtk-btusb_git.bb
+Description: Realtek Bluetooth USB driver
+OE: rtk-btusb
+HomePage: https://www.realtek.com/
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: rtl8192cu-dbg
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c58505a342f7edca5b67232d7a4cf343
+SHA256sum: fc89a23e973bf8893d9589ad4edefeec7159658921837b653849eb47180ed849
+Size: 66068
+Filename: rtl8192cu-dbg_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_gi11000.ipk
+Source: rtl8192cu.bb
+Description: Driver for Realtek USB wireless devices - Debugging files
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192cu-dev
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Recommends: kernel-4.1.37-dev, kernel-module-8192cu-4.1.37-dev, rtl8192cu (= 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9cd31f3f2435d6289c36b357deda2c6d
+SHA256sum: 1dbce8b03798921abac850356ebe9cd0a172ed6a4f859bc7225410062750ae80
+Size: 664
+Filename: rtl8192cu-dev_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_gi11000.ipk
+Source: rtl8192cu.bb
+Description: Driver for Realtek USB wireless devices - Development files
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192cu
+Version: 4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1
+Depends: kernel-module-8192cu-4.1.37
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5c25c518b42b7e19a2fbc10ef99174dc
+SHA256sum: 63a0295c1e40df42724c8321d9228f29c24593ece81632bc6f4c385bb294f312
+Size: 560
+Filename: rtl8192cu_4.0.2+git7+9d5fdd30+9d5fdd3556-r1.1_gi11000.ipk
+Source: rtl8192cu.bb
+Description: Driver for Realtek USB wireless devices
+OE: rtl8192cu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192eu-dbg
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c299e534e417fcc9ce2321807b99d822
+SHA256sum: 6fdce41eb0e5deac6c96c39049fba52b9705b73825aca504ce47412430985ba5
+Size: 218562
+Filename: rtl8192eu-dbg_5.11.2.3+git48+f398c860+f398c8657b-r2.1_gi11000.ipk
+Source: rtl8192eu.bb
+Description: Realtek RTL8192EU USB wireless driver - Debugging files
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: rtl8192eu-dev
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Recommends: kernel-4.1.37-dev, kernel-module-8192eu-4.1.37-dev, rtl8192eu (= 5.11.2.3+git48+f398c860+f398c8657b-r2.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 10aebdd33362b717e7083137ea32ae59
+SHA256sum: d79cbb71b2c2dc6aff74dda29627650f83a840b36fd8bf4892ead7e99548106b
+Size: 670
+Filename: rtl8192eu-dev_5.11.2.3+git48+f398c860+f398c8657b-r2.1_gi11000.ipk
+Source: rtl8192eu.bb
+Description: Realtek RTL8192EU USB wireless driver - Development files
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: rtl8192eu
+Version: 5.11.2.3+git48+f398c860+f398c8657b-r2.1
+Depends: kernel-module-8192eu-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9fab1fad2103c3aecdaa468d78025a36
+SHA256sum: 684e8f8832bef74b415df4a800f88054ea400ed964921b97544a7e8a69776a9f
+Size: 568
+Filename: rtl8192eu_5.11.2.3+git48+f398c860+f398c8657b-r2.1_gi11000.ipk
+Source: rtl8192eu.bb
+Description: Realtek RTL8192EU USB wireless driver
+OE: rtl8192eu
+HomePage: http://www.realtek.com/
+License: LGPL-3.0-only
+Priority: optional
+
+Package: rtl8192fu-dbg
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e36825e6c47a363dda87af0a4340f706
+SHA256sum: 45190d5f91afc28ef9a8fb6c00fce3a5ca7e26ea1df39a5b50b84653da68fd84
+Size: 353224
+Filename: rtl8192fu-dbg_1.0+git8+5be74d90+5be74d9182-r2.1_gi11000.ipk
+Source: rtl8192fu.bb
+Description: Driver for Realtek USB wireless device 8192fu - Debugging files
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192fu-dev
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Recommends: kernel-4.1.37-dev, kernel-module-8192fu-4.1.37-dev, rtl8192fu (= 1.0+git8+5be74d90+5be74d9182-r2.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e32f6b9d2da0403367614c961403c480
+SHA256sum: 7a4114736affd555f3a6a4275bf94556c2ad4d3544c175b6505b96a903095ed9
+Size: 666
+Filename: rtl8192fu-dev_1.0+git8+5be74d90+5be74d9182-r2.1_gi11000.ipk
+Source: rtl8192fu.bb
+Description: Driver for Realtek USB wireless device 8192fu - Development files
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8192fu
+Version: 1.0+git8+5be74d90+5be74d9182-r2.1
+Depends: kernel-module-8192fu-4.1.37
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 6e57a13168578af1fe5cb49976551079
+SHA256sum: 026c78405d1a1e31d426df68f7b0f70d0f159008c9bd2d1fb7d387028aa6bbec
+Size: 562
+Filename: rtl8192fu_1.0+git8+5be74d90+5be74d9182-r2.1_gi11000.ipk
+Source: rtl8192fu.bb
+Description: Driver for Realtek USB wireless device 8192fu
+OE: rtl8192fu
+HomePage: http://www.realtek.com/
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8821au-dbg
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 400d971e2ada0f5a4fa5a7d6be2206f4
+SHA256sum: 5c0088fd33e38383878cebed0f144f9afeb9c7db83716a2832987b1a43b61bcd
+Size: 348268
+Filename: rtl8821au-dbg_1.0+git265+c64d0520+c64d052e93-r1.1_gi11000.ipk
+Source: rtl8821au.bb
+Description: Realtek RTL8811AU and RTL8821AU - Debugging files
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8821au-dev
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Recommends: kernel-4.1.37-dev, kernel-module-8821au-4.1.37-dev, rtl8821au (= 1.0+git265+c64d0520+c64d052e93-r1.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 38f4203b3ea302ccde8ce58684864929
+SHA256sum: aa2f5d895225d7bec410c52d83de116621623e3ac2640e14c1129babb4cf63b7
+Size: 656
+Filename: rtl8821au-dev_1.0+git265+c64d0520+c64d052e93-r1.1_gi11000.ipk
+Source: rtl8821au.bb
+Description: Realtek RTL8811AU and RTL8821AU - Development files
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8821au
+Version: 1.0+git265+c64d0520+c64d052e93-r1.1
+Depends: kernel-module-8821au-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8b4fcf19b71f10fce7b8fc3690ff629c
+SHA256sum: c813313062da18cd598bf081ba4a79c9215ad2d8b18ef39d40217f5ea54c785b
+Size: 556
+Filename: rtl8821au_1.0+git265+c64d0520+c64d052e93-r1.1_gi11000.ipk
+Source: rtl8821au.bb
+Description: Realtek RTL8811AU and RTL8821AU
+OE: rtl8821au
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852bu-dbg
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8fd9821eaedfca7854450463c997f390
+SHA256sum: 5582259c83c9e17e36cb4fc27d0ae810849283e1dd877c6fdd1ffafc01e741d0
+Size: 611186
+Filename: rtl8852bu-dbg_1.0+git47+11299950+1129995f66-r2.1_gi11000.ipk
+Source: rtl8852bu.bb
+Description: Realtek RTL8832BU and RTL8852BU - Debugging files
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852bu-dev
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Recommends: kernel-4.1.37-dev, kernel-module-8852bu-4.1.37-dev, rtl8852bu (= 1.0+git47+11299950+1129995f66-r2.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: b63fe0dab0d373181db7d0a14bdb1285
+SHA256sum: 2d68252fa78dd74ac6efc235b05621668ef519b9952332660d5cdc3336a46f00
+Size: 660
+Filename: rtl8852bu-dev_1.0+git47+11299950+1129995f66-r2.1_gi11000.ipk
+Source: rtl8852bu.bb
+Description: Realtek RTL8832BU and RTL8852BU - Development files
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852bu
+Version: 1.0+git47+11299950+1129995f66-r2.1
+Depends: kernel-module-8852bu-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 48656534ab8e463d3e1db92ee398ede2
+SHA256sum: b00f8659629f412eddc9f0458680f07adc1d10beff90dee20d2348dc16860e1c
+Size: 556
+Filename: rtl8852bu_1.0+git47+11299950+1129995f66-r2.1_gi11000.ipk
+Source: rtl8852bu.bb
+Description: Realtek RTL8832BU and RTL8852BU
+OE: rtl8852bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852cu-dbg
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 67fe9e325fe619139a5cdadca50d46b1
+SHA256sum: 10d00e768237e8a89da7e581c8ec080a5e79b099e42e24d4b483d898db421be2
+Size: 906370
+Filename: rtl8852cu-dbg_1.0+git52+3fa67b10+3fa67b1f73-r3.1_gi11000.ipk
+Source: rtl8852cu.bb
+Description: Realtek rtw8852cu - Debugging files
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852cu-dev
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Recommends: kernel-4.1.37-dev, kernel-module-8852cu-4.1.37-dev, rtl8852cu (= 1.0+git52+3fa67b10+3fa67b1f73-r3.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: bebbfd38377c838aa15333b612315e0c
+SHA256sum: 09bb2b386a2e99a2ddfe6f73ced3f464e19ed1f37b54052867e03fb930b26faa
+Size: 646
+Filename: rtl8852cu-dev_1.0+git52+3fa67b10+3fa67b1f73-r3.1_gi11000.ipk
+Source: rtl8852cu.bb
+Description: Realtek rtw8852cu - Development files
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl8852cu
+Version: 1.0+git52+3fa67b10+3fa67b1f73-r3.1
+Depends: kernel-module-8852cu-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 47bbbdce0b90b562d5185b62fc2e4d2e
+SHA256sum: 27ef3776347105ec23dafc734b632769d937ec7e7d32b73f73392d4e26030111
+Size: 544
+Filename: rtl8852cu_1.0+git52+3fa67b10+3fa67b1f73-r3.1_gi11000.ipk
+Source: rtl8852cu.bb
+Description: Realtek rtw8852cu
+OE: rtl8852cu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88x2bu-dbg
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: d6db8d7e62084b81792353ce169f5fc5
+SHA256sum: 2178b97b084bcb4ae81a77d1b4a0ddfb536336ea43e8c369bdc0419b406ed5a4
+Size: 442792
+Filename: rtl88x2bu-dbg_5.8.7+git238+fc903bb0+fc903bb238-r3.1_gi11000.ipk
+Source: rtl88x2bu.bb
+Description: Realtek RTL8812BU and RTL8822BU - Debugging files
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88x2bu-dev
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Recommends: kernel-4.1.37-dev, kernel-module-8822bu-4.1.37-dev, rtl88x2bu (= 5.8.7+git238+fc903bb0+fc903bb238-r3.1), usb-modeswitch-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 09574ba76b46151415d1f0f43e5da772
+SHA256sum: 4a7792fec326a80c92993ad5b37ac0c471317d713e9cf57aaaf332602ccb5cbf
+Size: 672
+Filename: rtl88x2bu-dev_5.8.7+git238+fc903bb0+fc903bb238-r3.1_gi11000.ipk
+Source: rtl88x2bu.bb
+Description: Realtek RTL8812BU and RTL8822BU - Development files
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88x2bu
+Version: 5.8.7+git238+fc903bb0+fc903bb238-r3.1
+Depends: kernel-module-8822bu-4.1.37, usb-modeswitch
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: cae18123eedecaa0d7fd3b5bb1f1f17a
+SHA256sum: 87a4fe8ca1b3412e4d14b970a3a5fbaa105d1eb06030cc76d4c0a7c5403cf1c8
+Size: 572
+Filename: rtl88x2bu_5.8.7+git238+fc903bb0+fc903bb238-r3.1_gi11000.ipk
+Source: rtl88x2bu.bb
+Description: Realtek RTL8812BU and RTL8822BU
+OE: rtl88x2bu
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88xxau-dbg
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 6e8fb2f0205c265f2e94473c2b89ef75
+SHA256sum: a3dc359a0a40cbd2457861e77aaa416448b66d50d5dfb4c5c4bbd9121cdb766a
+Size: 314602
+Filename: rtl88xxau-dbg_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_gi11000.ipk
+Source: rtl88xxau.bb
+Description: Realtek RTL8811AU, RTL8812AU and RTL8821AU - Debugging files
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88xxau-dev
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Recommends: kernel-4.1.37-dev, kernel-module-8812au-4.1.37-dev, rtl88xxau (= 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: d6e1b76f72332565d321063a59bb21e9
+SHA256sum: 5e32660fb06b25e17038279664fa958531b5a3764519a1c43e6d70b847033b7d
+Size: 670
+Filename: rtl88xxau-dev_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_gi11000.ipk
+Source: rtl88xxau.bb
+Description: Realtek RTL8811AU, RTL8812AU and RTL8821AU - Development files
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: rtl88xxau
+Version: 5.6.4.2+git76+e3189e40+e3189e40eb-r2.1
+Depends: kernel-module-8812au-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5167ec830c3af165d12fcee457a0d9df
+SHA256sum: 1ac4af25ac961d76e411d853852c53af6a98a7150c664bbe78c59d4a9b1deb41
+Size: 566
+Filename: rtl88xxau_5.6.4.2+git76+e3189e40+e3189e40eb-r2.1_gi11000.ipk
+Source: rtl88xxau.bb
+Description: Realtek RTL8811AU, RTL8812AU and RTL8821AU
+OE: rtl88xxau
+HomePage: http://www.realtek.com.tw
+License: GPL-2.0-only
+Priority: optional
+
+Package: stb-stc-host-dbg
+Version: 1.0-r4
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 95742cfc17ecdec67822e63e1c8504a8
+SHA256sum: a240fe337a7f0d737b3dc4dba26d84ba3e047fb745f5ecd6ae10716828affd8d
+Size: 3028
+Filename: stb-stc-host-dbg_1.0-r4_gi11000.ipk
+Source: stb-stc-host_1.0.bb
+Description: Broadcom Nexus host-STC bridge for STB Kodi - Debugging files
+OE: stb-stc-host
+License: GPL-2.0-only
+Priority: optional
+
+Package: stb-stc-host-dev
+Version: 1.0-r4
+Recommends: kernel-4.1.37-dev, kernel-module-gb-stc-host-4.1.37-dev, stb-stc-host (= 1.0-r4)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: fda4c6512eff78bdc4038c606db1a083
+SHA256sum: c0d081aac450c301d7adc57480c73a226b4b06c5b6ada0712fdcac78ab4450ac
+Size: 704
+Filename: stb-stc-host-dev_1.0-r4_gi11000.ipk
+Source: stb-stc-host_1.0.bb
+Description: Broadcom Nexus host-STC bridge for STB Kodi - Development files
+OE: stb-stc-host
+License: GPL-2.0-only
+Priority: optional
+
+Package: stb-stc-host
+Version: 1.0-r4
+Depends: kernel-module-gb-stc-host-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ac0cf130fab528cd77ba7906403abc44
+SHA256sum: a16ea0ec5421f34293d7fba52cf3d99e136bfb93d448bfa433f5eef2bc0256ef
+Size: 608
+Filename: stb-stc-host_1.0-r4_gi11000.ipk
+Source: stb-stc-host_1.0.bb
+Description: Broadcom Nexus host-STC bridge for STB Kodi
+OE: stb-stc-host
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-cx231xx-stack-dbg
+Version: 1.0+git-r1
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 482fa4682ba094a308709a7b2845f9a6
+SHA256sum: ff8131dab9ad5edc92d0f68fe8146f439e4b70dd708c0831b09d87708e7f35fa
+Size: 17978
+Filename: tbs-cx231xx-stack-dbg_1.0+git-r1_gi11000.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: TBS-modified CX231xx stack for the TBS5990 dual DVB-S/S2 CI tuner - Debugging files
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-cx231xx-stack-dev
+Version: 1.0+git-r1
+Recommends: firmware-cx231xx-dev, kernel-4.1.37-dev, tbs-cx231xx-stack (= 1.0+git-r1), tbs-frontend-tas2101-dev, tbs-kernel-module-cx231xx-4.1.37-dev, tbs-kernel-module-cx231xx-dvb-ci-4.1.37-dev, tbs-kernel-module-tas2101-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 0d2fdc840cd5939287cdf5c4f53e4320
+SHA256sum: 9375439a6c9c20b9341a9553ae20d0eb9ca026b95ee6eea7ee5ae9e8f5f0b768
+Size: 746
+Filename: tbs-cx231xx-stack-dev_1.0+git-r1_gi11000.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: TBS-modified CX231xx stack for the TBS5990 dual DVB-S/S2 CI tuner - Development files
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-cx231xx-stack
+Version: 1.0+git-r1
+Depends: firmware-cx231xx, tbs-frontend-tas2101, tbs-kernel-module-cx231xx-4.1.37, tbs-kernel-module-cx231xx-dvb-ci-4.1.37, tbs-tuner-av201x
+Replaces: kernel-module-cx231xx, kernel-module-cx231xx-4.1.37, kernel-module-cx231xx-dvb-ci, kernel-module-cx231xx-dvb-ci-4.1.37
+Conflicts: kernel-module-cx231xx, kernel-module-cx231xx-4.1.37, kernel-module-cx231xx-dvb-ci, kernel-module-cx231xx-dvb-ci-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: f23d149e83eea39104e57b30f3259b17
+SHA256sum: 1c51eb9d4c68ad5717f5092cd7d0e253fed947c703cbeb616fe402074b09b5a0
+Size: 662
+Filename: tbs-cx231xx-stack_1.0+git-r1_gi11000.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: TBS-modified CX231xx stack for the TBS5990 dual DVB-S/S2 CI tuner
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-avl62x1-dbg
+Version: 1.0.15-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: d9fc348a0d469893871e8d87e6a037c6
+SHA256sum: 75881442aa898debfd7241225899cadc76214268092eb1a4ec39f18e1710f828
+Size: 3578
+Filename: tbs-frontend-avl62x1-dbg_1.0.15-r0_gi11000.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: TBS AVL62x1 satellite demodulator module - Debugging files
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-avl62x1-dev
+Version: 1.0.15-r0
+Recommends: firmware-dvb-demod-avl62x1-dev, kernel-4.1.37-dev, tbs-frontend-avl62x1 (= 1.0.15-r0), tbs-kernel-module-avl62x1-4.1.37-dev, tbs5927se-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 7364d751b2cbe17187923ae1b4d834d5
+SHA256sum: 31037fa188e8f2095b76349e6afad41fa7d4d29c4537e06688231d680905523f
+Size: 692
+Filename: tbs-frontend-avl62x1-dev_1.0.15-r0_gi11000.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: TBS AVL62x1 satellite demodulator module - Development files
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-avl62x1
+Version: 1.0.15-r0
+Depends: firmware-dvb-demod-avl62x1, tbs-kernel-module-avl62x1-4.1.37
+Replaces: kernel-module-avl62x1, kernel-module-avl62x1-4.1.37
+Conflicts: kernel-module-avl62x1, kernel-module-avl62x1-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 2fb7470623cb665a96db74eb3aeba048
+SHA256sum: 3f02433d5b771cc5125090bffe536e59c34423a77010be1284fffafae37d8603
+Size: 610
+Filename: tbs-frontend-avl62x1_1.0.15-r0_gi11000.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: TBS AVL62x1 satellite demodulator module
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-cxd2878-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5df0038d8b6fa59e599bc9eb6a6fe9f2
+SHA256sum: e25d82e1dc2518c25d0f26318b4fc3e35922af1982d172cadf070f02586e9605
+Size: 4966
+Filename: tbs-frontend-cxd2878-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: TBS CXD2878 multi-standard frontend module - Debugging files
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-cxd2878-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.1.37-dev, tbs-frontend-cxd2878 (= 1.0+git-r0), tbs-kernel-module-cxd2878-4.1.37-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 7b04ed96f2b9df41b9e62a24a672e95c
+SHA256sum: 793e107ea252878b7989906df2c7e4a93ad62ad9cc3ee5aba445108516319238
+Size: 684
+Filename: tbs-frontend-cxd2878-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: TBS CXD2878 multi-standard frontend module - Development files
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-cxd2878
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-cxd2878-4.1.37
+Replaces: kernel-module-cxd2878, kernel-module-cxd2878-4.1.37
+Conflicts: kernel-module-cxd2878, kernel-module-cxd2878-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: eff7e9fcc936ece9a818a8dab04ca07c
+SHA256sum: a59eb306ab58034740e30ce272d74afa841869b5f317865868aeb44660957795
+Size: 594
+Filename: tbs-frontend-cxd2878_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: TBS CXD2878 multi-standard frontend module
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-gx1133-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 783f8407bdc4c8580fd76c20b60375e3
+SHA256sum: 14192b8461de75f21fcf11bf3a151ec93c023434b762e5a25dee7e837f2cd706
+Size: 3090
+Filename: tbs-frontend-gx1133-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: TBS GX1133 DVB-S/S2 frontend module - Debugging files
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-gx1133-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.1.37-dev, tbs-frontend-gx1133 (= 1.0+git-r0), tbs-kernel-module-gx1133-4.1.37-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ab96e34a86adace7cbc5c92d56128f3b
+SHA256sum: 72f5d32d70609d0581b61a62547f74287ee0306ad2a6cb4849ec5a1f4112de0a
+Size: 680
+Filename: tbs-frontend-gx1133-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: TBS GX1133 DVB-S/S2 frontend module - Development files
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-gx1133
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-gx1133-4.1.37
+Replaces: kernel-module-gx1133, kernel-module-gx1133-4.1.37
+Conflicts: kernel-module-gx1133, kernel-module-gx1133-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 06b82f540d56abde8134af5bd9da04e5
+SHA256sum: da3daf04b5b7c59c827c8c02af66cc46980fa7bd958e46b7aa51467250258bf6
+Size: 588
+Filename: tbs-frontend-gx1133_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: TBS GX1133 DVB-S/S2 frontend module
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-m88rs6060-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 0fba0b27df84266cef29b05460ad02e3
+SHA256sum: bcfdd60ec806331fe20a45fe2a3e1521275a8cfdf9d211cc3546bb355096ed9a
+Size: 4184
+Filename: tbs-frontend-m88rs6060-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: TBS M88RS6060 DVB-S/S2/S2X frontend module - Debugging files
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-m88rs6060-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-demod-m88rs6060-dev, kernel-4.1.37-dev, tbs-frontend-m88rs6060 (= 1.0+git-r0), tbs-kernel-module-m88rs6060-4.1.37-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8028cf9f6d03430c9265a51018ececfd
+SHA256sum: 7acc70bae3ba19443a2d47f62f5dde7fdba6a657d4fc64f60a8c54f32e7dafd4
+Size: 704
+Filename: tbs-frontend-m88rs6060-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: TBS M88RS6060 DVB-S/S2/S2X frontend module - Development files
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-m88rs6060
+Version: 1.0+git-r0
+Depends: firmware-dvb-demod-m88rs6060, tbs-kernel-module-m88rs6060-4.1.37
+Replaces: kernel-module-m88rs6060, kernel-module-m88rs6060-4.1.37
+Conflicts: kernel-module-m88rs6060, kernel-module-m88rs6060-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 3c6a1c1eeae2d2155165403a13756a27
+SHA256sum: 294e436c5d7d027df78fb9a8cdd4c4aab2c9b40ac8870563e0af5d5a600ed18f
+Size: 618
+Filename: tbs-frontend-m88rs6060_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: TBS M88RS6060 DVB-S/S2/S2X frontend module
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-si2183-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9359ee853dab460cf708909c7a226cbc
+SHA256sum: 1f4177952adc2658fc3e17eb947e1ada1ca873f6a22b47bde6ca90ac132630f1
+Size: 4036
+Filename: tbs-frontend-si2183-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: TBS Si2183 multi-standard frontend module - Debugging files
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-si2183-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-demod-si2183-dev, kernel-4.1.37-dev, tbs-frontend-si2183 (= 1.0+git-r0), tbs-kernel-module-si2183-4.1.37-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: a69a9933386368aa8afe9c85796f93aa
+SHA256sum: 719a312f1ecbc114caa6665c78908fa0de476653754ef1597a00f729bb52d3d9
+Size: 694
+Filename: tbs-frontend-si2183-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: TBS Si2183 multi-standard frontend module - Development files
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-si2183
+Version: 1.0+git-r0
+Depends: firmware-dvb-demod-si2183, tbs-kernel-module-si2183-4.1.37
+Replaces: kernel-module-si2183, kernel-module-si2183-4.1.37
+Conflicts: kernel-module-si2183, kernel-module-si2183-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 3f68aa8931477513f8f3bc27db3fd2c4
+SHA256sum: 0fea05958bd8b748f4f542888cddfcc045c83302dd78b9a6513fd775e34af744
+Size: 610
+Filename: tbs-frontend-si2183_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: TBS Si2183 multi-standard frontend module
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-stv091x-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 391a418ec760eb934079ea23822221ee
+SHA256sum: 080c9b8a022a037ff8f230c1cbe69a2c4f603db77575c62aefa5a2571781ea32
+Size: 3260
+Filename: tbs-frontend-stv091x-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: TBS STV091x DVB-S/S2 frontend module - Debugging files
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-stv091x-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.1.37-dev, tbs-frontend-stv091x (= 1.0+git-r0), tbs-kernel-module-stv091x-4.1.37-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 902cb87bb369222c7d9d8bbe5fe95282
+SHA256sum: 0220640de1ee1d07c1c1d2c9edea5602fa5777cd0ee41e4d2d61bbb4227f3f6d
+Size: 704
+Filename: tbs-frontend-stv091x-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: TBS STV091x DVB-S/S2 frontend module - Development files
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-stv091x
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-stv091x-4.1.37
+Replaces: kernel-module-stv091x, kernel-module-stv091x-4.1.37
+Conflicts: kernel-module-stv091x, kernel-module-stv091x-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ed3a0077137e0cee60b49c3c716af12b
+SHA256sum: f2a7fe6ac445b96c65a6284d30005cc0f0035516a050fe103d83be789f5eedd5
+Size: 616
+Filename: tbs-frontend-stv091x_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: TBS STV091x DVB-S/S2 frontend module
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tas2101-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: cc4fe99cee841ca6aa467ad4473a6cf3
+SHA256sum: 9b437938b2424592b3b5d734c870a2b14386caf9382f35370f6a6c9ce9e2ae52
+Size: 2978
+Filename: tbs-frontend-tas2101-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: TBS TAS2101 DVB-S/S2 frontend module - Debugging files
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tas2101-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.1.37-dev, tbs-frontend-tas2101 (= 1.0+git-r0), tbs-kernel-module-tas2101-4.1.37-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5edc256d9d5dc4907745b11d50192c78
+SHA256sum: 375f11ff3495bd52c03af9024c1d5fc9a05a924dd776e500e7303b21d3c29bc3
+Size: 680
+Filename: tbs-frontend-tas2101-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: TBS TAS2101 DVB-S/S2 frontend module - Development files
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tas2101
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-tas2101-4.1.37
+Replaces: kernel-module-tas2101, kernel-module-tas2101-4.1.37
+Conflicts: kernel-module-tas2101, kernel-module-tas2101-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c9d1fedec4f885a3fcb378b94fc4e35f
+SHA256sum: b9308826e1f827e847900ef67ffd49b4c637ea5be7aee70d239b10f9bf247fb4
+Size: 586
+Filename: tbs-frontend-tas2101_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: TBS TAS2101 DVB-S/S2 frontend module
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tbs-priv-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5bc824bd0f51160ef31c93ea21c84767
+SHA256sum: b41512118b4b5ea733a8622f2fa8743e5ebcb44582577441082e2886d3c04c83
+Size: 2134
+Filename: tbs-frontend-tbs-priv-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: TBS ASI pseudo frontend module - Debugging files
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tbs-priv-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.1.37-dev, tbs-frontend-tbs-priv (= 1.0+git-r0), tbs-kernel-module-tbs-priv-4.1.37-dev, tbs-media-driver-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 705c9120d4e19c14f5ec9bce85ad8ae9
+SHA256sum: 790ca60b1be90101582feaac7665b6f84cef1bc8f36e982ef8cdc289b8be6e52
+Size: 672
+Filename: tbs-frontend-tbs-priv-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: TBS ASI pseudo frontend module - Development files
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-frontend-tbs-priv
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-tbs-priv-4.1.37
+Replaces: kernel-module-tbs-priv, kernel-module-tbs-priv-4.1.37
+Conflicts: kernel-module-tbs-priv, kernel-module-tbs-priv-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c75611dcd839d03e753b890ef6326fcc
+SHA256sum: b1a4fddb19cfd79c8b962786d60744a5f1690b49aaef754d519a3379727052a1
+Size: 584
+Filename: tbs-frontend-tbs-priv_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: TBS ASI pseudo frontend module
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-av201x-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-av201x
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 1bec6a735747b869f8eb98fbd3f9d458
+SHA256sum: 7cd5bd6f15a24f314dcc180ecd47afb325789b726232b695a43ab829dc75bde3
+Size: 4170
+Filename: tbs-kernel-module-av201x-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: av201x kernel module
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-avl62x1-4.1.37
+Version: 1.0.15-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-avl62x1
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 483f0fe4d97b3c0d58fa969aa22fb2e4
+SHA256sum: 731b408b2459b6ebf78fd81eb82d3564d4b512bd17d89c48e30e18e469fabbad
+Size: 16440
+Filename: tbs-kernel-module-avl62x1-4.1.37_1.0.15-r0_gi11000.ipk
+Source: tbs-frontend-avl62x1_1.0.15.bb
+Description: avl62x1 kernel module
+OE: tbs-frontend-avl62x1
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-cx231xx-4.1.37
+Version: 1.0+git-r1
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-cx231xx
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 633981b0aab5ec6a5538b84a9bc1e1c0
+SHA256sum: e9928013a16b1394836c7ab62e21187191ddf167866445892b681dd80527c447
+Size: 55512
+Filename: tbs-kernel-module-cx231xx-4.1.37_1.0+git-r1_gi11000.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: cx231xx kernel module
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-cx231xx-dvb-ci-4.1.37
+Version: 1.0+git-r1
+Depends: kernel-4.1.37, tbs-kernel-module-cx231xx-4.1.37, tbs-kernel-module-tas2101-4.1.37
+Provides: tbs-kernel-module-cx231xx-dvb-ci
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: a57f1c2395b3e44f3531d4a34fc429d6
+SHA256sum: 13c862bdfcd2580be7bfd8061d0b365d894a21b5b75e429384ca57f257c2225b
+Size: 9284
+Filename: tbs-kernel-module-cx231xx-dvb-ci-4.1.37_1.0+git-r1_gi11000.ipk
+Source: tbs-cx231xx-stack_git.bb
+Description: cx231xx-dvb-ci kernel module
+OE: tbs-cx231xx-stack
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-cxd2878-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-cxd2878
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 3f08a7e5806a44aa78753ccd0edc96bd
+SHA256sum: 0eb19a712b262191a7ace186cdb0950c2e83de349df230df1fd823a86046744b
+Size: 23192
+Filename: tbs-kernel-module-cxd2878-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-cxd2878_git.bb
+Description: cxd2878 kernel module
+OE: tbs-frontend-cxd2878
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5520se-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5520se
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: f0bce9711025e7797843b44f1e67f5a3
+SHA256sum: 9244b56978edd98c210425bb2db8a351837497628de9db906522d0678966d329
+Size: 6718
+Filename: tbs-kernel-module-dvb-usb-tbs5520se-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: dvb-usb-tbs5520se kernel module
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5530-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5530
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: d3f6c938fc6ace88891612378a9a2df9
+SHA256sum: 08d7a6142991cbe3b4ade7f44052ba580032824f5c55ee9508298ae85e1ed165
+Size: 6374
+Filename: tbs-kernel-module-dvb-usb-tbs5530-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: dvb-usb-tbs5530 kernel module
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5580-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5580
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 721b666f27ba85f1a6f6a98d07a54cdb
+SHA256sum: 1837a4371123d9343b491e25624c4ff6c561b0e15ff6e46bd185bec03ee77bc7
+Size: 8198
+Filename: tbs-kernel-module-dvb-usb-tbs5580-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: dvb-usb-tbs5580 kernel module
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5590-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5590
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 664c48e0942051a958a637052f590a9a
+SHA256sum: 297ee36599aade7f1f77ec268c9eab8a9ea2553eb111fd34446f68659abd8b58
+Size: 8008
+Filename: tbs-kernel-module-dvb-usb-tbs5590-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: dvb-usb-tbs5590 kernel module
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5881-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5881
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e14bbdcc23f7833dafb1c284176f68dd
+SHA256sum: 018bd23e7c221d444ed8f786dbe12f6740fdfe26c07e3f3d15eff86019ba33b5
+Size: 7572
+Filename: tbs-kernel-module-dvb-usb-tbs5881-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: dvb-usb-tbs5881 kernel module
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5925-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5925
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: cc24c91b663b6f46b745cbc686ac8297
+SHA256sum: 6dfecce3b9642da04fe5aa690caa38db9df39ce3a8aac024be034ed4e112f890
+Size: 6800
+Filename: tbs-kernel-module-dvb-usb-tbs5925-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: dvb-usb-tbs5925 kernel module
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5927-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5927
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 2e295e3c6be672215af5b9716d47a4a6
+SHA256sum: e444fa82ed3646548855aed8584d01cf8625c04bb919a1de430fb3bb4486d8c3
+Size: 6594
+Filename: tbs-kernel-module-dvb-usb-tbs5927-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: dvb-usb-tbs5927 kernel module
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5927se-4.1.37
+Version: 1.0.15-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5927se
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5f3e56cf06f1efd8e79918496cf21e47
+SHA256sum: 2eeaeee6994e55645c63537c4c1266c0459ba0e344a0e24eea19ac5b02d807fc
+Size: 5306
+Filename: tbs-kernel-module-dvb-usb-tbs5927se-4.1.37_1.0.15-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: dvb-usb-tbs5927se kernel module
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbs5931-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37, tbs-kernel-module-gx1133-4.1.37, tbs-kernel-module-tas2101-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbs5931
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5b04da253bca3d30a7c81d4fa9005f2e
+SHA256sum: b6cfe1c429eaa8ca6314b95ab4be974bf7d03d78245f807265f1b3d63ce876cc
+Size: 6382
+Filename: tbs-kernel-module-dvb-usb-tbs5931-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: dvb-usb-tbs5931 kernel module
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-dvb-usb-tbsqbox2ci-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37, kernel-module-dvb-usb-4.1.37
+Provides: tbs-kernel-module-dvb-usb-tbsqbox2ci
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 046287f8276f01ac63973c78b894c34c
+SHA256sum: 0d1cda8ab79dbf9bba9b0096c482d1cadf344907981bfc0b15af037ceac5f0e8
+Size: 8500
+Filename: tbs-kernel-module-dvb-usb-tbsqbox2ci-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: dvb-usb-tbsqbox2ci kernel module
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-gx1133-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-gx1133
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 779a0d6062ce8994f71f13ac21a700ee
+SHA256sum: 56fe6c2bfd182779231d591f21551821bd430ec5013191252c65cfd163d683f5
+Size: 9956
+Filename: tbs-kernel-module-gx1133-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-gx1133_git.bb
+Description: gx1133 kernel module
+OE: tbs-frontend-gx1133
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-m88rs6060-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-m88rs6060
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 64cf8ea4d8ef84265b60a2ae1c91739c
+SHA256sum: 88105ca5c003fcd2e056c12713bad9f805622e8654c4f937a43c8e6f98da73ca
+Size: 20684
+Filename: tbs-kernel-module-m88rs6060-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-m88rs6060_git.bb
+Description: m88rs6060 kernel module
+OE: tbs-frontend-m88rs6060
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-rda5815-4.1.37
+Version: 1.0.15-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-rda5815
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e802b7b69faf33655afadb4a5658793a
+SHA256sum: 83da88891adf147011456a7efcfc5014ff20a5453eaf63ec0ca3e1c753e03c8c
+Size: 5316
+Filename: tbs-kernel-module-rda5815-4.1.37_1.0.15-r0_gi11000.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: rda5815 kernel module
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-si2183-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-si2183
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 0ab7d9331a1f81c155d09b6968ad289a
+SHA256sum: 703a369bbaa8636624171e7db4cd80b349bd1bb0eadf5cbdc315fc0cc6b89085
+Size: 10568
+Filename: tbs-kernel-module-si2183-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-si2183_git.bb
+Description: si2183 kernel module
+OE: tbs-frontend-si2183
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-stv091x-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-stv091x
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e187cb268c7e4d32f0506e2359b7cc22
+SHA256sum: d3b7e4f7e9cadf801ab4d141e27590ef0acbc805717b4aa0877d1f36b0f6f22d
+Size: 12190
+Filename: tbs-kernel-module-stv091x-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-stv091x_git.bb
+Description: stv091x kernel module
+OE: tbs-frontend-stv091x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-stv6120-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-stv6120
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c9728a7321260ada815a2844d77df128
+SHA256sum: 2b46ed2ad77256f45fe936ea2b408f7de796c396f1c758ccaf89562f49701f07
+Size: 4868
+Filename: tbs-kernel-module-stv6120-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: stv6120 kernel module
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-tas2101-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-tas2101
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 7248ce7df9ffdc392206fa2e1783aabb
+SHA256sum: c98cc5d27f0f9aca785a2ce5fd87645e361d5379c4034a3059b4df4a911a0c7e
+Size: 6996
+Filename: tbs-kernel-module-tas2101-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tas2101_git.bb
+Description: tas2101 kernel module
+OE: tbs-frontend-tas2101
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-kernel-module-tbs-priv-4.1.37
+Version: 1.0+git-r0
+Depends: kernel-4.1.37
+Provides: tbs-kernel-module-tbs-priv
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: fc4555f06d5f1a5ca361eeec7a717373
+SHA256sum: c33336f13d6eaf506cd9c7048101a80a300580297017dd97829402a623cc6f9c
+Size: 2944
+Filename: tbs-kernel-module-tbs-priv-4.1.37_1.0+git-r0_gi11000.ipk
+Source: tbs-frontend-tbs-priv_git.bb
+Description: tbs-priv kernel module
+OE: tbs-frontend-tbs-priv
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-av201x-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 4bb0e7055cd43af6947eea4128a17dda
+SHA256sum: 94cf6188e97958cbd505b015c09b4a855373a147436d491b4c49af4cd1d1e698
+Size: 2292
+Filename: tbs-tuner-av201x-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: TBS AV201x satellite tuner module - Debugging files
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-av201x-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.1.37-dev, tbs-kernel-module-av201x-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-av201x (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 458a1a1c86e30a4c63720fc527c14ce2
+SHA256sum: 1e1ef2b86ecd0c668485cc638f792f791633885d9a759e58b18cd67675283e3d
+Size: 672
+Filename: tbs-tuner-av201x-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: TBS AV201x satellite tuner module - Development files
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-av201x
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-av201x-4.1.37
+Replaces: kernel-module-av201x, kernel-module-av201x-4.1.37
+Conflicts: kernel-module-av201x, kernel-module-av201x-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: c2e069c4195e4ec9bd5f4bd83b34fd96
+SHA256sum: ce7b4baa240e87d8ac9f1500ed7095de7039f58bfc5e70383bc753d8bcd65802
+Size: 588
+Filename: tbs-tuner-av201x_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-av201x_git.bb
+Description: TBS AV201x satellite tuner module
+OE: tbs-tuner-av201x
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-rda5815-dbg
+Version: 1.0.15-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 57a22809a0c64378f256ee748acd8237
+SHA256sum: c36a7b76bddd42116f02c1189e8302c536dbbb381049093618f5fa556c5bc94a
+Size: 2198
+Filename: tbs-tuner-rda5815-dbg_1.0.15-r0_gi11000.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: TBS RDA5815 satellite tuner module - Debugging files
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-rda5815-dev
+Version: 1.0.15-r0
+Recommends: kernel-4.1.37-dev, tbs-kernel-module-rda5815-4.1.37-dev, tbs-tuner-rda5815 (= 1.0.15-r0), tbs5927se-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 0372391c4422feb4dd5f7a9a52020dfb
+SHA256sum: 9657389667d88e0deba210cab142e98196c1f4407030b6cdbb6ebab25a77886c
+Size: 674
+Filename: tbs-tuner-rda5815-dev_1.0.15-r0_gi11000.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: TBS RDA5815 satellite tuner module - Development files
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-rda5815
+Version: 1.0.15-r0
+Depends: tbs-kernel-module-rda5815-4.1.37
+Replaces: kernel-module-rda5815, kernel-module-rda5815-4.1.37
+Conflicts: kernel-module-rda5815, kernel-module-rda5815-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: db7497e3abab670f75cb88fe3a69bebf
+SHA256sum: 8fdeeea58f5da9e1ff3cccaf02b97510ad93c920af024b1e7b6dcb2289b8cfd5
+Size: 588
+Filename: tbs-tuner-rda5815_1.0.15-r0_gi11000.ipk
+Source: tbs-tuner-rda5815_1.0.15.bb
+Description: TBS RDA5815 satellite tuner module
+OE: tbs-tuner-rda5815
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-stv6120-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 17d35c2af6df8ab1fb1998511cc999d9
+SHA256sum: c1c40d0900b85eaceb0b79b8d5b1b7ee7a02b70e968274ec3d2b61f42d886b77
+Size: 2442
+Filename: tbs-tuner-stv6120-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: TBS STV6120 satellite tuner module - Debugging files
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-stv6120-dev
+Version: 1.0+git-r0
+Recommends: kernel-4.1.37-dev, tbs-kernel-module-stv6120-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-stv6120 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 39bd5e72cba761d022d80b23982d593e
+SHA256sum: d99dd516b016ef3ee50b6ab4917b79d16b012110f4072444ce473659e2f4e612
+Size: 676
+Filename: tbs-tuner-stv6120-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: TBS STV6120 satellite tuner module - Development files
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-tuner-stv6120
+Version: 1.0+git-r0
+Depends: tbs-kernel-module-stv6120-4.1.37
+Replaces: kernel-module-stv6120, kernel-module-stv6120-4.1.37
+Conflicts: kernel-module-stv6120, kernel-module-stv6120-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 6bdaa9fae8dbb1728e6990cf3acd782d
+SHA256sum: 90e0189e1c35fdd8b1b72512c15cbde89c21d4c701f8db865b65b5abceb559e0
+Size: 588
+Filename: tbs-tuner-stv6120_1.0+git-r0_gi11000.ipk
+Source: tbs-tuner-stv6120_git.bb
+Description: TBS STV6120 satellite tuner module
+OE: tbs-tuner-stv6120
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5520se-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: cccfee920af81ed6b5404e398e4711af
+SHA256sum: bcd3632d8538db3c00281a1b2221a38e1c94788634f2191e8026f7fa30a3b0e6
+Size: 3406
+Filename: tbs-usb-bridge-5520se-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: TBS5520SE USB multi-standard DVB bridge driver - Debugging files
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5520se-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5520se-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, kernel-module-si2157-dev, tbs-frontend-si2183-dev, tbs-kernel-module-dvb-usb-tbs5520se-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5520se (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 22dbd47a65377d9aa47d2487da2e67b2
+SHA256sum: 55cfbf9ea9a4e3ba97c39d981fb1e4dc40013d138fde730649e387241ae89b61
+Size: 750
+Filename: tbs-usb-bridge-5520se-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: TBS5520SE USB multi-standard DVB bridge driver - Development files
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5520se
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5520se, kernel-module-si2157, tbs-frontend-si2183, tbs-kernel-module-dvb-usb-tbs5520se-4.1.37, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5520se, kernel-module-dvb-usb-tbs5520se-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5520se, kernel-module-dvb-usb-tbs5520se-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9ddb1aa7884421fe706dbfb065d8e6cf
+SHA256sum: 1e2793bd9d834f8fbae73b33c5d740f663e6577608e2315a985cfeffac954c3f
+Size: 660
+Filename: tbs-usb-bridge-5520se_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5520se_git.bb
+Description: TBS5520SE USB multi-standard DVB bridge driver
+OE: tbs-usb-bridge-5520se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5530-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: e35e2c18c5a064c8aeaefb2556bc6f96
+SHA256sum: 658dd74a85dfbc0db58daef9683fa44c6926406ae7dde94717ef41ef8b9d1bf0
+Size: 3336
+Filename: tbs-usb-bridge-5530-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: TBS5530 USB multi-standard DVB bridge driver - Debugging files
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5530-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5530-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, tbs-frontend-cxd2878-dev, tbs-frontend-m88rs6060-dev, tbs-kernel-module-dvb-usb-tbs5530-4.1.37-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5530 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ac2468018d9b153254fd761b78be4f22
+SHA256sum: 4bbdb5ed4165be55165bf15b8da25d20c47a2747036a695f8254f6649b14fdd8
+Size: 728
+Filename: tbs-usb-bridge-5530-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: TBS5530 USB multi-standard DVB bridge driver - Development files
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5530
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5530, tbs-frontend-cxd2878, tbs-frontend-m88rs6060, tbs-kernel-module-dvb-usb-tbs5530-4.1.37
+Replaces: kernel-module-dvb-usb-tbs5530, kernel-module-dvb-usb-tbs5530-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5530, kernel-module-dvb-usb-tbs5530-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8dc22a1523c0cd3eda1915a9524a79c7
+SHA256sum: 5a2d51fc4acc377eabb37b581d31ac86325be15338d3113ba378c7b04f953d7b
+Size: 640
+Filename: tbs-usb-bridge-5530_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5530_git.bb
+Description: TBS5530 USB multi-standard DVB bridge driver
+OE: tbs-usb-bridge-5530
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5580-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8aebf9b59517eb9356b10dbaa3e63ccc
+SHA256sum: fdd6691e5d62fba39435f58e151aa9a66aa548e26dc809ad2cf42fedb103387e
+Size: 3974
+Filename: tbs-usb-bridge-5580-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: TBS5580 USB multi-standard DVB-CI bridge driver - Debugging files
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5580-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5580-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, kernel-module-si2157-dev, tbs-frontend-si2183-dev, tbs-kernel-module-dvb-usb-tbs5580-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5580 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 17ac854ca1080ead2895f16b5dd122ca
+SHA256sum: f07021417602ba22f56bc8a0ac590b62ab8d4926fca9b2de65a3921f8795792b
+Size: 752
+Filename: tbs-usb-bridge-5580-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: TBS5580 USB multi-standard DVB-CI bridge driver - Development files
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5580
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5580, kernel-module-si2157, tbs-frontend-si2183, tbs-kernel-module-dvb-usb-tbs5580-4.1.37, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5580, kernel-module-dvb-usb-tbs5580-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5580, kernel-module-dvb-usb-tbs5580-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8a0a8684f5c53d3e93aa1f1ea99319dc
+SHA256sum: 8409c2e5d0c140e0b553ae15e4aac6f4e1f4d1dc90701dac6705fc3d05b3be11
+Size: 658
+Filename: tbs-usb-bridge-5580_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5580_git.bb
+Description: TBS5580 USB multi-standard DVB-CI bridge driver
+OE: tbs-usb-bridge-5580
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5590-v2-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 7066242debd3baced2a14edfc9d00311
+SHA256sum: 3190f048e30d2f46dbf74a1be4a2905adc4b75eef1cef4e6ea18e6c3ffeaaa1b
+Size: 3816
+Filename: tbs-usb-bridge-5590-v2-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: TBS5590 V2 USB multi-standard DVB/ASI bridge driver - Debugging files
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5590-v2-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5590-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, kernel-module-si2157-dev, tbs-frontend-cxd2878-dev, tbs-frontend-m88rs6060-dev, tbs-frontend-si2183-dev, tbs-frontend-tbs-priv-dev, tbs-kernel-module-dvb-usb-tbs5590-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5590-v2 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8b27674db49194785d9fe7947010c385
+SHA256sum: 1eec2c65e0c29bd367a202a8d99d934b0dbf8aa2f7ff7aafe734d2bf99ff645e
+Size: 780
+Filename: tbs-usb-bridge-5590-v2-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: TBS5590 V2 USB multi-standard DVB/ASI bridge driver - Development files
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5590-v2
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5590, kernel-module-si2157, tbs-frontend-cxd2878, tbs-frontend-m88rs6060, tbs-frontend-si2183, tbs-frontend-tbs-priv, tbs-kernel-module-dvb-usb-tbs5590-4.1.37, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5590, kernel-module-dvb-usb-tbs5590-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5590, kernel-module-dvb-usb-tbs5590-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: ccf3ac494327ac2a7cd6091589e5b139
+SHA256sum: 2cdadcdf02dd754dc73b495e53b111977e70a64ca3bd6735a2894ad3c69b6701
+Size: 688
+Filename: tbs-usb-bridge-5590-v2_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5590-v2_git.bb
+Description: TBS5590 V2 USB multi-standard DVB/ASI bridge driver
+OE: tbs-usb-bridge-5590-v2
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5881-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9ec890e434084c5b57fa618011f239ee
+SHA256sum: 0a2ef500e73b5057d856bcdaedf4748c306b507e6129c7876e4d80e992282f67
+Size: 3686
+Filename: tbs-usb-bridge-5881-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: TBS5881 USB DVB-T/T2/C CI bridge driver - Debugging files
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5881-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-fe-si2168-dev, firmware-dvb-usb-tbs5881-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, kernel-module-si2157-dev, kernel-module-si2168-dev, tbs-kernel-module-dvb-usb-tbs5881-4.1.37-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5881 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 533ca886982bbd184f1e47cc4c0fae03
+SHA256sum: ca695c09479ad92fb7a717474f3f2e2cc0c62b0fcc3c5b2e4bcd7efc2c117372
+Size: 726
+Filename: tbs-usb-bridge-5881-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: TBS5881 USB DVB-T/T2/C CI bridge driver - Development files
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5881
+Version: 1.0+git-r0
+Depends: firmware-dvb-fe-si2168, firmware-dvb-usb-tbs5881, kernel-module-si2157, kernel-module-si2168, tbs-kernel-module-dvb-usb-tbs5881-4.1.37
+Replaces: kernel-module-dvb-usb-tbs5881, kernel-module-dvb-usb-tbs5881-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5881, kernel-module-dvb-usb-tbs5881-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 75bddd056d8274fe9615674bdaf53465
+SHA256sum: 80ad93db9a930dfe722ba5438e1124f64a2183aa132112a34e6cd64aeb54b713
+Size: 636
+Filename: tbs-usb-bridge-5881_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5881_git.bb
+Description: TBS5881 USB DVB-T/T2/C CI bridge driver
+OE: tbs-usb-bridge-5881
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5925-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: f91c914eda0ae50308b3221c6402ac9d
+SHA256sum: 493033be55df5483f0ef1f240a0dcbf51a5ffe5f7f9b04936aa022291aaf6a32
+Size: 3562
+Filename: tbs-usb-bridge-5925-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: TBS5925 USB DVB-S/S2 bridge driver - Debugging files
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5925-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5925-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, kernel-module-stb6100-dev, kernel-module-stv090x-dev, tbs-kernel-module-dvb-usb-tbs5925-4.1.37-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5925 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 34857888a9caf55ff389962c31d8b466
+SHA256sum: 93860c6043bdfdbb5b27cf14d125a3dc501e78ad8ac289d56e37375b9f00fb8d
+Size: 714
+Filename: tbs-usb-bridge-5925-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: TBS5925 USB DVB-S/S2 bridge driver - Development files
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5925
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5925, kernel-module-stb6100, kernel-module-stv090x, tbs-kernel-module-dvb-usb-tbs5925-4.1.37
+Replaces: kernel-module-dvb-usb-tbs5925, kernel-module-dvb-usb-tbs5925-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5925, kernel-module-dvb-usb-tbs5925-4.1.37, kernel-module-dvb-usb-tbsusb
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 25c0ee404fa3e08b76382c0699faa6d2
+SHA256sum: 5f5713f0a0038ebc2b3554f14e7dd12f0fa8a54b69323cc834bc216650a06d3b
+Size: 628
+Filename: tbs-usb-bridge-5925_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5925_git.bb
+Description: TBS5925 USB DVB-S/S2 bridge driver
+OE: tbs-usb-bridge-5925
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 7d760e4310b4549acb5d28d8d4aa6ed8
+SHA256sum: 4be22bebf1364a863af085e1f38e7229e5da26eff5a955309cc86f899d59ce61
+Size: 3418
+Filename: tbs-usb-bridge-5927-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: TBS5927 USB DVB-S/S2 bridge driver - Debugging files
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5927-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, tbs-frontend-stv091x-dev, tbs-kernel-module-dvb-usb-tbs5927-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-stv6120-dev, tbs-usb-bridge-5927 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8bc36a81c6c82e78ad7ffcfd3a4c227b
+SHA256sum: 00ee4e618aef04c1f43551a91ae0bd92c2a232a4f3f82687933eff42518aa17e
+Size: 720
+Filename: tbs-usb-bridge-5927-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: TBS5927 USB DVB-S/S2 bridge driver - Development files
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5927, tbs-frontend-stv091x, tbs-kernel-module-dvb-usb-tbs5927-4.1.37, tbs-tuner-stv6120
+Replaces: kernel-module-dvb-usb-tbs5927, kernel-module-dvb-usb-tbs5927-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5927, kernel-module-dvb-usb-tbs5927-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: bfd45e62ba8ce2ca91104e5ea706e935
+SHA256sum: 954bb8a0156feb290a2a233d0bf04cf5dbe06bc9a755136dfb3af6fcc7b4188f
+Size: 634
+Filename: tbs-usb-bridge-5927_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927_git.bb
+Description: TBS5927 USB DVB-S/S2 bridge driver
+OE: tbs-usb-bridge-5927
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927se-dbg
+Version: 1.0.15-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 61ce9472a00ed816db60527810e30c73
+SHA256sum: d1e8d4f01ecdb3947c2b7c9c7de88ce5d58b0734c1cc5a4b02078aec3451ed26
+Size: 3118
+Filename: tbs-usb-bridge-5927se-dbg_1.0.15-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: TBS5927SE USB DVB-S/S2/S2X bridge driver - Debugging files
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927se-dev
+Version: 1.0.15-r0
+Recommends: firmware-dvb-usb-tbs5927se-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, tbs-frontend-avl62x1-dev, tbs-kernel-module-dvb-usb-tbs5927se-4.1.37-dev, tbs-tuner-rda5815-dev, tbs-usb-bridge-5927se (= 1.0.15-r0), tbs5927se-source-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 68f848c7d38830e643d00caef1221939
+SHA256sum: 9559be711b944bcd7c1aa18c8fba7279fef7b27aef521d1666f0dbb69bac9467
+Size: 770
+Filename: tbs-usb-bridge-5927se-dev_1.0.15-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: TBS5927SE USB DVB-S/S2/S2X bridge driver - Development files
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5927se
+Version: 1.0.15-r0
+Depends: firmware-dvb-usb-tbs5927se, tbs-frontend-avl62x1, tbs-kernel-module-dvb-usb-tbs5927se-4.1.37, tbs-tuner-rda5815
+Replaces: kernel-module-dvb-usb-tbs5927se, kernel-module-dvb-usb-tbs5927se-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5927se, kernel-module-dvb-usb-tbs5927se-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 9540a4ba3c771792b32edc536443eda6
+SHA256sum: 27570011261c96483c8fa179b8627013af5b71a6b3c04ef3844cce64fda0744d
+Size: 692
+Filename: tbs-usb-bridge-5927se_1.0.15-r0_gi11000.ipk
+Source: tbs-usb-bridge-5927se_1.0.15.bb
+Description: TBS5927SE USB DVB-S/S2/S2X bridge driver
+OE: tbs-usb-bridge-5927se
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5930-lite-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: d21ad06fcfcacd9af0ea0bdd4066bb90
+SHA256sum: 683096c9c67d81a58f5877987dc033dc15c64c1bed20416417518488cece5b53
+Size: 3396
+Filename: tbs-usb-bridge-5930-lite-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: TBS5930 Lite USB DVB-S/S2 bridge driver - Debugging files
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5930-lite-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5931-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, tbs-frontend-gx1133-dev, tbs-frontend-tas2101-dev, tbs-kernel-module-dvb-usb-tbs5931-4.1.37-dev, tbs-kernel-module-gx1133-4.1.37-dev, tbs-kernel-module-tas2101-4.1.37-dev, tbs-media-driver-source-dev, tbs-tuner-av201x-dev, tbs-usb-bridge-5930-lite (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 5dfbf306cfc079123ad1feaab58d0e05
+SHA256sum: 9909ca309a94100a92bf719f0b367da0d7870f4fcbb2cc0bc960695f55f36ddf
+Size: 776
+Filename: tbs-usb-bridge-5930-lite-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: TBS5930 Lite USB DVB-S/S2 bridge driver - Development files
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5930-lite
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5931, tbs-frontend-gx1133, tbs-frontend-tas2101, tbs-kernel-module-dvb-usb-tbs5931-4.1.37, tbs-tuner-av201x
+Replaces: kernel-module-dvb-usb-tbs5931, kernel-module-dvb-usb-tbs5931-4.1.37
+Conflicts: kernel-module-dvb-usb-tbs5931, kernel-module-dvb-usb-tbs5931-4.1.37
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 8ae25390b0f37f7eb10a59f581bdbd0c
+SHA256sum: 10e628c0ae4b558ff83cc2cd38f525af2cb52a28081731309e5afae03698bdb9
+Size: 676
+Filename: tbs-usb-bridge-5930-lite_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5930-lite_git.bb
+Description: TBS5930 Lite USB DVB-S/S2 bridge driver
+OE: tbs-usb-bridge-5930-lite
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5980-dbg
+Version: 1.0+git-r0
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: deaa3f6df5f574194c70f07f8df9ec1a
+SHA256sum: 99fe544ccf49546ea892855db6858dd12828d25abd1dbfea78697dcd1f25f299
+Size: 4190
+Filename: tbs-usb-bridge-5980-dbg_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: TBS5980 USB DVB-S/S2 CI bridge driver - Debugging files
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5980-dev
+Version: 1.0+git-r0
+Recommends: firmware-dvb-usb-tbs5980-dev, kernel-4.1.37-dev, kernel-module-dvb-usb-4.1.37-dev, kernel-module-stb6100-dev, kernel-module-stv090x-dev, tbs-kernel-module-dvb-usb-tbsqbox2ci-4.1.37-dev, tbs-media-driver-source-dev, tbs-usb-bridge-5980 (= 1.0+git-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: f0d69b71488d9f4fd6eb48cf59ce0b46
+SHA256sum: 21bbb05a97fcd2688b641b4eda2fad390a6c65533ae10add526a65790fc97e2b
+Size: 722
+Filename: tbs-usb-bridge-5980-dev_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: TBS5980 USB DVB-S/S2 CI bridge driver - Development files
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: tbs-usb-bridge-5980
+Version: 1.0+git-r0
+Depends: firmware-dvb-usb-tbs5980, kernel-module-stb6100, kernel-module-stv090x, tbs-kernel-module-dvb-usb-tbsqbox2ci-4.1.37
+Replaces: kernel-module-dvb-usb-tbsqbox2ci, kernel-module-dvb-usb-tbsqbox2ci-4.1.37
+Conflicts: kernel-module-dvb-usb-tbsqbox2ci, kernel-module-dvb-usb-tbsqbox2ci-4.1.37, kernel-module-dvb-usb-tbsusb
+Section: kernel/modules
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: cf63aeca819e37098f4c65b0998ae982
+SHA256sum: 65bdabfb37a0e56d7d364d84115b11d50247c6938490126195844b15e2f6e717
+Size: 638
+Filename: tbs-usb-bridge-5980_1.0+git-r0_gi11000.ipk
+Source: tbs-usb-bridge-5980_git.bb
+Description: TBS5980 USB DVB-S/S2 CI bridge driver
+OE: tbs-usb-bridge-5980
+HomePage: https://github.com/tbsdtv/linux_media
+License: GPL-2.0-only
+Priority: optional
+
+Package: webkit-hbbtv-plugin-dbg
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 55367088716c87a04d23afb8b4b532fb
+SHA256sum: 0a94ed4de36493dddf36c5ac532f59d46d8bcc513bf43b7a01ebe12a155f659a
+Size: 612
+Filename: webkit-hbbtv-plugin-dbg_2.0-r0-79+078d3e90+078d3e9c54-r0_gi11000.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0 - Debugging files
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-plugin-dev
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Recommends: glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugin-dvbmediasink-dev, gstreamer1.0-plugins-bad-autoconvert-dev, gstreamer1.0-plugins-bad-dash-dev, gstreamer1.0-plugins-bad-faad-dev, gstreamer1.0-plugins-bad-hls-dev, gstreamer1.0-plugins-bad-mpegpsdemux-dev, gstreamer1.0-plugins-bad-mpegtsdemux-dev, gstreamer1.0-plugins-bad-mpegtsmux-dev, gstreamer1.0-plugins-bad-rtmp-dev, gstreamer1.0-plugins-bad-smoothstreaming-dev, gstreamer1.0-plugins-bad-videoparsersbad-dev, gstreamer1.0-plugins-base-alsa-dev, gstreamer1.0-plugins-base-app-dev, gstreamer1.0-plugins-base-audioconvert-dev, gstreamer1.0-plugins-base-audiorate-dev, gstreamer1.0-plugins-base-audioresample-dev, gstreamer1.0-plugins-base-dev, gstreamer1.0-plugins-base-ivorbisdec-dev, gstreamer1.0-plugins-base-ogg-dev, gstreamer1.0-plugins-base-opus-dev, gstreamer1.0-plugins-base-playback-dev, gstreamer1.0-plugins-base-rawparse-dev, gstreamer1.0-plugins-base-subparse-dev, gstreamer1.0-plugins-base-typefindfunctions-dev, gstreamer1.0-plugins-base-videoconvertscale-dev, gstreamer1.0-plugins-base-vorbis-dev, gstreamer1.0-plugins-good-apetag-dev, gstreamer1.0-plugins-good-audioparsers-dev, gstreamer1.0-plugins-good-autodetect-dev, gstreamer1.0-plugins-good-avi-dev, gstreamer1.0-plugins-good-flac-dev, gstreamer1.0-plugins-good-flv-dev, gstreamer1.0-plugins-good-icydemux-dev, gstreamer1.0-plugins-good-id3demux-dev, gstreamer1.0-plugins-good-isomp4-dev, gstreamer1.0-plugins-good-matroska-dev, gstreamer1.0-plugins-good-rtp-dev, gstreamer1.0-plugins-good-rtpmanager-dev, gstreamer1.0-plugins-good-rtsp-dev, gstreamer1.0-plugins-good-soup-dev, gstreamer1.0-plugins-good-udp-dev, gstreamer1.0-plugins-good-wavpack-dev, gstreamer1.0-plugins-good-wavparse-dev, libgcc-dev, libstdc++-dev, libupnp1.6-dev, webkit-classic-browser-dev, webkit-classic-dev, webkit-hbbtv-plugin (= 2.0-r0-79+078d3e90+078d3e9c54-r0)
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: da46146b9a3a44ce8f22977d7db16a15
+SHA256sum: c86ecb03c07ddf416cec59bf9e36dd5b8764fc5860828cc08c34073f72735dc2
+Size: 932
+Filename: webkit-hbbtv-plugin-dev_2.0-r0-79+078d3e90+078d3e9c54-r0_gi11000.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0 - Development files
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: webkit-hbbtv-plugin
+Version: 2.0-r0-79+078d3e90+078d3e9c54-r0
+Depends: gstreamer1.0, gstreamer1.0-plugin-dvbmediasink, gstreamer1.0-plugins-bad-autoconvert, gstreamer1.0-plugins-bad-dash, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-hls, gstreamer1.0-plugins-bad-mpegpsdemux, gstreamer1.0-plugins-bad-mpegtsdemux, gstreamer1.0-plugins-bad-mpegtsmux, gstreamer1.0-plugins-bad-rtmp, gstreamer1.0-plugins-bad-smoothstreaming, gstreamer1.0-plugins-bad-videoparsersbad, gstreamer1.0-plugins-base, gstreamer1.0-plugins-base-alsa, gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audiorate, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-ivorbisdec, gstreamer1.0-plugins-base-ogg, gstreamer1.0-plugins-base-opus, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-rawparse, gstreamer1.0-plugins-base-subparse, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-vorbis, gstreamer1.0-plugins-good-apetag, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-flac, gstreamer1.0-plugins-good-flv, gstreamer1.0-plugins-good-icydemux, gstreamer1.0-plugins-good-id3demux, gstreamer1.0-plugins-good-isomp4, gstreamer1.0-plugins-good-matroska, gstreamer1.0-plugins-good-rtp, gstreamer1.0-plugins-good-rtpmanager, gstreamer1.0-plugins-good-rtsp, gstreamer1.0-plugins-good-soup, gstreamer1.0-plugins-good-udp, gstreamer1.0-plugins-good-wavpack, gstreamer1.0-plugins-good-wavparse, libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libupnp1.6, webkit-classic, webkit-classic-browser
+Section: base
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 0c6b6b14fb84dd6db7410c75dbfff35d
+SHA256sum: 8828f4a9a9f877e727e67ad8853e25c834e557440ec4e20e4b5b70548275d697
+Size: 349986
+Filename: webkit-hbbtv-plugin_2.0-r0-79+078d3e90+078d3e9c54-r0_gi11000.ipk
+Source: webkit-hbbtv-plugin.bb
+Description: webkit-hbbtv-plugin version 2.0-r0--r0
+OE: webkit-hbbtv-plugin
+License: LicenseRef-Proprietary
+Priority: required
+
+Package: wireguard-module-dbg
+Version: 1.0.20220627-r2
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 1c5c964966c64e743cf9f282d79968b7
+SHA256sum: ba0ea4f915d5c3469a72c7dfeb74032b16c1a2f751728aa483093ac2275d7cdf
+Size: 16568
+Filename: wireguard-module-dbg_1.0.20220627-r2_gi11000.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: WireGuard is an extremely simple yet fast and modern VPN - Debugging files
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
+Package: wireguard-module-dev
+Version: 1.0.20220627-r2
+Recommends: kernel-4.1.37-dev, kernel-module-ip6-udp-tunnel-4.1.37-dev, kernel-module-ipv6-4.1.37-dev, kernel-module-udp-tunnel-4.1.37-dev, kernel-module-wireguard (= 1.0.20220627-r2), kernel-module-wireguard-4.1.37-dev, libmnl-dev
+Section: devel
+Architecture: gi11000
+Maintainer: foxbob
+MD5Sum: 49d20fe703f4f21b8cf570a9c2f7ba55
+SHA256sum: db564b258636b364bff5cfe46644151ccc5fe99fd74ad27936286c6eb788f2ab
+Size: 864
+Filename: wireguard-module-dev_1.0.20220627-r2_gi11000.ipk
+Source: wireguard-module_1.0.20220627.bb
+Description: WireGuard is an extremely simple yet fast and modern VPN - Development files
+OE: wireguard-module
+HomePage: https://www.wireguard.io/
+License: GPL-2.0-only
+Priority: optional
+
